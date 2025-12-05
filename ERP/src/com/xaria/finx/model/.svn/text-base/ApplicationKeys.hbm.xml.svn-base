@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.ApplicationKeys"
+		table="dynamic_keys">
+
+		<id name="keyId" column="KEY_ID" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		<property name="keyList" type="java.lang.String"
+			update="false" insert="false" column="KEY_LIST" not-null="false"
+			unique="false" />
+
+		<property name="keyCode" type="java.lang.String" update="false"
+			insert="false" column="KEY_CODE" not-null="false" unique="false" />
+
+		<property name="keyDesc" type="java.lang.String" update="false"
+			insert="false" column="KEY_DESC" not-null="false" unique="false" />
+
+		<property name="keyOrder" type="java.lang.Long" update="false"
+			insert="false" column="KEY_ORDER" not-null="false" unique="false" />
+
+	</class>
+
+</hibernate-mapping>

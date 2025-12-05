@@ -1,0 +1,101 @@
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/115/src/com/xaria/finx/validator
+END
+MasterAuditRepValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/MasterAuditRepValidator.java
+END
+UserMasterValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/UserMasterValidator.java
+END
+PwdValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/PwdValidator.java
+END
+BranchValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/BranchValidator.java
+END
+XTValidation.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/115/src/com/xaria/finx/validator/XTValidation.java
+END
+XTPurchaseRequestValidation.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/XTPurchaseRequestValidation.java
+END
+XTAjaxValidation.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/XTAjaxValidation.java
+END
+ResetPasswordValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/ResetPasswordValidator.java
+END
+LoginRemoverValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/LoginRemoverValidator.java
+END
+ChangePasswordValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/ChangePasswordValidator.java
+END
+BaseValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/BaseValidator.java
+END
+UserAuditRepValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/UserAuditRepValidator.java
+END
+UserUpdateValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/UserUpdateValidator.java
+END
+PurchaseRequestValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/PurchaseRequestValidator.java
+END
+LoginMasterValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/LoginMasterValidator.java
+END
+UserSecuritySettingsValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/validator/UserSecuritySettingsValidator.java
+END

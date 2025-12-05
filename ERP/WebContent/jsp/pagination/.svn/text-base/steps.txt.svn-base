@@ -1,0 +1,36 @@
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+<STYLE type=text/css>@import url( ../js/jquery.tablesorter.pager.css);
+</STYLE>
+
+<SCRIPT src="../js/jquery-latest.js" 
+type=text/javascript></SCRIPT> 
+<SCRIPT src="../js/jquery.tablesorter.js" 
+type=text/javascript></SCRIPT>
+<SCRIPT src="../js/jquery.tablesorter.pager.js" 
+type=text/javascript></SCRIPT>
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+
+<DIV class="pager" id="pager" style="align:top">
+<FORM><IMG class=first src="../js/first.png"> <IMG 
+class=prev src="../js/prev.png"> <INPUT class="pagedisplay"> 
+<IMG class=next src="../js/next.png"> <IMG class=last 
+src="../js/last.png"> <SELECT class=pagesize> <OPTION 
+  value=10 selected>10</OPTION> <OPTION value=20>20</OPTION> <OPTION 
+  value=30>30</OPTION> <OPTION value=40>40</OPTION></SELECT> 
+</FORM></DIV>
+
+<SCRIPT type=text/javascript>
+	$(function() {
+		
+		$("#large")
+			.tablesorter({widthFixed: true})
+			.tablesorterPager({container: $("#pager")});
+	});
+</SCRIPT>
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

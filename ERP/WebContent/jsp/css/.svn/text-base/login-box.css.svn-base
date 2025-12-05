@@ -1,0 +1,96 @@
+body { background-color:#09acfb; background-image:url(../images/blue-backgrounds.jpg); background-position:top left; background-repeat:no-repeat; }
+
+#login-box {
+	width:450px;
+	height: 352px;
+	padding: 115px 76px 0 56px;
+	color: #ebebeb;
+	font: 12px Arial, Helvetica, sans-serif;
+	background: url(../images/login-bg.gif) no-repeat left top;
+	
+}
+	
+
+#login-box img {
+	border:none;
+}
+
+#login-box h2 {
+	padding:0;
+	margin:0;
+	color: #ebebeb;
+	font: bold 44px "Calibri", Arial;
+}
+
+
+.lable {
+	width:100px;
+	text-align: right;
+	padding: 2px 10px 0 0;
+	margin:0 0 7px 0;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:13px; 
+	font-weight: bold;
+	color:white;
+}
+
+#login-box-field {
+	float: left;
+	display:inline;
+	width:230px;
+	margin:0;
+	margin:0 0 7px 0;
+}
+
+
+.form-login  {
+	width: 150px;
+	padding: 4px;
+	border: 1px solid #154e9a;
+	background-color:#FFF;
+	font-size: 13px;
+	color: #404040;
+}
+
+
+.login-box-options  {
+	clear:both;
+	padding-left:87px;
+	font-size: 11px;
+}
+
+.login-box-options a {
+	color: #ebebeb;
+	font-size: 11px;
+}
+
+.selectFieldLogin {  border:1px solid #154e9a; padding: 4px; color: #404040; font-family: Verdana, Geneva, sans-serif; font-size: 12px; width: 200px;}
+
+/****** Footer ******/
+#footer a:link { color: #ff9600; }
+#footer a:visited { color: #ff9600; }
+#footer a:hover, a:focus { color: #00aeff; }
+#footer a:active { color: #ff9600; text-decoration: none; }
+
+#footer {
+   position:fixed;
+   left:0px;
+   bottom:0px;
+   height:36px;
+   width:100%;
+   background:#0282c1;
+   font-family:Verdana, Geneva, sans-serif; 
+   font-size:12px; 
+   color:#FFF;
+   border-top: 1px solid #35aae4;
+}
+
+#footer table { padding:5px 20px 5px 20px; }
+
+/* IE 6 */
+* html #footer {
+   position:absolute;
+   top:expression((0-(footer.offsetHeight)+(document.documentElement.clientHeight ? document.documentElement.clientHeight : document.body.clientHeight)+(ignoreMe = document.documentElement.scrollTop ? document.documentElement.scrollTop : document.body.scrollTop))+'px');
+}
+
+.errorMsg{ color: #FFF; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; font-weight: bold; }

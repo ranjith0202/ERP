@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.RoleMaster"
+		table="role">
+<cache usage="read-write"/>
+		<id name="roleId" column="role_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		<property name="roleCode" type="string"
+			update="true" insert="true" column="role_code" not-null="false"
+			unique="false" />
+
+		<property name="roleDesc" type="string" update="true"
+			insert="true" column="role_desc" not-null="false" unique="false" />
+			
+			<property name="roleStatus" type="integer" update="true"
+			insert="true" column="role_status" not-null="false" unique="false" /> 
+
+       <component name="recordModifier" class="com.xaria.finx.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+       	</component>
+       	
+      <set name="roleScreenList" table="role_screen" 
+        	inverse="true" lazy="false" cascade="all" >
+            <key>
+                <column name="role_id" not-null="true" />
+            </key>
+            <one-to-many class="com.xaria.finx.model.RoleScreenAccess" />
+         
+        </set>
+	</class>
+
+</hibernate-mapping>

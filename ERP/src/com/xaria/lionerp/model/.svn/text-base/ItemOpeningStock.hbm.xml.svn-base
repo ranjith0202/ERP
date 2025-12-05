@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.lionerp.model.ItemOpeningStock"
+		table="item_opening_stock">
+	<cache usage="read-write"/>
+		<id name="itemStockId" column="item_stock_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="itemId" type="long" update="true"
+		insert="true" column="item_id" not-null="false" unique="false" />
+		
+		<property name="itemGroupId" type="long" update="true"
+		insert="true" column="item_group_id" not-null="false" unique="false" />
+		
+		<property name="stockAreaId" type="long" update="true"
+		insert="true" column="stock_area_id" not-null="false" unique="false" />
+		
+		<property name="openingStock" type="float" update="true"
+		insert="true" column="opening_stock" not-null="false" unique="false" />
+		
+		<property name="effectiveDate" type="date" update="true"
+		insert="true" column="effective_date" not-null="false" unique="false" />
+		
+		<property name="finYearId" type="long" update="true"
+		insert="true" column="fin_year_id" not-null="false" unique="false" />
+		
+		<property name="companyId" type="long" update="true"
+		insert="true" column="company_id" not-null="false" unique="false" />	
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+       	</component>
+		
+	</class>
+</hibernate-mapping>

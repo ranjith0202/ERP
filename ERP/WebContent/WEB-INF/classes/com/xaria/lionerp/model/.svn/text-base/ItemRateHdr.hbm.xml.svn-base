@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.ItemRateHdr"
+		table="item_rate_hdr">
+
+		<id name="itemRateId" column="item_rate_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="itemId" type="long" update="true" insert="true" 
+		column="item_id" not-null="false" unique="true" />
+	
+		<property name="itemGroupId" type="long" update="true" insert="true" 
+		column="item_group_id" not-null="false" unique="true" />
+						
+	    <property name="effectiveDate" type="date" update="true" insert="true" 
+	    column="effective_date" not-null="false" unique="false" />
+		        
+		<property name="companyId" type="long" update="true" insert="true" 
+		column="company_id" not-null="false" unique="false" />
+		
+		<property name="status" type="int" update="true" insert="true" 
+		column="status" not-null="false" unique="false" />
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+		<set name="itemRateDtlList" inverse="false" lazy="false"
+			 cascade="all-delete-orphan" table="item_rate_dtl" sort="natural">
+          <key>
+              <column name="rate_hdr_id" not-null="true" />
+          </key>
+          <one-to-many class="com.xaria.lionerp.model.ItemRateDtl" />
+        </set>
+        
+        
+        <set name="itemTaxDtlList" inverse="false" lazy="false"
+			 cascade="all-delete-orphan" table="item_tax_dtl" sort="natural">
+          <key>
+              <column name="item_rate_hdr_id" not-null="true" />
+          </key>
+          <one-to-many class="com.xaria.lionerp.model.ItemTaxDtl" />
+        </set> 
+         
+        
+        <many-to-one name="companyObj"  class="com.xaria.lionerp.model.Company"
+       	lazy="false" update="false" insert="false">
+          <column name="company_id" not-null="true"/>
+       	</many-to-one>
+       	
+       	 <many-to-one name="itemGroupObj"  class="com.xaria.lionerp.model.ItemGroup"
+       	lazy="false" update="false" insert="false">
+          <column name="item_group_id" not-null="true"/>
+       	</many-to-one>
+       	
+       	<many-to-one name="itemMasterObj"  class="com.xaria.lionerp.model.Item"
+       	lazy="false" update="false" insert="false">
+          <column name="item_id" not-null="true"/>
+       	</many-to-one>
+
+	</class>
+
+</hibernate-mapping>

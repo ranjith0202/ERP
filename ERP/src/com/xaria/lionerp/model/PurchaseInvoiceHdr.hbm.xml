@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	
+	<class name="com.xaria.lionerp.model.PurchaseInvoiceHdr"
+		table="purchase_invoice_hdr">
+
+		<id name="purInvId" column="purchase_invoice_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="purInvNo" type="string" update="true" insert="true" 
+		column="purchase_invoice_no" not-null="false" unique="true" />
+		
+		<property name="refNo" type="string" update="true" insert="true" 
+		column="pi_ref_no" not-null="false" unique="true" />
+	
+		<property name="purInvDate" type="date"
+		update="true" insert="true" column="purchase_invoice_date" not-null="false"
+		unique="true" />
+						
+	    <property name="supplierId" type="long"
+		update="true" insert="true" column="supplier_id" not-null="false"
+		unique="false" />
+		
+		
+		<property name="totalQty" type="int"
+		update="true" insert="true" column="total_qty" not-null="false"
+		unique="false" />
+		
+		<property name="totalItems" type="int"
+		update="true" insert="true" column="total_items" not-null="false"
+		unique="false" />
+		
+		<property name="grnId" type="long"
+		update="true" insert="true" column="grn_id" not-null="false"
+		unique="false" />
+		
+		<property name="invoiceAmount" type="double"
+		update="true" insert="true" column="invoice_amount" not-null="false"
+		unique="false" />
+		
+		<property name="netAmount" type="double"
+		update="true" insert="true" column="net_amount" not-null="false"
+		unique="false" />
+		
+		<property name="totExdutyAmount" type="double"
+		update="true" insert="true" column="exduty_amount" not-null="false"
+		unique="false" />
+		
+		<property name="totCstAmount" type="double"
+		update="true" insert="true" column="cst_amount" not-null="false"
+		unique="false" />
+		
+		<property name="totVatAmount" type="double"
+		update="true" insert="true" column="vat_amount" not-null="false"
+		unique="false" />
+		
+		<property name="totVatAmount2" type="double"
+		update="true" insert="true" column="vat2_amount" not-null="false"
+		unique="false" />
+		
+		<property name="roundOff" type="float"
+		update="true" insert="true" column="round_off" not-null="false"
+		unique="false" />
+		
+		<property name="subTotal" type="double"
+		update="true" insert="true" column="sub_total" not-null="false"
+		unique="false" />
+		
+		<property name="finalAmount" type="double"
+		update="true" insert="true" column="final_amount" not-null="false"
+		unique="false" />
+		
+		<property name="branchId" type="long"
+		update="true" insert="true" column="branch_id" not-null="false"
+		unique="false" />
+		
+		<property name="finYearId" type="long"
+		update="true" insert="true" column="fin_year_id" not-null="false"
+		unique="false" />
+		
+		<property name="companyId" type="long"
+		update="true" insert="true" column="company_id" not-null="false"
+		unique="false" />
+		
+		<property name="deductApplicable" type="int"
+		update="true" insert="true" column="charges_applicable" not-null="false"
+		unique="false" />
+		
+		<property name="totDeductAmt" type="double"
+		update="true" insert="true" column="tot_charges_amt" not-null="false"
+		unique="false" />
+		
+		<property name="discountPer" type="float"
+		update="true" insert="true" column="discount_per" not-null="false"
+		unique="false" />
+		
+		<property name="discountAmt" type="double"
+		update="true" insert="true" column="discount_amt" not-null="false"
+		unique="false" />
+		
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+		
+		<property name="creditDays" type="int"
+		update="true" insert="true" column="credit_days" not-null="false"
+		unique="false" />
+		
+		<property name="paymentMode" type="char"
+		update="true" insert="true" column="payment_mode" not-null="false"
+		unique="false" />
+		
+		<property name="paidAmt" type="double"
+		update="true" insert="true" column="paid_amount" not-null="false"
+		unique="false" />
+		
+		<property name="paymentStatus" type="char"
+		update="true" insert="true" column="payment_status" not-null="false"
+		unique="false" />
+		
+		<property name="piCourierStatus" type="long"
+		update="true" insert="true" column="pi_courier_status" not-null="false"
+		unique="false" />
+		
+		<property name="courierDate" type="date"
+		update="true" insert="true" column="courier_date" not-null="false"
+		unique="false" />
+		
+		<property name="invoiceCopy" type="string"
+		update="true" insert="true" column="invoice_copy" not-null="false"
+		unique="false" />
+		
+		<property name="remarks" type="string"
+		update="true" insert="true" column="remarks" not-null="false"
+		unique="false" />
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="approvedTime" type="java.sql.Timestamp"
+			update="false" insert="false" column="approved_time" not-null="false"
+			unique="false" />
+			
+			<property name="approvedBy" type="long"
+			update="false" insert="false" column="approved_by" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+			
+			
+		</component>
+		
+		<set name="PurchaseInvoiceDtlList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="purch_invoice_dtl" sort="natural">
+          <key>
+              <column name="pi_hdr_id" not-null="true" />
+          </key>
+          	<one-to-many class="com.xaria.lionerp.model.PurchaseInvoiceDtl" />
+        </set>
+        
+        <set name="PIDeductDtlList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="purchase_inv_deduction" sort="natural">
+          <key>
+              <column name="pi_hdr_id" not-null="true" />
+          </key>
+          	<one-to-many class="com.xaria.lionerp.model.PurchaseInvoiceDetuctDtl" />
+        </set>
+        
+        <many-to-one name="finYrObj" class="com.xaria.lionerp.model.FinYear" lazy="false"
+       		 insert="false" update="false">
+        	<column name="fin_year_id" not-null="true" />
+        </many-to-one>
+        
+         <many-to-one name="grnObj" class="com.xaria.lionerp.model.GrnHdr" lazy="false"
+       		 insert="false" update="false">
+        	<column name="grn_id" not-null="true" />
+        </many-to-one>
+        	
+        <many-to-one name="branchObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false"
+       		 insert="false" update="false">
+        	<column name="branch_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="compObj" class="com.xaria.lionerp.model.Company" lazy="false"
+       		 insert="false" update="false">
+        	<column name="company_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="suppObj" class="com.xaria.lionerp.model.Supplier" lazy="false"
+       		 insert="false" update="false">
+        	<column name="supplier_id" not-null="true" />
+        </many-to-one>
+		
+	</class>
+
+</hibernate-mapping>

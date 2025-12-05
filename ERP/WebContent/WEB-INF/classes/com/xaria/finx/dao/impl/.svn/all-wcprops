@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/141/src/com/xaria/finx/dao/impl
+END
+BaseDAOImpl.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/dao/impl/BaseDAOImpl.java
+END
+MasterDAOImpl.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/141/src/com/xaria/finx/dao/impl/MasterDAOImpl.java
+END
+GenericDaoHibernate.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/67/src/com/xaria/finx/dao/impl/GenericDaoHibernate.java
+END

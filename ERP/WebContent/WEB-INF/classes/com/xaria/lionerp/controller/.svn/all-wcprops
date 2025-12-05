@@ -1,0 +1,245 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/145/src/com/xaria/lionerp/controller
+END
+ItemTypeController.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/143/src/com/xaria/lionerp/controller/ItemTypeController.java
+END
+SupplierController.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/65/src/com/xaria/lionerp/controller/SupplierController.java
+END
+CountryController.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/CountryController.java
+END
+ItemRateSettingReportController.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/LIONERP/!svn/ver/28/src/com/xaria/lionerp/controller/ItemRateSettingReportController.java
+END
+CompanyController.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/CompanyController.java
+END
+ItemGroupReportController.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/ItemGroupReportController.java
+END
+ItemRateSettingController.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/controller/ItemRateSettingController.java
+END
+CityController.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/64/src/com/xaria/lionerp/controller/CityController.java
+END
+BranchMasterController.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/LIONERP/!svn/ver/2/src/com/xaria/lionerp/controller/BranchMasterController.java
+END
+ItemGroupController.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/112/src/com/xaria/lionerp/controller/ItemGroupController.java
+END
+StockReportController.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/LIONERP/!svn/ver/41/src/com/xaria/lionerp/controller/StockReportController.java
+END
+StateController.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/42/src/com/xaria/lionerp/controller/StateController.java
+END
+ItemOpeningStockController.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/LIONERP/!svn/ver/24/src/com/xaria/lionerp/controller/ItemOpeningStockController.java
+END
+PurchasePayController.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/LIONERP/!svn/ver/115/src/com/xaria/lionerp/controller/PurchasePayController.java
+END
+ItemSearchController.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/LIONERP/!svn/ver/141/src/com/xaria/lionerp/controller/ItemSearchController.java
+END
+ItemGroupNewController.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/LIONERP/!svn/ver/142/src/com/xaria/lionerp/controller/ItemGroupNewController.java
+END
+PurchaseInvController.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/controller/PurchaseInvController.java
+END
+ItemLookupController.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/40/src/com/xaria/lionerp/controller/ItemLookupController.java
+END
+DeductionMasterController.java
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/LIONERP/!svn/ver/99/src/com/xaria/lionerp/controller/DeductionMasterController.java
+END
+TransporterRepController.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/LIONERP/!svn/ver/11/src/com/xaria/lionerp/controller/TransporterRepController.java
+END
+ItemReportController.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/28/src/com/xaria/lionerp/controller/ItemReportController.java
+END
+ItemController.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/145/src/com/xaria/lionerp/controller/ItemController.java
+END
+UomController.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/UomController.java
+END
+PurchaseOrderReportController.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/LIONERP/!svn/ver/86/src/com/xaria/lionerp/controller/PurchaseOrderReportController.java
+END
+DepartmentController.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/15/src/com/xaria/lionerp/controller/DepartmentController.java
+END
+ItemMasterLookupController.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/LIONERP/!svn/ver/112/src/com/xaria/lionerp/controller/ItemMasterLookupController.java
+END
+PICourierStatusController.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/LIONERP/!svn/ver/145/src/com/xaria/lionerp/controller/PICourierStatusController.java
+END
+PurchaseOrderController.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/controller/PurchaseOrderController.java
+END
+LookupController.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/controller/LookupController.java
+END
+GrnWithoutPoController.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/controller/GrnWithoutPoController.java
+END
+SupplierRepController.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/LIONERP/!svn/ver/65/src/com/xaria/lionerp/controller/SupplierRepController.java
+END
+BaseController.java
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/BaseController.java
+END
+ItemRateController.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/controller/ItemRateController.java
+END
+StockAreaController.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/StockAreaController.java
+END
+PendingPOReportController.java
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/LIONERP/!svn/ver/73/src/com/xaria/lionerp/controller/PendingPOReportController.java
+END
+TransporterController.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/LIONERP/!svn/ver/11/src/com/xaria/lionerp/controller/TransporterController.java
+END
+PurchaseRequestController.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/LIONERP/!svn/ver/115/src/com/xaria/lionerp/controller/PurchaseRequestController.java
+END
+ApprovalController.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/controller/ApprovalController.java
+END
+GrnController.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/controller/GrnController.java
+END
+CurrencyController.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/controller/CurrencyController.java
+END

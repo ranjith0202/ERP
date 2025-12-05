@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.DeductionMaster"
+		table="deduction_master">
+
+		<id name="deductionId" column="deduction_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+	
+		<property name="deductionName" type="string" update="true" insert="true" 
+		column="deduction_name" not-null="false" unique="true" />
+		
+		<property name="type" type="int"
+		update="true" insert="true" column="type" not-null="false"
+		unique="false" />
+		
+		<property name="percentage" type="float" update="true" insert="true" 
+		column="percentage" not-null="false" unique="true" />
+	
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+	</class>
+
+</hibernate-mapping>

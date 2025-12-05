@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.City"
+		table="city_master">
+
+		<id name="cityId" column="city_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+	  	<property name="countryId" type="long" update="true"
+		insert="true" column="country_id" not-null="false" unique="false" />
+		
+		<property name="stateId" type="long" update="true"
+		insert="true" column="state_id" not-null="false" unique="false" />
+		
+		<property name="cityName" type="string" update="true" insert="true" 
+		column="city_name" not-null="false" unique="true" />
+	
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+       	
+       	<many-to-one name="countryObject" class="com.xaria.lionerp.model.Country" lazy="false"
+         insert="false" update="false">
+          <column name="country_id" not-null="false" />
+        </many-to-one>
+		
+		<many-to-one name="stateObject" class="com.xaria.lionerp.model.State" lazy="false"
+         insert="false" update="false">
+          <column name="state_id" not-null="false" />
+        </many-to-one>
+		
+	</class>
+
+</hibernate-mapping>

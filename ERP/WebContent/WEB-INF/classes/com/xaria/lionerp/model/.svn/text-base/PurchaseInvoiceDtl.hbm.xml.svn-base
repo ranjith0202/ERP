@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.PurchaseInvoiceDtl"
+		table="purch_invoice_dtl">
+
+		<id name="purchaseInvDtlId" column="pi_dtl_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="purchaseInvHdrId" type="long" update="false" insert="false" 
+		column="pi_hdr_id" not-null="false" unique="false" />
+		
+		<property name="itemId" type="long"
+		update="true" insert="true" column="item_id" not-null="false"
+		unique="true" />
+		
+		<property name="uomId" type="long"
+		update="true" insert="true" column="uom_id" not-null="false"
+		unique="false" />
+						
+		<property name="itemRate" type="double"
+		update="true" insert="true" column="item_rate" not-null="false"
+		unique="false" />
+		
+	    <property name="itemInvQty" type="int"
+		update="true" insert="true" column="item_inv_qty" not-null="false"
+		unique="false" />
+		        
+		<property name="vatAmount" type="double"
+		update="true" insert="true" column="vat_amount" not-null="false"
+		unique="false" />
+		
+		<property name="cstAmount" type="double"
+		update="true" insert="true" column="cst_amount" not-null="false"
+		unique="false" />
+		
+		<property name="exdutyAmount" type="double"
+		update="true" insert="true" column="exduty_amount" not-null="false"
+		unique="false" />
+		
+		<property name="vat2Amount" type="double"
+		update="true" insert="true" column="vat2_amount" not-null="false"
+		unique="false" />
+		
+		<property name="amount" type="double"
+		update="true" insert="true" column="amount" not-null="false"
+		unique="false" />
+		
+		<property name="basic" type="double"
+		update="true" insert="true" column="basic_amount" not-null="false"
+		unique="false" />
+		
+		<property name="exDutyPer" type="float"
+		update="true" insert="true" column="ex_duty_per" not-null="false"
+		unique="false" />
+		
+		<property name="cstPer" type="float"
+		update="true" insert="true" column="cst_per" not-null="false"
+		unique="false" />
+		
+		<property name="vatPer" type="float"
+		update="true" insert="true" column="vat_per" not-null="false"
+		unique="false" />
+		
+		<many-to-one name="itemObj" class="com.xaria.lionerp.model.Item" lazy="false"
+       		 insert="false" update="false">
+        	<column name="item_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="uomObj" class="com.xaria.lionerp.model.Uom" lazy="false"
+       		 insert="false" update="false">
+        	<column name="uom_id" not-null="true" />
+        </many-to-one>
+		
+		
+	</class>
+
+</hibernate-mapping>

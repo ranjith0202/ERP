@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.Company"
+		table="company_master">
+
+		<id name="companyId" column="company_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="companyCode" type="string" update="true" insert="true" 
+		column="company_code" not-null="false" unique="true" />
+	
+		<property name="companyName" type="string"
+		update="true" insert="true" column="company_name" not-null="false"
+		unique="true" />
+						
+	    <property name="shortName" type="string"
+		update="true" insert="true" column="short_name" not-null="false"
+		unique="false" />
+
+		        
+		<property name="officeAdd1" type="string"
+		update="true" insert="true" column="address1" not-null="false"
+		unique="false" />
+		
+		<property name="officeAdd2" type="string"
+		update="true" insert="true" column="address2" not-null="false"
+		unique="false" />
+		
+		<property name="city" type="string"
+		update="true" insert="true" column="city" not-null="false"
+		unique="false" />
+		
+	    <property name="state" type="string"
+		update="true" insert="true" column="state_id" not-null="false"
+		unique="false" />
+	
+		
+		<property name="countryId" type="long"
+			update="true" insert="true" column="country_id" not-null="false"
+			unique="false"/>
+			
+		<property name="postalCode" type="string"
+		update="true" insert="true" column="postal_code" not-null="false"
+		unique="false" />
+		
+		<property name="phoneNo1" type="string"
+		update="true" insert="true" column="phone_no1" not-null="false"
+		unique="false" />
+		
+		<property name="phoneNo2" type="string"
+		update="true" insert="true" column="phone_no2" not-null="false"
+		unique="false" />
+		
+		<property name="faxNo" type="string"
+		update="true" insert="true" column="fax_no" not-null="false"
+		unique="false" />
+		
+		<property name="email" type="string"
+		update="true" insert="true" column="email_id" not-null="false"
+		unique="false" />
+		
+		<property name="webSite" type="string"
+		update="true" insert="true" column="website_url" not-null="false"
+		unique="false" />
+		
+		<property name="currencyId" type="long"
+		update="true" insert="true" column="default_currency_id" not-null="false"
+		unique="false" />
+		
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+		
+		<property name="regsnNo" type="string"
+		update="true" insert="true" column="regsn_no" not-null="false"
+		unique="false" />
+		
+		<property name="regsnDate" type="date"
+		update="true" insert="true" column="regsn_date" not-null="false"
+		unique="false" />
+		
+		<property name="lstNo" type="string"
+		update="true" insert="true" column="lst_no" not-null="false"
+		unique="false" />
+		
+		<property name="cstNo" type="string"
+		update="true" insert="true" column="cst_no" not-null="false"
+		unique="false" />
+		
+		<property name="tinNo" type="string"
+		update="true" insert="true" column="tin_no" not-null="false"
+		unique="false" />
+		
+		<property name="panNo" type="string"
+		update="true" insert="true" column="pan_no" not-null="false"
+		unique="false" />
+		
+		<property name="bookBeginDate" type="date"
+		update="true" insert="true" column="book_begin_date" not-null="false"
+		unique="false" />
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+	</class>
+
+</hibernate-mapping>

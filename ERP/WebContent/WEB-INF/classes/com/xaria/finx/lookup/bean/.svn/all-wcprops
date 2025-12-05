@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/lookup/bean
+END
+GridEvent.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/lookup/bean/GridEvent.java
+END
+BranchMasterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/lookup/bean/BranchMasterLookupBean.java
+END
+GridBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/lookup/bean/GridBean.java
+END
+BranchLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/lookup/bean/BranchLookupBean.java
+END
+RelationshipMasterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/lookup/bean/RelationshipMasterLookupBean.java
+END

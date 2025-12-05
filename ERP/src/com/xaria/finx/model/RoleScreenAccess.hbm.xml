@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.RoleScreenAccess"
+		table="role_screen">
+<cache usage="read-write"/>
+		<id name="roleScreenId" column="role_screen_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		<property name="roleId" type="long"
+			update="false" insert="false" column="role_id" not-null="false"
+			unique="false" />
+
+		<property name="screenId" type="long" update="true"
+			insert="true" column="screen_id" not-null="false" unique="false" />
+
+		<many-to-one name="roleObj" class="com.xaria.finx.model.RoleMaster" lazy="false" >
+          <column name="role_id" not-null="true" />
+        </many-to-one>
+        
+        
+        
+        
+       
+        
+	</class>
+
+</hibernate-mapping>

@@ -1,0 +1,188 @@
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>  
+
+    <query name="GET_USER_SECURITY">
+		<![CDATA[  from  UserSecuritySettings ]]>
+	</query>
+	
+	<query name="GET_USER_RIGHTS_LOGIN">
+		<![CDATA[  from  UserRightsDetail  where userId= :userIdParam]]>
+	</query>
+	
+	<query name="GET_BRANCH">
+		<![CDATA[  from  BranchMaster  where branchName like:branchParam]]>
+	</query>
+	
+	<query name="GET_PASSWORD_HISTORY">
+		<![CDATA[  from  UserPasswordHistory where userId = :userIdParam order by pwdListId]]>
+	</query>
+	
+	<query name="GET_BRANCH_DETAILS">
+		<![CDATA[  from  BranchMaster  where branchId= :branchIdParam]]>
+	</query>
+	
+	<query name="GET_ROLE_MASTER">
+		<![CDATA[  from  RoleMaster  where roleCode = :roleCodeParam]]>
+	</query>
+	
+	<query name="GET_MY_FAVOURITE_DETAILS">
+		<![CDATA[ from MyFavouriteConfigDtl where favouriteConfigHdrObj.userId =:userIdParam  order by displayOrder]]>
+	</query>
+	
+	<query name="GET_ROLEID_LIST">
+		<![CDATA[ from RoleScreenAccess where roleId =:roleIdParam order by screenId]]>
+	</query>
+	
+	<query name="GET_TO_BRANCH_LIST">
+		<![CDATA[  select new com.xaria.finx.common.LabelValue(branchCode ||'/'|| branchName,branchId)
+		 	from  BranchMaster where  branchId !=:fromBrachIdParam AND status = 1 order by branchName]]>
+	</query> 
+	
+	
+	
+	
+	
+	
+	<!-- Lion ERP -->
+	<query name="GET_COUNTRY_LIST">
+	  <![CDATA[ select new com.xaria.finx.common.LabelValue(countryName,countryId)
+		 from Country where status = 1 order by defaultCountry desc]]>		
+	</query>
+	
+	<query name="GET_STATE_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(stateName,stateId)
+		 from State where status = 1 order by stateName]]>		
+	</query>
+	
+	<query name="GET_CURRENCY_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(currencyName,currencyId)
+		 from Currency where status = 1 order by isDefault desc]]>		
+	</query>
+	
+	<query name="LOAD_ITEM_FIRST_GROUP_LIST">
+		 <![CDATA[ select new com.xaria.lionerp.common.ItemEntry(itemGroupNameDesc,itemGroupId,parentItemGroupId,
+		 itemGroupLevel,itemGroupCode,hasChildItemGroup)
+		 from  ItemGroup where parentItemGroupId = :parentIdParam and companyId = :companyIdParam 
+		 and itemGroupStatus=1 order by itemGroupId]]>
+	</query>
+	
+	<query name="GET_STOCK_AREA_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(stockAreaName,stockAreaId)
+		 from StockArea where status = 1 and companyId = :companyIdParam order by stockAreaName]]>		
+	</query>
+	
+	<query name="GET_ITEM_GROUP_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(itemGroupNameDesc,itemGroupId)
+		 from ItemGroup where companyId = :companyIdParam and itemGroupStatus=1 order by itemGroupLevel, itemGroupNameDesc]]>		
+	</query>
+	
+	<query name="GET_UOM_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(uomName,uomId)
+		 from Uom where status = 1 order by uomName]]>		
+	</query>
+	
+	<query name="GET_SUPPLIER_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(supplierName,supplierId)
+		 from Supplier where status=1 order by supplierName]]>		
+	</query>
+	
+	<query name="LOAD_ITEM_LIST_BY_ITEM_GROUP">
+		 <![CDATA[ select new com.xaria.lionerp.common.ItemEntry(itemGroupNameDesc,itemGroupId,parentItemGroupId,itemGroupLevel,itemGroupCode,hasChildItemGroup)
+		 from  ItemGroup where parentItemGroupId = :itemGroupIdParam and companyId = :companyIdParam 
+		 and itemGroupStatus=1 order by itemGroupNameDesc]]>
+	</query>
+	
+	<query name="LOAD_ITEM_ENTRY_ITEM_GROUP_BY_CODE">
+		 <![CDATA[ select new com.xaria.lionerp.common.ItemEntry(itemGroupNameDesc,itemGroupId,parentItemGroupId,itemGroupLevel,itemGroupCode,hasChildItemGroup)
+		 from  ItemGroup where itemGroupCode like :itemCodeParam and companyId = :companyIdParam 
+		 and itemGroupStatus=1 order by itemGroupNameDesc]]>
+	</query>
+	
+	<query name="GET_BRAN_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(branchName,branchId)
+		 from BranchMaster where  status = 1 order by branchName]]>		
+	</query>
+	
+	<query name="GET_STATE_NAME_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(stateName,stateId)
+		 from State where status = 1 and countryId=:countryIdParam order by stateName]]>		
+	</query>
+	
+		<query name="GET_COMPANY_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(companyName,companyId)
+		 from Company where status = 1 order by companyName]]>		
+	</query>
+	
+	<query name="LOAD_DEPARTMENT_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(departmentName,deptId)
+		 from Department where status = 1 order by departmentName]]>		
+	</query>
+	
+	<query name="GET_BRANCH_NAME_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(branchName,branchId)
+		 from BranchMaster where status = 1 and companyId=:companyIdParam order by branchName]]>		
+	</query>
+	<query name="GET_TRANSPORT_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(transporterName,transporterId)
+		 from Transporter where status = 1 order by transporterName]]>		
+	</query>
+	
+	<query name="GET_GRN_PO_LIST">
+		 <![CDATA[ select new com.xaria.lionerp.model.GrnHdr(poHdr.poId,poHdr.poNo,poDtl.itemObj.itemId,poDtl.itemObj.itemCode,
+		 poDtl.itemObj.itemName,poDtl.itemObj.uomObj,poDtl.poOrderQty,poHdr.shippingId)
+		 from  PurchaseOrderHdr poHdr,PurchaseOrderDtl poDtl where poHdr.supplierId = :supplierIdParam 
+		 and poHdr.poId=poDtl.poHdrId ]]>
+	</query>
+	<query name="LOAD_ITEM_MASTER_LIST_BY_STATUS">
+		 <![CDATA[ select new com.xaria.lionerp.common.ItemEntry(itemDisplayName,itemId,itemGroupId,itemCode)
+		 from  Item where itemGroupId = :itemGroupIdParam and companyId=:companyIdParam and status=1  order by itemName]]>
+	</query>
+	
+	<query name="LOAD_ITEM_MASTER_LIST">
+		 <![CDATA[ select new com.xaria.lionerp.common.ItemEntry(itemDisplayName,itemId,itemGroupId,itemCode)
+		 from  Item where itemGroupId = :itemGroupIdParam and companyId=:companyIdParam order by itemName ]]>
+	</query>
+	
+	<query name="GET_CITY_NAME_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(cityName,cityId)
+		 from City where  stateId=:stateIdParam order by cityName]]>		
+	</query>
+	
+	<query name="GET_DEDUCTION_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(deductionName,deductionId)
+		 from DeductionMaster where status = 1]]>		
+	</query>
+	
+	<query name="GET_TAX_LIST">
+		<![CDATA[  from  TaxMaster where status = 1 order by taxGroupId,taxId]]>
+	</query>
+	
+	<query name="GET_TAX_GROUP_LIST">
+		<![CDATA[  from  TaxGroup ]]>
+	</query>
+	
+	<query name="GET_TAX_LIST_BY_GROUP_ID">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(taxName,taxId)
+		 from TaxMaster where  taxGroupId=:taxGroupIdParam and status = 1 ]]>		
+	</query>
+	
+	<query name="GET_SUB_GROUP_LIST">
+	 <![CDATA[ select new com.xaria.finx.common.LabelValue(itemGroupNameDesc,itemGroupId)
+		 from ItemGroup where parentItemGroupId = :parentItemGroupIdParam and itemGroupStatus=1 order by itemGroupNameDesc]]>		
+	</query>
+	
+	<query name="GET_ITEM_GROUP_DETAILS">
+		<![CDATA[  from ItemGroup where parentItemGroupId=0 and itemGroupStatus!=2 order by itemGroupNameDesc asc]]>
+	</query>
+	
+	<query name="GET_ITEM_NAME_SEARCH">
+		<![CDATA[ from ItemGroup where parentItemGroupId=0 and itemGroupNameDesc like :itemGroupNameDescParam
+		 and itemGroupStatus =:itemGroupStatusParam order by itemGroupNameDesc asc]]>
+	</query>
+	
+	</hibernate-mapping>
+	
+	

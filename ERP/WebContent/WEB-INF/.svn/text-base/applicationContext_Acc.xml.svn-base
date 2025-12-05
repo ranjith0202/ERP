@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="
+            http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/aop
+            http://www.springframework.org/schema/aop/spring-aop.xsd">
+            
+	<bean id="jdbcPropertyConfigurer"
+		class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+		<property name="locations">
+			<list>
+				<value>classpath:jdbc.properties</value>
+				<value>classpath:jdbc2.properties</value>
+				<value>classpath:hiber.properties</value>
+			</list>
+		</property>
+	</bean>
+
+	<bean id="dataSource"
+		class="com.xaria.finx.common.XTDataSource"
+		destroy-method="close">
+		<property name="driverClassName">
+			<value>${jdbc.driverClassName}</value>
+		</property>
+		<property name="url">
+			<value>${jdbc.url}</value>
+		</property>
+		<property name="username">
+			<value>${jdbc.username}</value>
+		</property>
+		<property name="password">
+			<value>${jdbc.password}</value>
+		</property>				 
+	</bean>
+	
+	<bean id="dataSourceAcc"
+		class="com.xaria.finx.common.XTDataSourceAcc"
+		destroy-method="close">
+		<property name="driverClassName">
+			<value>${jdbc2.driverClassName}</value>
+		</property>
+		<property name="url">
+			<value>${jdbc2.url}</value>
+		</property>
+		<property name="username">
+			<value>${jdbc2.username}</value>
+		</property>
+		<property name="password">
+			<value>${jdbc2.password}</value>
+		</property>				 
+	</bean>
+	
+	
+	
+	<bean id="sessionFactory"
+		class="org.springframework.orm.hibernate3.LocalSessionFactoryBean" primary="true">
+		<property name="dataSource">
+			<ref local="dataSource" />
+		</property>
+		<property name="mappingDirectoryLocations">
+			<list>
+				<value>classpath:com/xaria/finx/model</value>
+			</list>
+		</property>
+		<property name="hibernateProperties">
+			<props>
+				<prop key="hibernate.dialect">${hibernate.dialect}</prop>
+				<prop key="hibernate.show_sql">true</prop>
+				<prop key="format_sql">true</prop>
+				<prop key="hibernate.cache.use_second_level_cache">false</prop>
+				<prop key="hibernate.connection.zeroDateTimeBehavior">convertToNull</prop>
+			</props>
+		</property>
+	</bean> 
+	
+	
+	<bean id="sessionFactoryAcc"
+		class="org.springframework.orm.hibernate3.LocalSessionFactoryBean">
+		<property name="dataSource">
+			<ref local="dataSourceAcc" />
+		</property>
+		<property name="mappingDirectoryLocations">
+			<list>
+				<value>classpath:com/xaria/erp/accounting</value>
+			</list>
+		</property>
+		<property name="hibernateProperties">
+			<props>
+				<prop key="hibernate.dialect">${hibernate.dialect}</prop>
+				<prop key="hibernate.show_sql">true</prop>
+				<prop key="format_sql">true</prop>
+				<prop key="hibernate.cache.use_second_level_cache">false</prop>
+				<prop key="hibernate.connection.zeroDateTimeBehavior">convertToNull</prop>
+			</props>
+		</property>
+	</bean> 
+
+		<bean id="transactionManager"
+		class="org.springframework.orm.hibernate3.HibernateTransactionManager">
+		<property name="sessionFactory">
+		<ref local="sessionFactory" />
+		</property>
+		</bean>
+
+		<bean id="abstractTxDefinition"
+		class="org.springframework.transaction.interceptor.TransactionProxyFactoryBean"
+		lazy-init="true">
+		<property name="transactionManager">
+		<ref bean="transactionManager" />
+		</property>
+
+		<property name="transactionAttributeSource">
+		<ref bean="transactionAttributeSource" />
+		</property>
+		</bean>
+
+		<bean id="transactionAttributeSource"
+		class="org.springframework.transaction.interceptor.NameMatchTransactionAttributeSource">
+		<property name="properties">
+		<props>
+		<prop key="insert*">PROPAGATION_REQUIRED</prop>
+		<prop key="update*">PROPAGATION_REQUIRED</prop>
+		<prop key="delete*">PROPAGATION_REQUIRED</prop>
+		<prop key="save*">PROPAGATION_REQUIRED</prop>
+		<prop key="remove*">PROPAGATION_REQUIRED</prop>
+		<prop key="create*">PROPAGATION_REQUIRED</prop>
+		<prop key="execute*">PROPAGATION_REQUIRED</prop>
+		<prop key="bulk*">PROPAGATION_REQUIRED</prop>
+		<prop key="*">PROPAGATION_REQUIRED,readOnly</prop>
+		</props>
+		</property>
+		</bean>
+
+
+	<bean id="loggingInterceptor"
+		class="com.xaria.finx.common.LoggingInterceptor" />
+
+	<bean id="loggingAutoProxyCreator"
+		class="org.springframework.aop.framework.autoproxy.BeanNameAutoProxyCreator">
+		<property name="beanNames">
+			<list>
+				<value>*Manager</value>
+				<value>*DAO</value>
+				<value>*roller</value>
+				<value>*</value>
+			</list>
+		</property>
+		<property name="interceptorNames">
+			<value>loggingInterceptor</value>
+		</property>
+	</bean>
+
+
+	<bean id="multipartResolver"
+		class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+		<!-- one of the properties available; the maximum file size in bytes -->
+		<!-- <property name="maxUploadSize">
+			<value>100000</value>
+			</property> -->
+	</bean>
+
+	<bean id="exceptionResolver"
+		class="org.springframework.web.servlet.handler.SimpleMappingExceptionResolver">
+		<property name="exceptionMappings">
+			<props>
+				<prop key="java.lang.Exception">ExceptionPage</prop>
+			</props>
+		</property>
+	</bean>
+
+ 
+ <bean id="masterManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean class="com.xaria.finx.bo.impl.MasterBOImpl">
+			<constructor-arg>
+				<bean class="com.xaria.finx.dao.impl.MasterDAOImpl"
+					autowire="byType"> 
+				</bean>
+			</constructor-arg>
+			</bean>
+		</property>
+	</bean> 
+	
+	<bean id="acctMasterManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean class="com.xaria.erp.accounting.bo.impl.AcctMasterBOImpl">
+			<constructor-arg>
+				<bean class="com.xaria.erp.accounting.dao.impl.AcctMasterDAOImpl"
+					autowire="byType"> 
+				</bean>
+			</constructor-arg>
+			</bean>
+		</property>
+	</bean> 
+	 
+	
+	<bean id="genricDAO"
+		class="com.xaria.finx.dao.impl.GenericDaoHibernate">
+		<constructor-arg value="com.xaria.finx.model.ApplicationKeys"></constructor-arg> 
+		<property name="sessionFactory" ref="sessionFactory"/> 
+	</bean>
+	
+	<bean id="genericManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean class="com.xaria.finx.bo.impl.GenericManagerImpl">
+			<constructor-arg ref="genricDAO"> 
+			</constructor-arg>
+			</bean>
+		</property>
+		
+	</bean>	
+	
+	
+	<bean id="genricDAOAcc"
+		class="com.xaria.erp.accounting.GenericDaoHibernateAcc">
+		<constructor-arg value="com.xaria.erp.accounting.CostCenter"></constructor-arg> 
+		<property name="sessionFactory" ref="sessionFactoryAcc"/> 
+	</bean>
+	
+	 
+
+</beans>

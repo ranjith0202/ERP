@@ -1,0 +1,497 @@
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib
+END
+spring-tx-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-tx-3.1.2.RELEASE.jar
+END
+jstl.jar
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jstl.jar
+END
+dom4j-1.5.2.jar
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/dom4j-1.5.2.jar
+END
+jta.jar
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jta.jar
+END
+jxl-2.6.10.jar
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jxl-2.6.10.jar
+END
+commons-dbcp-1.4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-dbcp-1.4.jar
+END
+jcommon-1.0.17.jar
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jcommon-1.0.17.jar
+END
+TimesNewRoman.jar
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/TimesNewRoman.jar
+END
+jdom.jar
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jdom.jar
+END
+commons-fileupload-1.2.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-fileupload-1.2.1.jar
+END
+jasperreports-fonts-5.2.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jasperreports-fonts-5.2.0.jar
+END
+jersey-core-1.8.jar
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jersey-core-1.8.jar
+END
+poi-scratchpad-3.5-FINAL.jar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/poi-scratchpad-3.5-FINAL.jar
+END
+poi-3.7.jar
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/poi-3.7.jar
+END
+commons-validator.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-validator.jar
+END
+aopalliance-1.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/aopalliance-1.0.jar
+END
+spring-core-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-core-3.1.2.RELEASE.jar
+END
+RG.jar
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/RG.jar
+END
+asm-attrs.jar
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/asm-attrs.jar
+END
+commons-javaflow-20060411.jar
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-javaflow-20060411.jar
+END
+json-lib-2.4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/json-lib-2.4.jar
+END
+commons-digester.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-digester.jar
+END
+commons-discovery.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-discovery.jar
+END
+mail.jar
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/mail.jar
+END
+cglib-nodep-2.2.2.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/cglib-nodep-2.2.2.jar
+END
+xtx.jar
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/xtx.jar
+END
+commons-httpclient.jar
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-httpclient.jar
+END
+spring-hibernate3-2.0.8.jar
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-hibernate3-2.0.8.jar
+END
+hibernate-3.2.3.ga.jar
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/hibernate-3.2.3.ga.jar
+END
+spring-web-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-web-3.1.2.RELEASE.jar
+END
+groovy-all-1.8.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/groovy-all-1.8.0.jar
+END
+spring-asm-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-asm-3.1.2.RELEASE.jar
+END
+arial-pdf.jar
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/arial-pdf.jar
+END
+jaxb-api-2.2.7.jar
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jaxb-api-2.2.7.jar
+END
+mysql-connector-java-5.1.23.jar
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/mysql-connector-java-5.1.23.jar
+END
+velocity-1.7.jar
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/velocity-1.7.jar
+END
+spring-webmvc-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-webmvc-3.1.2.RELEASE.jar
+END
+spring-context-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-context-3.1.2.RELEASE.jar
+END
+jasperreports-5.2.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jasperreports-5.2.0.jar
+END
+spring-beans-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-beans-3.1.2.RELEASE.jar
+END
+spring-context-support-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-context-support-3.1.2.RELEASE.jar
+END
+opencsv-2.3.jar
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/opencsv-2.3.jar
+END
+poi-ooxml-3.5-FINAL.jar
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/poi-ooxml-3.5-FINAL.jar
+END
+commons-io-1.4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-io-1.4.jar
+END
+stax-api-1.0.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/stax-api-1.0.1.jar
+END
+arabic.jar
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/arabic.jar
+END
+jersey-client-1.8.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jersey-client-1.8.jar
+END
+Courier New.jar
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/Courier%20New.jar
+END
+jersey-spring-1.16.jar
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jersey-spring-1.16.jar
+END
+log4j-1.2.9.jar
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/log4j-1.2.9.jar
+END
+commons-collections-3.2.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-collections-3.2.1.jar
+END
+jaxb-impl-2.2.6.jar
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jaxb-impl-2.2.6.jar
+END
+jsr311-api-1.1.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jsr311-api-1.1.1.jar
+END
+mimepull-1.6.jar
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/mimepull-1.6.jar
+END
+jfreechart-1.0.14.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jfreechart-1.0.14.jar
+END
+activation-1.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/activation-1.1.jar
+END
+standard.jar
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/standard.jar
+END
+jaxen-1.1.4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jaxen-1.1.4.jar
+END
+jersey-server-1.8.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jersey-server-1.8.jar
+END
+jasperreports-javaflow-5.2.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jasperreports-javaflow-5.2.0.jar
+END
+spring-orm-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-orm-3.1.2.RELEASE.jar
+END
+jersey-json-1.8.jar
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jersey-json-1.8.jar
+END
+spring-expression-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-expression-3.1.2.RELEASE.jar
+END
+ehcache-1.2.3.jar
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/ehcache-1.2.3.jar
+END
+ezmorph-1.0.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/ezmorph-1.0.1.jar
+END
+asm-3.3.1.jar
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/asm-3.3.1.jar
+END
+ehcache.jar
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/ehcache.jar
+END
+spring-jdbc-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-jdbc-3.1.2.RELEASE.jar
+END
+wstx-asl-3.2.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/wstx-asl-3.2.0.jar
+END
+Consolas.jar
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/Consolas.jar
+END
+commons-pool-1.3.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-pool-1.3.jar
+END
+jasperreports-chart-themes-4.0.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jasperreports-chart-themes-4.0.0.jar
+END
+jersey-multipart-1.8.jar
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/jersey-multipart-1.8.jar
+END
+antlr-2.7.4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/antlr-2.7.4.jar
+END
+connector.jar
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/connector.jar
+END
+itext-4.2.0.jar
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/itext-4.2.0.jar
+END
+dwr.jar
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/dwr.jar
+END
+commons-lang-2.6.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-lang-2.6.jar
+END
+commons-logging-1.0.4.jar
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-logging-1.0.4.jar
+END
+spring-aop-3.1.2.RELEASE.jar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/spring-aop-3.1.2.RELEASE.jar
+END
+commons-beanutils.jar
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/commons-beanutils.jar
+END
+groovy-all-1.7.5.jar
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/WEB-INF/lib/groovy-all-1.7.5.jar
+END

@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/template/tags/templates
+END
+InsertTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/template/tags/templates/InsertTag.java
+END
+PutTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/template/tags/templates/PutTag.java
+END
+GetTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/template/tags/templates/GetTag.java
+END

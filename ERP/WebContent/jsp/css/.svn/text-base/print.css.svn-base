@@ -1,0 +1,41 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { padding: 0px; margin: 0px; font-family:Verdana, Geneva, sans-serif; font-size: 11px; background-color:#0282c1; }
+
+.cyanBg { color: #FFF; padding-left: 15px; padding-right: 15px; font-weight: bold; padding-top:0px; padding-bottom: 5px; }
+
+#content { background-color: #FFFFFF; padding: 0px; border-left: 7px solid #0282c1; border-right: 7px solid #0282c1; }
+
+.pageTitleBg { background-image:url(../images/pageTitleBg.gif); }
+.pageTitle { padding: 13px 18px 10px 20px; color: #333; font-weight: bold; font-family:Arial, Helvetica, sans-serif; font-size: 13px; }
+
+#contentInfo { padding: 5px 20px 20px 20px; font-size: 11px;}
+
+.userDisplay { color: #FFFFFF; text-align:right; padding-right: 18px; padding-top: 8px; font-size: 11px;}
+
+.secHead { font-family: Verdana, Geneva, sans-serif; font-size: 11px; font-weight:bold; color:#000731; background-color: #c3e1ff; }
+
+.labelBg { background-color: #eaf4fe; border: 1px solid #b7caf5; }
+
+.labelBgNumber { background-color: #eaf4fe; border: 1px solid #b7caf5; text-align:right; }
+
+.labelBgBold { background-color: #eaf4fe; border: 1px solid #b7caf5; font-weight: bold; text-align:center; }
+
+.labelInfo { background-color: #FFF; border: 1px solid #b7caf5;border-right-width: 0px }
+
+.labelInfoNumber{ background-color: #FFF; border: 1px solid #b7caf5; text-align:right; }
+
+.gridLabelInfo { background-color: #FFF; border: 1px solid #b7caf5;border-right-width: 0px;text-align:center; }
+
+#contentBoxBg { background-image:url(../images/contentBox-bg.jpg); background-repeat:no-repeat; width: 588px; height: 279px; }
+
+#producText { position:relative; float: right; width: 202px; margin-top: 88px; margin-right: 34px; font-size: 12px; line-height: 16px; }
+#newProduct { position:relative; float: left; width: 170px; position:relative; margin-left:	60px; margin-top: 150px; }
+
+.tabTableBorder { font-family: Verdana, Geneva, sans-serif; font-size: 11px; border-collapse:collapse; border: 1px solid #b7caf5; border-bottom: 3px solid #b7caf5; }
+.tabTableGridBorder { font-family: Verdana, Geneva, sans-serif; font-size: 11px; border-collapse:collapse; border: 1px solid #b7caf5; border-bottom: 1px solid #b7caf5; }
+
+.rowOne { background-color: #f2fdcb; color: #404040; font-size: 13px; font-family: Arial, Helvetica, sans-serif; }
+.rowTwo { background-color: #e7f6b2; color: #404040; font-size: 13px; font-family: Arial, Helvetica, sans-serif; }
+

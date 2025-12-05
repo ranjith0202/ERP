@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="
+            http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/aop
+            http://www.springframework.org/schema/aop/spring-aop.xsd">
+            
+ <bean id="serviceManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean  class="com.xaria.finx.bo.impl.ServicesBOImpl">
+			<constructor-arg>
+				<bean id="genericDAO" class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+					autowire="byType">
+					<constructor-arg value="com.xaria.finx.model.ApplicationKeys"></constructor-arg>
+				</bean>
+			</constructor-arg>
+				<!--<property name="masterAtManager"><ref bean="masterAtManager"/></property>
+			--></bean>		
+		</property>
+</bean>	
+
+
+<bean id="userServiceManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean  class="com.xaria.finx.bo.impl.UserServicesBOImpl">
+			<constructor-arg>
+				<bean id="genericUserDao" class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+					autowire="byType">
+					<constructor-arg value="com.xaria.finx.model.UserMaster"></constructor-arg>
+				</bean>
+			</constructor-arg>		
+				<property name="userAuditManager"><ref bean="userAuditManager"/></property>	
+				<property name="masterManager" ref="masterManager"/>  			
+			</bean> 
+		</property>
+</bean>
+ 
+<bean id="userAuditManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean  class="com.xaria.finx.bo.impl.UserAudittrailServiceImpl">
+			<constructor-arg>
+				<bean id="genericUatsDAO" class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+					autowire="byType">
+					<constructor-arg value="com.xaria.finx.model.UserAudittrail"></constructor-arg>
+				</bean>
+			</constructor-arg>
+			
+			</bean>
+		</property>
+</bean>	
+
+<bean id="purchaseManager" parent="abstractTxDefinition">
+	<property name="target">
+		<bean  class="com.xaria.finx.bo.impl.PurchaseBOImpl">
+		<constructor-arg>
+			<bean id="genericPurchaseDAO" class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+				autowire="byType">
+				<constructor-arg value="com.xaria.finx.model.ApplicationKeys"></constructor-arg>
+			</bean>
+		</constructor-arg>
+		</bean>
+	</property>
+</bean>
+
+<bean id="purchaseInvManager" parent="abstractTxDefinition">
+	<property name="target">
+		<bean  class="com.xaria.finx.bo.impl.PurchaseInvBOImpl">
+		<constructor-arg>
+			<bean id="genericPurchaseDAO" class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+				autowire="byType">
+				<constructor-arg value="com.xaria.finx.model.ApplicationKeys"></constructor-arg>
+			</bean>
+		</constructor-arg>
+		</bean>
+	</property>
+</bean>
+
+<bean id="grnManager" parent="abstractTxDefinition">
+	<property name="target">
+		<bean  class="com.xaria.finx.bo.impl.GrnBOImpl">
+		<constructor-arg>
+			<bean id="genericGrnDAO" class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+				autowire="byType">
+				<constructor-arg value="com.xaria.finx.model.ApplicationKeys"></constructor-arg>
+			</bean>
+		</constructor-arg>
+		</bean>
+	</property>
+</bean>
+</beans>

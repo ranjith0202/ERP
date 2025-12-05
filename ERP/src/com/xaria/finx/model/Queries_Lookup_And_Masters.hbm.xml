@@ -1,0 +1,33 @@
+
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>  
+
+
+	<query name="LOAD_BRANCH_LIST">
+		 <![CDATA[ select new com.xaria.finx.common.LabelValue(branchCode ||'/'|| branchName,branchId)
+		 from BranchMaster where status = 1 order by branchName]]>
+	</query>
+	
+	<query name="LOAD_SCREEN_LIST_NEWLABEL">
+		 <![CDATA[ select new com.xaria.finx.common.NewLabelValue(screenObj.formName,screenObj.formId)
+		 from  ScreenMaster screenObj where formId not in(101,100,104) order by screenObj.formName]]>
+	</query>
+	
+	<query name="GET_USER_SETTING">
+		<![CDATA[from UserSecuritySettings where userSecSettingsId = :userIdParam]]>
+	</query>
+	
+	<query name="GET_MODULE_LIST">
+		<![CDATA[  from  ModuleMaster where moduleId =:moduleIdParam ]]>
+	</query>
+	
+	<query name="LOAD_STAFF_ROLE_LIST">
+		 <![CDATA[ select new com.xaria.finx.common.LabelValue(roleObj.roleCode,roleObj.roleId)
+		 from  RoleMaster roleObj where roleObj.roleId > 1 and roleObj.roleStatus=1 order by roleObj.roleCode]]>
+	</query>
+	
+</hibernate-mapping>

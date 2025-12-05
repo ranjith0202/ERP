@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.StockInwardHdr"
+		table="stock_inward_hdr">
+
+		<id name="stInId" column="st_in_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="stInNo" type="string" update="true" insert="true" 
+		column="st_in_no" not-null="false" unique="true" />
+	
+		<property name="stInDate" type="date"
+		update="true" insert="true" column="st_in_date" not-null="false"
+		unique="true" />
+						
+	    <property name="stockAreaId" type="long"
+		update="true" insert="true" column="stock_area_id" not-null="false"
+		unique="false" />
+		        
+		<property name="transferType" type="char"
+		update="true" insert="true" column="transfer_type" not-null="false"
+		unique="false" />
+		
+		<property name="deptId" type="long"
+		update="true" insert="true" column="dept_id" not-null="false"
+		unique="false" />
+		
+		<property name="fromStockAreaId" type="long"
+		update="true" insert="true" column="from_stock_area_id" not-null="false"
+		unique="false" />
+		
+		<property name="refNo" type="string"
+		update="true" insert="true" column="ref_no" not-null="false"
+		unique="false" />
+		
+		<property name="remarks" type="string"
+		update="true" insert="true" column="remarks" not-null="false"
+		unique="false" />
+		
+		<property name="sentBy" type="string"
+		update="true" insert="true" column="sent_by" not-null="false"
+		unique="false" />
+		
+		<property name="receivedBy" type="string"
+		update="true" insert="true" column="received_by" not-null="false"
+		unique="false" />
+		
+		<property name="noItems" type="int"
+		update="true" insert="true" column="no_items" not-null="false"
+		unique="false" />
+		
+		<property name="totalQty" type="double"
+		update="true" insert="true" column="total_qty" not-null="false"
+		unique="false" />
+		
+		<property name="branchId" type="long"
+		update="true" insert="true" column="branch_id" not-null="false"
+		unique="false" />
+		
+		<property name="finYearId" type="long"
+		update="true" insert="true" column="fin_year_id" not-null="false"
+		unique="false" />
+		
+		
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+		
+		<property name="companyId" type="long"
+		update="true" insert="true" column="company_id" not-null="false"
+		unique="false" />
+		
+			<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+		
+	</class>
+
+</hibernate-mapping>

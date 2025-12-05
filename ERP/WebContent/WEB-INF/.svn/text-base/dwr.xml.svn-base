@@ -1,0 +1,146 @@
+<!DOCTYPE dwr PUBLIC
+    "-//GetAhead Limited//DTD Direct Web Remoting 2.0//EN"
+    "http://directwebremoting.org/schema/dwr20.dtd">
+<dwr>
+	<allow> 
+	
+	<create creator="new" javascript="ItemGroupController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.ItemGroupController"/>
+		<include  method="getItemGroupList" />
+		
+	</create>
+	
+	<create creator="new" javascript="ItemLookupController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.ItemLookupController"/>
+		<include  method="getItemGroupListByCode" />
+		<include  method="getParentItemGroupNavigationt" />
+		<include  method="getItemListByGroup" />
+		<include  method="getItemObj" />
+		<include  method="getItemRate" />
+		<include  method="getAvilableQtyList" />
+		<include  method="getWareHouseId" />	
+		
+	</create>
+	
+	<create creator="new" javascript="ItemMasterLookupController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.ItemMasterLookupController"/>
+		<include  method="getItemGroupListByCode" />
+		<include  method="getParentItemGroupNavigationt" />
+		<include  method="getItemListByGroup" />
+		<include  method="getItemObj" />
+		<include  method="getItemRate" />
+		<include  method="getAvilableQtyList" />
+		<include  method="getWareHouseId" />
+		<include method="getItemMaster"/>	
+		
+	</create>
+	
+	<create creator="new" javascript="StockAreaController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.StockAreaController"/>
+		<include  method="getState" />	
+	</create>
+	
+	<create creator="new" javascript="SupplierController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.SupplierController"/>
+		<include  method="getState" />	
+		<include  method="getCity" />	
+	</create>
+	
+	<create creator="new" javascript="CityController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.CityController"/>
+		<include  method="getState" />	
+	</create>
+	
+   <create creator="new" javascript="SupplierRepController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.SupplierRepController"/>
+		<include  method="getState" />	
+		<include  method="getCity" />	
+	</create>	
+	
+	<create creator="new" javascript="TransporterController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.TransporterController"/>
+		<include  method="getState" />	
+	</create>
+	
+    <create creator="new" javascript="TransporterRepController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.TransporterRepController"/>
+		<include  method="getState" />	
+	</create>  
+	
+	<create creator="new" javascript="CompanyController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.CompanyController"/>
+		<include  method="getState" />	
+	</create>
+
+	<create creator="new" javascript="BranchMasterController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.BranchMasterController"/>
+		<include  method="getState" />	
+	</create>
+	
+	<create creator="new" javascript="UserMasterController" scope="request">
+		<param name="class" value="com.xaria.finx.controller.UserMasterController"/>
+		<include  method="getBranch" />	
+	</create>
+	
+	<create creator="new" javascript="PurchaseOrderController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.PurchaseOrderController"/>
+		<include  method="getItemCode" />	
+		<include  method="getItemRate" />
+		<include  method="getItemQtyRate" />
+		
+	</create>
+	
+	<create creator="new" javascript="PurchaseRequestController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.PurchaseRequestController"/>
+		<include  method="getItemCode" />	
+	</create>
+	<create creator="new" javascript="GrnController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.GrnController"/>
+		<include  method="getItemCode" />
+	</create>
+	
+	<create creator="new" javascript="GrnWithoutPoController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.GrnWithoutPoController"/>
+		<include  method="getItemCode" />
+	</create>
+	
+	<create creator="new" javascript="ItemRateController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.ItemRateController"/>
+		<include  method="calculatePrice" />
+	</create>
+	
+	<create creator="new" javascript="PurchaseInvController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.PurchaseInvController"/>
+		<include  method="calculatePrice" />
+		<include method="clearDedutionList"/>
+		<include method="getDeductionDtls"/>
+	</create>
+	
+	<create creator="new" javascript="ItemSearchController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.ItemSearchController"/>
+		<include  method="getSubGroup" />
+	</create>
+	
+	<create creator="new" javascript="ItemController" scope="request">
+		<param name="class" value="com.xaria.lionerp.controller.ItemController"/>
+		<include  method="getSubGroup" />
+	</create>
+	
+		<convert converter="bean" match="com.xaria.lionerp.common.ItemEntry"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.Uom"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.RecordModifier"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.Item"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.ItemGroup"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.StockArea"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.Supplier"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.Company"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.BranchMaster"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.Transporter"/>
+		<convert converter="bean" match="com.xaria.finx.common.LabelValue"/>
+		<convert converter="bean" match="com.xaria.finx.model.UserMaster"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.GrnHdr"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.ItemRateHdr"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.PurchaseInvoiceDtl"/>
+		<convert converter="bean" match="com.xaria.lionerp.model.PurchaseInvoiceDetuctDtl"/>
+	</allow>
+</dwr>

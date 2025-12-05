@@ -1,0 +1,533 @@
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/143/src/com/xaria/lionerp/model
+END
+Uom.java
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Uom.java
+END
+Department.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Department.java
+END
+State.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/State.hbm.xml
+END
+PurchaseOrderHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PurchaseOrderHdr.java
+END
+Transporter.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/11/src/com/xaria/lionerp/model/Transporter.hbm.xml
+END
+TaxMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/TaxMaster.java
+END
+ItemRateHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/ItemRateHdr.java
+END
+StockInwardHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/StockInwardHdr.hbm.xml
+END
+DeductionMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/99/src/com/xaria/lionerp/model/DeductionMaster.hbm.xml
+END
+PurchasePaymentDetail.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/114/src/com/xaria/lionerp/model/PurchasePaymentDetail.hbm.xml
+END
+PendingPOReport.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/53/src/com/xaria/lionerp/model/PendingPOReport.java
+END
+PurchaseOrderTax.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/PurchaseOrderTax.java
+END
+Uom.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Uom.hbm.xml
+END
+GrnHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/67/src/com/xaria/lionerp/model/GrnHdr.java
+END
+Approval.java
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/15/src/com/xaria/lionerp/model/Approval.java
+END
+PurchaseOrderHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/143/src/com/xaria/lionerp/model/PurchaseOrderHdr.hbm.xml
+END
+Currency.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Currency.java
+END
+PurchasePaymentHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/114/src/com/xaria/lionerp/model/PurchasePaymentHdr.hbm.xml
+END
+ItemRateHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/121/src/com/xaria/lionerp/model/ItemRateHdr.hbm.xml
+END
+StockInwardDtll.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/StockInwardDtll.hbm.xml
+END
+TaxMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/TaxMaster.hbm.xml
+END
+PurchaseOrderDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/PurchaseOrderDtl.hbm.xml
+END
+ItemRateDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/ItemRateDtl.hbm.xml
+END
+Supplier.java
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/65/src/com/xaria/lionerp/model/Supplier.java
+END
+Country.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Country.java
+END
+GrnHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/67/src/com/xaria/lionerp/model/GrnHdr.hbm.xml
+END
+City.java
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/64/src/com/xaria/lionerp/model/City.java
+END
+PICourierStatusDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PICourierStatusDtl.java
+END
+AutoNumberDailyHistory.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/AutoNumberDailyHistory.hbm.xml
+END
+StockOutwardHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/StockOutwardHdr.hbm.xml
+END
+ItemGroup.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/141/src/com/xaria/lionerp/model/ItemGroup.java
+END
+GrnDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/8/src/com/xaria/lionerp/model/GrnDtl.hbm.xml
+END
+ItemTaxDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/ItemTaxDtl.java
+END
+PurchaseReqHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PurchaseReqHdr.java
+END
+StockOutwardDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/StockOutwardDtl.hbm.xml
+END
+PurchaseOrderInfo.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/86/src/com/xaria/lionerp/model/PurchaseOrderInfo.java
+END
+StockInwardHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/15/src/com/xaria/lionerp/model/StockInwardHdr.java
+END
+Department.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Department.hbm.xml
+END
+DeductionMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/99/src/com/xaria/lionerp/model/DeductionMaster.java
+END
+Company.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Company.hbm.xml
+END
+Info.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/139/src/com/xaria/lionerp/model/Info.java
+END
+PurchaseInvoiceDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PurchaseInvoiceDtl.java
+END
+City.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/64/src/com/xaria/lionerp/model/City.hbm.xml
+END
+StockOutwardDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/StockOutwardDtl.java
+END
+ItemRateDtlHistory.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/112/src/com/xaria/lionerp/model/ItemRateDtlHistory.java
+END
+PurchaseReqHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/PurchaseReqHdr.hbm.xml
+END
+PurchaseInvoiceDetuctDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/model/PurchaseInvoiceDetuctDtl.java
+END
+PICourierStatus.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PICourierStatus.java
+END
+PurchasePaymentHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/114/src/com/xaria/lionerp/model/PurchasePaymentHdr.java
+END
+ItemOpeningStock.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/ItemOpeningStock.hbm.xml
+END
+PurchaseOrderTax.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/PurchaseOrderTax.hbm.xml
+END
+PurchaseOrderDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/133/src/com/xaria/lionerp/model/PurchaseOrderDtl.java
+END
+StockArea.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/94/src/com/xaria/lionerp/model/StockArea.java
+END
+ItemRateDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/ItemRateDtl.java
+END
+FinYear.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/FinYear.hbm.xml
+END
+Item.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/141/src/com/xaria/lionerp/model/Item.hbm.xml
+END
+Transporter.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/11/src/com/xaria/lionerp/model/Transporter.java
+END
+ItemRateDtlHistory.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/112/src/com/xaria/lionerp/model/ItemRateDtlHistory.hbm.xml
+END
+AutoNumberDailyHistory.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/AutoNumberDailyHistory.java
+END
+Supplier.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/65/src/com/xaria/lionerp/model/Supplier.hbm.xml
+END
+Country.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Country.hbm.xml
+END
+PurchaseInvoiceDetuctDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/model/PurchaseInvoiceDetuctDtl.hbm.xml
+END
+GrnDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/8/src/com/xaria/lionerp/model/GrnDtl.java
+END
+PurchasePaymentDetail.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/114/src/com/xaria/lionerp/model/PurchasePaymentDetail.java
+END
+BranchMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/BranchMaster.hbm.xml
+END
+FinYear.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/FinYear.java
+END
+TaxGroup.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/TaxGroup.hbm.xml
+END
+ItemGroup.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/ItemGroup.hbm.xml
+END
+StockArea.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/94/src/com/xaria/lionerp/model/StockArea.hbm.xml
+END
+ItemTaxDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/121/src/com/xaria/lionerp/model/ItemTaxDtl.hbm.xml
+END
+AutoNumber.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/AutoNumber.hbm.xml
+END
+Company.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Company.java
+END
+PurchaseInvoiceHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PurchaseInvoiceHdr.hbm.xml
+END
+BranchMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/BranchMaster.java
+END
+TaxGroup.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/model/TaxGroup.java
+END
+purchaseReqDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/purchaseReqDtl.hbm.xml
+END
+Currency.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/Currency.hbm.xml
+END
+StockReport.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/33/src/com/xaria/lionerp/model/StockReport.java
+END
+PurchaseInvoiceDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PurchaseInvoiceDtl.hbm.xml
+END
+State.java
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/State.java
+END
+AutoNumber.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/AutoNumber.java
+END
+ItemOpeningStock.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/24/src/com/xaria/lionerp/model/ItemOpeningStock.java
+END
+PurchaseInvoiceHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/PurchaseInvoiceHdr.java
+END
+PurchaseReqDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/PurchaseReqDtl.java
+END
+StockOutwardHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/140/src/com/xaria/lionerp/model/StockOutwardHdr.java
+END
+StockInwardDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/StockInwardDtl.java
+END
+RecordModifier.java
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/model/RecordModifier.java
+END
+Item.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/141/src/com/xaria/lionerp/model/Item.java
+END

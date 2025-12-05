@@ -1,0 +1,95 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/115/src/com/xaria/lionerp/validator
+END
+DeductionMasterValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/LIONERP/!svn/ver/99/src/com/xaria/lionerp/validator/DeductionMasterValidator.java
+END
+CurrencyValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/CurrencyValidator.java
+END
+ItemValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/ItemValidator.java
+END
+UomValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/UomValidator.java
+END
+SupplierValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/SupplierValidator.java
+END
+DepartmentValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/DepartmentValidator.java
+END
+CountryValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/CountryValidator.java
+END
+XTGridValidation.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/115/src/com/xaria/lionerp/validator/XTGridValidation.java
+END
+PurchaseOrderValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/LIONERP/!svn/ver/115/src/com/xaria/lionerp/validator/PurchaseOrderValidator.java
+END
+CityValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/64/src/com/xaria/lionerp/validator/CityValidator.java
+END
+BranchMasterValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/BranchMasterValidator.java
+END
+BaseValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/101/src/com/xaria/lionerp/validator/BaseValidator.java
+END
+StockAreaValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/StockAreaValidator.java
+END
+StateValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/StateValidator.java
+END
+TransporterValidator.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/validator/TransporterValidator.java
+END

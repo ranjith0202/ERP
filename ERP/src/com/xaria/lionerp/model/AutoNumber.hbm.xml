@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.AutoNumber"
+		table="auto_number">
+
+		<id name="id" column="auto_num_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="transCode" type="string" update="true" insert="true" 
+		column="trans_code" not-null="false" unique="true" />
+	
+		<property name="prefixCode" type="string"
+		update="true" insert="true" column="prefix_code" not-null="false"
+		unique="true" />
+						
+	    <property name="autoNumber" type="java.lang.Long"
+		update="true" insert="true" column="auto_num" not-null="false"
+		unique="false" />
+		        
+		<property name="comapanyId" type="java.lang.Long"
+		update="true" insert="true" column="company_id" not-null="false"
+		unique="false" />
+		
+		<property name="branchId" type="java.lang.Long"
+		update="true" insert="true" column="branch_id" not-null="false"
+		unique="false" />
+		
+		<property name="finYearId" type="java.lang.Long"
+		update="true" insert="true" column="fin_year_id" not-null="false"
+		unique="false" />
+		
+	</class>
+
+</hibernate-mapping>

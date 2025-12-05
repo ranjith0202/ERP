@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.MyFavouriteConfigDtl"
+		table="app_user_favourite_dtl"> 
+
+		<id name="favouriteDtlId" column="favourite_dtl_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		
+		<property name="favouriteId" type="long"
+		update="false" insert="false" column="favourite_hdr_id" not-null="false"
+		unique="true" />
+		
+		
+		<property name="formId" type="long"
+		update="true" insert="true" column="form_id" not-null="false"
+		unique="true" />
+		
+		<property name="roleId" type="long"
+		update="true" insert="true" column="role_id" not-null="false"
+		unique="true" />
+			
+		<property name="displayOrder" type="long"
+		update="true" insert="true" column="display_order" not-null="false"
+		unique="true" />
+			
+	   <many-to-one name="favouriteConfigHdrObj" class="com.xaria.finx.model.MyFavouriteConfigHdr" lazy="false" insert="true" update="true">
+          <column name="favourite_hdr_id" not-null="true" />
+       </many-to-one>
+		
+		 
+	</class>
+
+</hibernate-mapping>

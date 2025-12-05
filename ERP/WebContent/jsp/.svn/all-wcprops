@@ -1,0 +1,635 @@
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/LIONERP/!svn/ver/144/WebContent/jsp
+END
+PopUpErrorMsg.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/PopUpErrorMsg.jsp
+END
+Approval.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/Approval.jsp
+END
+ItemGroupNew.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/144/WebContent/jsp/ItemGroupNew.jsp
+END
+UserSecuritySettings.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/UserSecuritySettings.jsp
+END
+Home.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Home.jsp
+END
+PageDesignerReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/PageDesignerReport.jsp
+END
+GrnDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/87/WebContent/jsp/GrnDtl.jsp
+END
+HomeOne.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/HomeOne.jsp
+END
+UserMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/2/WebContent/jsp/UserMaster.jsp
+END
+UserRights.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/UserRights.jsp
+END
+MyFavouriteConfig.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/MyFavouriteConfig.jsp
+END
+XTTransButtonControl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/XTTransButtonControl.jsp
+END
+ItemType.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/144/WebContent/jsp/ItemType.jsp
+END
+MemberLookup.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/MemberLookup.jsp
+END
+Department.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Department.jsp
+END
+MessagePanel.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/MessagePanel.jsp
+END
+Menu.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Menu.jsp
+END
+XTMasterButtonControl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/2/WebContent/jsp/XTMasterButtonControl.jsp
+END
+ItemRateSettingReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/90/WebContent/jsp/ItemRateSettingReport.jsp
+END
+PICourierStatus.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/PICourierStatus.jsp
+END
+Company.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/2/WebContent/jsp/Company.jsp
+END
+index.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/index.jsp
+END
+MailCompose.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/MailCompose.jsp
+END
+ChangePassword.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ChangePassword.jsp
+END
+ItemRateSetting.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/ItemRateSetting.jsp
+END
+Login.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/LIONERP/!svn/ver/49/WebContent/jsp/Login.jsp
+END
+City.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/LIONERP/!svn/ver/64/WebContent/jsp/City.jsp
+END
+GrnWithoutPo.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/101/WebContent/jsp/GrnWithoutPo.jsp
+END
+TransporterView.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/110/WebContent/jsp/TransporterView.jsp
+END
+QryAnalyzer.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/QryAnalyzer.jsp
+END
+ItemOpeningStock.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/87/WebContent/jsp/ItemOpeningStock.jsp
+END
+PurchaseRequest.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/60/WebContent/jsp/PurchaseRequest.jsp
+END
+ProjectTemplateHomeNew.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ProjectTemplateHomeNew.jsp
+END
+PurchaseInvoice.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/PurchaseInvoice.jsp
+END
+ItemReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/28/WebContent/jsp/ItemReport.jsp
+END
+TransporterReportPop.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/87/WebContent/jsp/TransporterReportPop.jsp
+END
+Item.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/LIONERP/!svn/ver/141/WebContent/jsp/Item.jsp
+END
+LoginAudit.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/LoginAudit.jsp
+END
+InvApproval.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/InvApproval.jsp
+END
+PurchaseOrderReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/51/WebContent/jsp/PurchaseOrderReport.jsp
+END
+Country.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/LIONERP/!svn/ver/12/WebContent/jsp/Country.jsp
+END
+Supplier.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/LIONERP/!svn/ver/94/WebContent/jsp/Supplier.jsp
+END
+PurchaseOrder.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/PurchaseOrder.jsp
+END
+PageDesignerHome.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/49/WebContent/jsp/PageDesignerHome.jsp
+END
+LoginRemover.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/LoginRemover.jsp
+END
+BranchMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/35/WebContent/jsp/BranchMaster.jsp
+END
+ItemRate.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/135/WebContent/jsp/ItemRate.jsp
+END
+ItemGroup.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/107/WebContent/jsp/ItemGroup.jsp
+END
+StockArea.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/35/WebContent/jsp/StockArea.jsp
+END
+RelationshipMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/RelationshipMaster.jsp
+END
+MailSetting.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/MailSetting.jsp
+END
+PoSupReportPop.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/90/WebContent/jsp/PoSupReportPop.jsp
+END
+include.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/include.jsp
+END
+PoApproval.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/139/WebContent/jsp/PoApproval.jsp
+END
+PurchaseInvDeductDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/109/WebContent/jsp/PurchaseInvDeductDtl.jsp
+END
+AccDuplicateBond.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/AccDuplicateBond.jsp
+END
+PpApproval.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/115/WebContent/jsp/PpApproval.jsp
+END
+Grn.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/LIONERP/!svn/ver/112/WebContent/jsp/Grn.jsp
+END
+PurchaseRequestDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/88/WebContent/jsp/PurchaseRequestDtl.jsp
+END
+XTButtonControl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/XTButtonControl.jsp
+END
+Currency.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Currency.jsp
+END
+Info.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Info.jsp
+END
+PageDesigner.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/PageDesigner.jsp
+END
+BusinessTypeJSPComponent.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/BusinessTypeJSPComponent.jsp
+END
+ErrorMsg.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ErrorMsg.jsp
+END
+PoItmReportPop.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/90/WebContent/jsp/PoItmReportPop.jsp
+END
+LoginAuditDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/LoginAuditDtl.jsp
+END
+PageDesignerNew.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/PageDesignerNew.jsp
+END
+PendingPOReportView.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/73/WebContent/jsp/PendingPOReportView.jsp
+END
+Bank.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Bank.jsp
+END
+ProjectTemplateHome.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ProjectTemplateHome.jsp
+END
+UserAuditRep.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/UserAuditRep.jsp
+END
+QueryGenerateReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/QueryGenerateReport.jsp
+END
+GrnWithOutPoDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/111/WebContent/jsp/GrnWithOutPoDtl.jsp
+END
+State.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/LIONERP/!svn/ver/3/WebContent/jsp/State.jsp
+END
+PurchaseOrderReportPop.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/93/WebContent/jsp/PurchaseOrderReportPop.jsp
+END
+Transporter.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/94/WebContent/jsp/Transporter.jsp
+END
+HeaderReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/HeaderReport.jsp
+END
+ItemSearch.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/141/WebContent/jsp/ItemSearch.jsp
+END
+LookupMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/LookupMaster.jsp
+END
+Header.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/49/WebContent/jsp/Header.jsp
+END
+PurchasePayDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/115/WebContent/jsp/PurchasePayDtl.jsp
+END
+ReloadCache.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ReloadCache.jsp
+END
+DeductionMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/112/WebContent/jsp/DeductionMaster.jsp
+END
+LoginAuditReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/LoginAuditReport.jsp
+END
+ExceptionPage.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ExceptionPage.jsp
+END
+PurchaseInvDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/PurchaseInvDtl.jsp
+END
+Branch.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/Branch.jsp
+END
+ProjectReportTemplate.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ProjectReportTemplate.jsp
+END
+SupplierView.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/66/WebContent/jsp/SupplierView.jsp
+END
+Uom.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/LIONERP/!svn/ver/3/WebContent/jsp/Uom.jsp
+END
+ProjectTemplate.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ProjectTemplate.jsp
+END
+ItemLookupMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/112/WebContent/jsp/ItemLookupMaster.jsp
+END
+ItemMasterLookup.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/34/WebContent/jsp/ItemMasterLookup.jsp
+END
+ResetPassword.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ResetPassword.jsp
+END
+BroadCastMessage.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/BroadCastMessage.jsp
+END
+ItemGroupReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/ItemGroupReport.jsp
+END
+PurchasePayment.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/115/WebContent/jsp/PurchasePayment.jsp
+END
+PICourierStatusDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/PICourierStatusDtl.jsp
+END
+PurchaseOrderDtl.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/140/WebContent/jsp/PurchaseOrderDtl.jsp
+END
+RoleMaster.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/2/WebContent/jsp/RoleMaster.jsp
+END
+MenuHome.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/LIONERP/!svn/ver/1/WebContent/jsp/MenuHome.jsp
+END
+SupplierReportPop.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/89/WebContent/jsp/SupplierReportPop.jsp
+END
+StockReport.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/101/WebContent/jsp/StockReport.jsp
+END
+UserUpdate.jsp
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/LIONERP/!svn/ver/2/WebContent/jsp/UserUpdate.jsp
+END

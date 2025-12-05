@@ -1,0 +1,804 @@
+
+
+DROP TABLE IF EXISTS `lionerp`.`form`;
+CREATE TABLE  `lionerp`.`form` (
+  `form_id` int(10) unsigned NOT NULL auto_increment,
+  `form_name` varchar(45) NOT NULL,
+  `form_url` varchar(45) NOT NULL,
+  PRIMARY KEY  (`form_id`)
+) ENGINE=MyISAM AUTO_INCREMENT=2064 DEFAULT CHARSET=latin1;
+
+
+
+
+DROP TABLE IF EXISTS `lionerp`.`app_user_master`;
+CREATE TABLE  `lionerp`.`app_user_master` (
+  `user_id` int(10) unsigned NOT NULL auto_increment,
+  `role_id` int(11) NOT NULL,
+  `user_name` varchar(20) NOT NULL,
+  `short_name` varchar(50) default NULL,
+  `password` varchar(200) default NULL,
+  `home_branch` int(10) unsigned default NULL,
+  `last_visited_date` datetime default NULL,
+  `user_status` int(10) unsigned NOT NULL default '1',
+  `force_pwd_status` char(1) default NULL,
+  `unsuccess_attempt` int(11) default '0',
+  `reason_for_lockout` int(11) default NULL,
+  `all_branch_status` int(10) unsigned default NULL,
+  `remarks` varchar(500) default NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(10) unsigned default NULL,
+  `modified_time` datetime default NULL,
+  `last_pwd_reset` date default NULL,
+  `user_type` char(1) NOT NULL default 'A',
+  `visited_once` char(1) NOT NULL default 'N',
+  PRIMARY KEY  (`user_id`),
+  KEY `branch_indx` (`all_branch_status`),
+  KEY `default_branch_index` (`home_branch`),
+  KEY `fk_role_id` (`role_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=156 DEFAULT CHARSET=latin1 ROW_FORMAT=DYNAMIC;
+
+
+
+DROP TABLE IF EXISTS `lionerp`.`role`;
+CREATE TABLE  `lionerp`.`role` (
+  `role_id` int(10) unsigned NOT NULL auto_increment,
+  `role_code` varchar(20) NOT NULL,
+  `role_desc` varchar(45) NOT NULL,
+  `role_status` int(10) unsigned NOT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(10) unsigned default NULL,
+  `modified_time` datetime default NULL,
+  PRIMARY KEY  (`role_id`),
+  KEY `role_code_index` (`role_code`),
+  KEY `role_status_index` (`role_status`)
+) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=latin1;
+
+
+
+DROP TABLE IF EXISTS `lionerp`.`role_screen`;
+CREATE TABLE  `lionerp`.`role_screen` (
+  `role_screen_id` int(11) NOT NULL auto_increment,
+  `role_id` int(11) NOT NULL,
+  `screen_id` int(11) NOT NULL,
+  PRIMARY KEY  (`role_screen_id`),
+  KEY `role_index` (`role_id`),
+  KEY `screen_index` (`screen_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=23269 DEFAULT CHARSET=latin1;
+
+
+DROP TABLE IF EXISTS `lionerp`.`app_login_audit`;
+CREATE TABLE  `lionerp`.`app_login_audit` (
+  `audit_id` int(10) unsigned NOT NULL auto_increment,
+  `user_id` int(11) NOT NULL,
+  `login_time` datetime NOT NULL,
+  `logout_time` datetime default NULL,
+  `ip_address` varchar(30) NOT NULL,
+  `login_type` int(11) default NULL,
+  PRIMARY KEY  (`audit_id`),
+  KEY `fk_user_id` (`user_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=169443 DEFAULT CHARSET=latin1;
+
+DROP TABLE IF EXISTS `lionerp`.`app_application_keys`;
+CREATE TABLE  `lionerp`.`app_application_keys` (
+  `key_id` int(100) NOT NULL auto_increment,
+  `key_list` varchar(20) default NULL,
+  `key_code` varchar(30) default NULL,
+  `key_desc` varchar(40) default NULL,
+  `key_order` int(10) default NULL,
+  PRIMARY KEY  (`key_id`)
+) ENGINE=MyISAM AUTO_INCREMENT=484 DEFAULT CHARSET=utf8;
+
+DROP TABLE IF EXISTS `lionerp`.`branch`;
+CREATE TABLE  `lionerp`.`branch` (
+  `branch_id` int(10) unsigned NOT NULL auto_increment,
+  `branch_code` varchar(20) NOT NULL,
+  `branch_name` varchar(50) NOT NULL,
+  `address1` varchar(100) NOT NULL,
+  `address2` varchar(100) default NULL,
+  `address3` varchar(100) default NULL,
+  `pincode` varchar(100) NOT NULL,
+  `phone_no` varchar(25) NOT NULL,
+  `fax_no` varchar(25) default NULL,
+  `email_id` varchar(50) default NULL,
+  `smso_branch_code` varchar(20) default NULL,
+  `branch_status` int(10) NOT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(10) unsigned default NULL,
+  `modified_time` datetime default NULL,
+  `acc_branch_code` int(10) unsigned default NULL,
+  `day_closed_date` date default NULL,
+  PRIMARY KEY  (`branch_id`)
+) ENGINE=MyISAM AUTO_INCREMENT=20 DEFAULT CHARSET=latin1;
+
+DROP TABLE IF EXISTS `LIONERP`.`app_user_pwd_security`;
+CREATE TABLE  `LIONERP`.`app_user_pwd_security` (
+  `user_security_id` int(11) NOT NULL auto_increment,
+  `min_pw_length` int(11) default NULL,
+  `special_character` int(11) default '0',
+  `numarical_character` int(11) default '0',
+  `albha_num_character` int(11) default '0',
+  `upper_case` int(11) default '0',
+  `lower_case` int(11) default '0',
+  `forget_pw_option` int(11) default '0',
+  `pw_contain_usr_name` int(11) default '0',
+  `force_pw_change_days` int(11) default NULL,
+  `usr_max_inactive_days` int(11) default NULL,
+  `pw_non_reptetive_number` int(11) default NULL,
+  `max_unsuccessful_login_attmpts` int(11) default NULL,
+  `sec_type` int(11) default NULL,
+  `created_by` int(11) NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(11) default NULL,
+  `modified_time` datetime default NULL,
+  PRIMARY KEY  (`user_security_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=latin1 ROW_FORMAT=FIXED;
+
+DROP TABLE IF EXISTS `lionerp`.`app_user_favourite_dtl`;
+CREATE TABLE  `lionerp`.`app_user_favourite_dtl` (
+  `favourite_dtl_id` int(11) NOT NULL,
+  `favourite_hdr_id` int(11) default NULL,
+  `form_id` int(11) NOT NULL,
+  `role_id` int(11) NOT NULL,
+  `display_order` int(11) NOT NULL,
+  PRIMARY KEY  (`favourite_dtl_id`),
+  KEY `form_index` (`form_id`),
+  KEY `fav_hdr_index` (`favourite_hdr_id`),
+  KEY `fk_role_id` (`role_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+DROP TABLE IF EXISTS `lionerp`.`app_user_favourite_hdr`;
+CREATE TABLE  `lionerp`.`app_user_favourite_hdr` (
+  `favourite_id` int(11) NOT NULL,
+  `user_id` int(11) NOT NULL,
+  `created_time` timestamp NOT NULL default CURRENT_TIMESTAMP on update CURRENT_TIMESTAMP,
+  PRIMARY KEY  (`favourite_id`),
+  KEY `fk_user_id` (`user_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+DROP TABLE IF EXISTS `lionerp`.`app_user_pwd_history`;
+CREATE TABLE  `lionerp`.`app_user_pwd_history` (
+  `pwd_list_id` int(10) unsigned NOT NULL auto_increment,
+  `user_id` int(11) NOT NULL,
+  `password` varchar(200) NOT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  PRIMARY KEY  (`pwd_list_id`),
+  KEY `fk_user_id` (`user_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+DROP TABLE IF EXISTS `lionerp`.`user_audittrail`;
+CREATE TABLE  `lionerp`.`user_audittrail` (
+  `audittrail_id` int(11) NOT NULL,
+  `operation_id` int(11) NOT NULL,
+  `user_id` int(11) NOT NULL,
+  `field_name` varchar(30) NOT NULL,
+  `field_old_value` varchar(500) default NULL,
+  `field_new_value` varchar(500) default NULL,
+  `created_by` int(11) NOT NULL,
+  `created_time` datetime NOT NULL,
+  `approved_by` int(11) default NULL,
+  `approved_time` datetime default NULL
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+DROP TABLE IF EXISTS `lionerp`.`app_broad_cast_msg`;
+CREATE TABLE  `lionerp`.`app_broad_cast_msg` (
+  `msg_id` int(10) unsigned NOT NULL auto_increment,
+  `message` varchar(500) NOT NULL,
+  `msg_status` char(1) NOT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(10) unsigned default NULL,
+  `modified_time` datetime default NULL,
+  PRIMARY KEY  (`msg_id`)
+) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=latin1;
+
+
+insert into form(form_id,form_name,form_url)values(204,'Branch Master','branchMaster.htm');
+insert into role_screen(role_id,screen_id)values(1,204);
+
+11-06-2015 Added By Murugavel
+=============================
+
+ALTER TABLE `lionerp`.`stock_area` ADD COLUMN `status` INTEGER  DEFAULT NULL AFTER `branch_id`;
+
+insert into form(form_id,form_name,form_url)values(301,'Item Rate Settings','itemrate.htm');
+insert into role_screen(role_id,screen_id)values(1,301);
+
+Added by prabhu on : 12-06-2015
+------------------------------------
+insert into form(form_id,form_name,form_url)values(500,'Purchase Order','purchaseOrder.htm');
+insert into role_screen(role_id,screen_id)values(1,500);
+
+insert into app_application_keys (key_list,key_code,key_desc,key_order) values('po_type','N','New',1),('po_type','P','From Purchase Request',2);
+
+Added by Murugavel on : 15-06-2015
+==================================
+ALTER TABLE `lionerp`.`country_master` ADD COLUMN `is_default` INTEGER  DEFAULT NULL AFTER `country_name`;
+
+added by vijay on : 16-06-2015
+----------------------------------------
+ALTER TABLE `lionerp`.`app_user_master` ADD COLUMN `company_id` INTEGER UNSIGNED NOT NULL AFTER `visited_once`;
+
+
+16-06-2015 Added By Thamizh J
+=============================
+insert into form(form_id,form_name,form_url)values(503,'Purchse Request','purchaseRequest.htm');
+insert into role_screen(role_id,screen_id)values(1,503);
+
+Added by prabhu on : 18-06-2015
+------------------------------------ 
+insert into form(form_id,form_name,form_url)values(215,'Item Group','itemgroup.htm');
+insert into role_screen(role_id,screen_id)values(1,215);
+
+insert into fin_year (fin_year_code,start_date,end_date,fin_year_status,created_by,created_time,company_id)
+values ('FY','2015-04-01','2016-03-31',1,1,'2015-06-18 10:10:12',1)
+
+Added by Tamil J
+=================
+ALTER TABLE `lionerp`.`purchase_req_dtl` MODIFY COLUMN `pr_item_request_by` VARCHAR  DEFAULT NULL;
+
+
+Added By Prabu
+==============
+ALTER TABLE `lionerp`.`purchase_order_dtl` MODIFY COLUMN `po_hdr_id` INTEGER UNSIGNED DEFAULT NULL;
+ALTER TABLE `lionerp`.`purchase_order_dtl` ADD COLUMN `pr_dtl_id` INTEGER UNSIGNED AFTER `po_status`;
+ALTER TABLE `lionerp`.`purchase_order_hdr` ADD COLUMN `po_type` CHAR(1) NOT NULL AFTER `approved_time`;
+
+
+
+
+Added by ulaganathan
+==========================
+
+
+INSERT INTO lionerp.app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('pr_status','N','New',1),('pr_status','C','Closed',2)
+
+
+CREATE TABLE  `lionerp`.`purchase_req_hdr` (
+  `pr_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `pr_no` varchar(20) CHARACTER SET latin1 NOT NULL,
+  `pr_date` date NOT NULL,
+  `pr_dept_id` int(10) unsigned NOT NULL,
+  `pr_remarks` varchar(100) CHARACTER SET latin1 NOT NULL,
+  `no_items` int(10) unsigned NOT NULL,
+  `total_qty` double unsigned NOT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(10) unsigned DEFAULT NULL,
+  `modified_time` datetime DEFAULT NULL,
+  `approved_by` int(11) DEFAULT NULL,
+  `approved_time` datetime DEFAULT NULL,
+  `company_id` int(10) unsigned NOT NULL,
+  `branch_id` int(10) unsigned NOT NULL,
+  `pr_status` char(1) CHARACTER SET latin1 NOT NULL DEFAULT 'N',
+  `po_status` char(1) CHARACTER SET latin1 NOT NULL DEFAULT 'N',
+  `fin_year_id` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`pr_id`),
+  KEY `FK_PR_DEP_ID` (`pr_dept_id`),
+  KEY `FK_PR_COMP_ID` (`company_id`),
+  KEY `FK_PR_BRN_ID` (`branch_id`),
+  KEY `FK_PR_FINY_ID` (`fin_year_id`),
+  CONSTRAINT `FK_PR_BRN_ID` FOREIGN KEY (`branch_id`) REFERENCES `branch_master` (`branch_id`),
+  CONSTRAINT `FK_PR_COMP_ID` FOREIGN KEY (`company_id`) REFERENCES `company_master` (`company_id`),
+  CONSTRAINT `FK_PR_DEP_ID` FOREIGN KEY (`pr_dept_id`) REFERENCES `department_master` (`department_id`),
+  CONSTRAINT `FK_PR_FINY_ID` FOREIGN KEY (`fin_year_id`) REFERENCES `fin_year` (`fin_year_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC
+
+
+
+CREATE TABLE  `lionerp`.`purchase_req_dtl` (
+  `pr_dtl_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `pr_hdr_id` int(10) unsigned DEFAULT NULL,
+  `pr_item_id` int(10) unsigned NOT NULL,
+  `pr_item_reason` varchar(50) CHARACTER SET latin1 NOT NULL,
+  `pr_item_request_by` varchar(15) DEFAULT NULL,
+  `pr_request_qty` double NOT NULL,
+  `pr_item_uom` int(10) unsigned NOT NULL,
+  `pr_required_date` date DEFAULT NULL,
+  `pr_item_status` char(1) CHARACTER SET latin1 NOT NULL DEFAULT 'N',
+  `pr_order_qty` float DEFAULT NULL,
+  PRIMARY KEY (`pr_dtl_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8
+
+
+
+CREATE TABLE  `lionerp`.`auto_number` (
+  `auto_num_id` int(11) NOT NULL AUTO_INCREMENT,
+  `trans_code` varchar(30) NOT NULL,
+  `prefix_code` varchar(10) NOT NULL,
+  `auto_num` int(11) NOT NULL,
+  `company_id` int(11) NOT NULL,
+  `branch_id` int(11) NOT NULL,
+  `fin_year_id` int(11) NOT NULL,
+  PRIMARY KEY (`auto_num_id`),
+  KEY `fk_branch_id` (`branch_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=latin1
+
+
+CREATE TABLE  `lionerp`.`auto_number_daily_history` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `auto_number_id` int(11) NOT NULL,
+  `auto_num_start` int(11) NOT NULL,
+  `auto_num_end` int(11) NOT NULL,
+  `update_date` datetime NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=276 DEFAULT CHARSET=latin1
+
+Added By Ranjith on 04/07/2015
+--------------------------------
+insert into auto_number values(3,'DE','DE000',1,1,1,1);
+
+Added By Murugavel on 04/07/2015
+=================================
+ALTER TABLE `lionerp`.`purchase_req_dtl` MODIFY COLUMN `pr_item_reason` VARCHAR(50) 
+ CHARACTER SET latin1 COLLATE latin1_swedish_ci DEFAULT NULL;
+ 
+insert into auto_number (trans_code,prefix_code,auto_num,company_id,branch_id,fin_year_id) values('IC','IC000',1,1,1,1) ;
+
+Added By Ranjith 10/07/2015
+-------------------------------
+insert into  lionerp.form(form_id,form_name,form_url)values(401,'Transporter Master','transportReport.htm');
+insert into lionerp.role_screen(role_id,screen_id)values(1,401);
+
+Added By Thamizh 10/7/2015
+==================================
+insert into  lionerp.form(form_id,form_name,form_url)values(402,'Supplier Master','supplierReport.htm');
+insert into lionerp.role_screen(role_id,screen_id)values(1,402);
+
+Added By Ranjith 14/07/2015
+-------------------------------
+insert into  lionerp.form(form_id,form_name,form_url)values(403,'Item Report','itemReport.htm');
+insert into lionerp.role_screen(role_id,screen_id)values(1,403);
+
+Added By Inba
+==============
+insert into form(form_id,form_name,form_url)values(504,'GRN','grn.htm');
+insert into role_screen(role_id,screen_id)values(1,504);
+
+ALTER TABLE `lionerp`.`grn_dtl` MODIFY COLUMN `grn_hdr_id` INTEGER UNSIGNED DEFAULT NULL;
+ALTER TABLE `lionerp`.`grn_hdr` MODIFY COLUMN `inspected_time` VARCHAR(20) DEFAULT NULL;
+insert into auto_number (trans_code,prefix_code,auto_num,company_id,branch_id,fin_year_id) values('GR','GR000',1,1,1,1) ;
+
+
+Added By Ranjith 17/07/2015
+-------------------------------
+insert into  lionerp.form(form_id,form_name,form_url)values(405,'Stock Report','stockReport.htm');
+insert into lionerp.role_screen(role_id,screen_id)values(1,405);
+
+
+Added By Inbaraj 03/09/2016
+---------------------------
+insert into auto_number (trans_code,prefix_code,auto_num,company_id,branch_id,fin_year_id) values 
+('SU','SU000',1,1,1,1),('TR','TR000',1,1,1,1);
+
+insert into form (form_id,form_name,form_url) values (406,'Purchase Order Report','purchaseOrderReport.htm');
+insert into role_screen (role_id,screen_id) values (1,406);
+
+Added By Ranjith 03/09/2016
+---------------------------
+INSERT INTO lionerp.app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('authorization','P','Purchase Order',1);
+ALTER TABLE `lionerp`.`purchase_order_dtl` ADD COLUMN `pr_hdr_id` INTEGER  DEFAULT NULL AFTER `pr_dtl_id`;
+insert into  lionerp.form(form_id,form_name,form_url)values(305,'Approval','approval.htm');
+insert into lionerp.role_screen(role_id,screen_id)values(1,305);
+
+Added By Inbaraj 08/09/2016
+---------------------------
+insert into form (form_id,form_name,form_url) values (407,'Item Rate Setting Report','itemRateSettingReport.htm');
+insert into role_screen (role_id,screen_id) values (1,407);
+
+Added By Ranjith 12/09/2016
+---------------------------
+CREATE TABLE  `lionerp`.`item_rate_dtl_history` (
+  `rate_dtl_history_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `item_id` int(10) unsigned NOT NULL,
+  `min_qty` int(10) unsigned NOT NULL,
+  `max_qty` int(10) unsigned NOT NULL,
+  `item_rate` double NOT NULL,
+  `uom_id` int(10) unsigned NOT NULL,
+  `basic` decimal(10,2) NOT NULL DEFAULT '0.00',
+  `excise_duty` decimal(10,2) NOT NULL DEFAULT '0.00',
+  `cst` decimal(10,2) NOT NULL DEFAULT '0.00',
+  `vat` decimal(10,2) NOT NULL DEFAULT '0.00',
+  `freight_amt` decimal(10,2) NOT NULL DEFAULT '0.00',
+  `effective_Date` date NOT NULL,
+  `modified_by` int(11) NOT NULL,
+  `modiFied_time` datetime NOT NULL,
+  PRIMARY KEY (`rate_dtl_history_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=latin1
+  
+  
+ ALTER TABLE `lionerp`.`purchase_order_dtl` ADD COLUMN `basic` DECIMAL(15,5)  NOT NULL AFTER `pr_hdr_id`,
+ ADD COLUMN `excies_duty` DECIMAL(15,5)  AFTER `basic`,
+ ADD COLUMN `cst` DECIMAL(15,5)  AFTER `excies_duty`,
+ ADD COLUMN `vat` DECIMAL(15,5)  AFTER `cst`;
+ 
+ ALTER TABLE `lionerp`.`purchase_order_hdr` ADD COLUMN `tot_basic` DECIMAL(15,5)  NOT NULL AFTER `po_type`,
+ ADD COLUMN `tot_exceis_duty` DECIMAL(15,5)  AFTER `tot_basic`,
+ ADD COLUMN `tot_cst` DECIMAL(15,5)  AFTER `tot_exceis_duty`,
+ ADD COLUMN `tot_vat` DECIMAL(15,5)  AFTER `tot_cst`;
+ 
+ ALTER TABLE `lionerp`.`item_rate_dtl` MODIFY COLUMN `basic` DECIMAL(12,2)  NOT NULL DEFAULT '0.00',
+ MODIFY COLUMN `excise_duty` DECIMAL(12,2)  DEFAULT '0.00',
+ MODIFY COLUMN `cst` DECIMAL(12,2)  DEFAULT '0.00',
+ MODIFY COLUMN `vat` DECIMAL(12,2)  DEFAULT '0.00',
+ MODIFY COLUMN `freight_amt` DECIMAL(12,2)  DEFAULT '0.00';
+ 
+ 
+Added By Inbaraj 17/09/2016
+---------------------------
+insert into form (form_id,form_name,form_url) values (408,'Pending PO Report','pendingPOReport.htm');
+insert into role_screen (role_id,screen_id) values (1,408);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('common_groupBy','1','Supplier',1),('common_groupBy','2','Item',2)
+
+delete FROM form where form_id=502;
+delete FROM role_screen where screen_id=502;
+
+Added By Inbaraj 21/09/2016
+---------------------------
+insert into form (form_id,form_name,form_url) values (216,'City Master','city.htm');
+insert into role_screen (role_id,screen_id) values (1,216);
+
+Added By Ranjith 24/09/2016
+---------------------------
+ALTER TABLE `lionerp`.`purchase_order_hdr` ADD COLUMN `tot_freight` DECIMAL(15,2)  DEFAULT NULL AFTER `tot_vat`;
+ALTER TABLE `lionerp`.`purchase_order_hdr` ADD COLUMN `tot_freight_calc` DECIMAL(15,2)  DEFAULT NULL AFTER `tot_freight`;
+ALTER TABLE `lionerp`.`purchase_order_dtl` ADD COLUMN `freight_amt` DECIMAL(15,2)  DEFAULT NULL AFTER `vat`;
+
+ALTER TABLE `lionerp`.`grn_hdr` ADD COLUMN `grn_type` CHAR(1)  NOT NULL AFTER `inspected_time`;
+insert into form (form_id,form_name,form_url) values (505,'GRN Without PO','grnWithoutPo.htm');
+insert into role_screen (role_id,screen_id) values (1,505);
+
+Added By Ranjith 27/09/2016
+---------------------------
+ALTER TABLE `purchase_order_hdr` ADD COLUMN `round_off` DECIMAL(15,2)  DEFAULT NULL AFTER `tot_freight_calc`;
+ALTER TABLE `purchase_order_hdr` ADD COLUMN `sub_total` DECIMAL(15,2)  DEFAULT NULL AFTER `round_off`;
+ALTER TABLE `purchase_order_hdr` MODIFY COLUMN `tot_basic` DECIMAL(15,2) DEFAULT NULL,
+ MODIFY COLUMN `tot_exceis_duty` DECIMAL(15,2) DEFAULT NULL,
+ MODIFY COLUMN `tot_cst` DECIMAL(15,2) DEFAULT NULL,
+ MODIFY COLUMN `tot_vat` DECIMAL(15,2) DEFAULT NULL;
+
+ALTER TABLE `purchase_order_hdr` MODIFY COLUMN `tot_basic` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `tot_exceis_duty` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `tot_cst` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `tot_vat` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `tot_freight` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `tot_freight_calc` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `round_off` DECIMAL(15,2) NOT NULL,
+ MODIFY COLUMN `sub_total` DECIMAL(15,2) NOT NULL;
+ 
+ ALTER TABLE `purchase_order_hdr` MODIFY COLUMN `total_amount` DECIMAL(15,2) DEFAULT NULL;
+ 
+ ALTER TABLE `purchase_order_hdr` MODIFY COLUMN `total_amount` DECIMAL(15,2) NOT NULL;
+ 
+ ALTER TABLE `purchase_req_dtl` MODIFY COLUMN `pr_item_request_by` VARCHAR(50) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT NULL;
+  
+ Added By Ranjith 29/09/2016
+---------------------------
+ update auto_number set auto_num=88 where auto_num_id=6;
+ update supplier_master set supplier_code=CONCAT('S0000',supplier_id) where supplier_id <10;
+ update supplier_master set supplier_code=CONCAT('S000',supplier_id) where supplier_id >=10;
+ 
+ Added By Pushparaj 03/10/2016
+ ------------------------------
+ DROP TABLE IF EXISTS `lionerp`.`deduction_master`;
+CREATE TABLE  `deduction_master` (
+  `deduction_id` int(10) unsigned NOT NULL auto_increment,
+  `deduction_name` varchar(50) NOT NULL,
+  `type` int(10) unsigned NOT NULL,
+  `percentage` decimal(10,2) default NULL,
+  `status` int(10) unsigned NOT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `modified_by` int(10) unsigned default NULL,
+  `created_time` datetime NOT NULL,
+  `modified_time` datetime default NULL,
+  PRIMARY KEY  (`deduction_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+insert into form (form_id,form_name,form_url) values (217,'Deduction Master','deductionMaster.htm');
+insert into role_screen (role_id,screen_id) values (1,217);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('deduct_type','1','Amount',1),('deduct_type','2','%(Percentage)',2);
+
+Added By Ranjith 15/10/2016
+===========================
+ CREATE TABLE  `purchase_invoice_hdr` (
+  `purchase_invoice_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `purchase_invoice_no` varchar(20) NOT NULL,
+  `purchase_invoice_date` date NOT NULL,
+  `supplier_id` int(10) unsigned NOT NULL,
+  `total_qty` int(10) unsigned NOT NULL,
+  `total_items` int(10) unsigned NOT NULL,
+  `grn_id` int(10) unsigned NOT NULL,
+  `invoice_amount` decimal(15,2) NOT NULL,
+  `vat_amount` decimal(15,2) NOT NULL,
+  `cst_amount` decimal(15,2) NOT NULL,
+  `exduty_amount` decimal(15,2) NOT NULL,
+  `net_amount` decimal(15,2) NOT NULL,
+  `round_off` decimal(15,2) NOT NULL,
+  `final_amount` decimal(15,2) NOT NULL,
+  `credit_days` int(11) DEFAULT NULL,
+  `payment_mode` char(1) NOT NULL,
+  `paid_amount` decimal(15,2) DEFAULT NULL,
+  `payment_status` char(1) DEFAULT NULL,
+  `created_by` int(10) unsigned NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(10) unsigned DEFAULT NULL,
+  `modified_time` datetime DEFAULT NULL,
+  `branch_id` int(10) unsigned NOT NULL,
+  `company_id` int(10) unsigned NOT NULL,
+  `fin_year_id` int(10) unsigned NOT NULL,
+  `sub_total` decimal(15,2) NOT NULL,
+  `charges_applicable` int(11) NOT NULL DEFAULT '0',
+  `tot_charges_amt` decimal(15,2) DEFAULT NULL,
+  `status` int(11) NOT NULL,
+  `discount_per` decimal(15,2) DEFAULT NULL,
+  `discount_amt` decimal(15,2) DEFAULT NULL,
+  `approved_by` int(11) DEFAULT NULL,
+  `approved_time` datetime DEFAULT NULL,
+  PRIMARY KEY (`purchase_invoice_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=latin1;
+
+
+CREATE TABLE  `purch_invoice_dtl` (
+  `pi_dtl_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `pi_hdr_id` int(10) unsigned DEFAULT NULL,
+  `item_id` int(10) unsigned NOT NULL,
+  `uom_id` int(10) unsigned NOT NULL,
+  `item_rate` decimal(15,2) NOT NULL,
+  `item_inv_qty` int(10) unsigned NOT NULL,
+  `vat_amount` decimal(15,2) NOT NULL,
+  `cst_amount` decimal(15,2) NOT NULL,
+  `exduty_amount` decimal(15,2) NOT NULL,
+  `amount` decimal(15,2) NOT NULL,
+  `basic_amount` decimal(15,2) NOT NULL,
+  PRIMARY KEY (`pi_dtl_id`),
+  KEY `FK_PI_ITEM_ID` (`item_id`),
+  KEY `FK_PI_DTL_HDR_ID` (`pi_hdr_id`) USING BTREE,
+  CONSTRAINT `FK_PI_DTL_HDR_ID` FOREIGN KEY (`pi_hdr_id`) REFERENCES `purchase_invoice_hdr` (`purchase_invoice_id`),
+  CONSTRAINT `FK_PI_ITEM_ID` FOREIGN KEY (`item_id`) REFERENCES `item_master` (`item_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=latin1;
+
+
+CREATE TABLE  `purchase_inv_deduction` (
+  `pi_deduction_id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `pi_hdr_id` int(10) unsigned DEFAULT NULL,
+  `duduction_id` int(10) unsigned NOT NULL,
+  `deduction_amt` decimal(15,2) NOT NULL,
+  `deduction_per` decimal(15,2) DEFAULT NULL,
+  PRIMARY KEY (`pi_deduction_id`),
+  KEY `FK_PI_DED_ID` (`duduction_id`),
+  KEY `FK_PI_HDR_ID` (`pi_hdr_id`) USING BTREE,
+  CONSTRAINT `FK_PI_DED_ID` FOREIGN KEY (`duduction_id`) REFERENCES `deduction_master` (`deduction_id`),
+  CONSTRAINT `FK_PI_HDR_ID` FOREIGN KEY (`pi_hdr_id`) REFERENCES `purchase_invoice_hdr` (`purchase_invoice_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=latin1;
+ 
+insert into form (form_id,form_name,form_url) values (506,'Purchase Invoice','purchaseInvoice.htm');
+insert into role_screen (role_id,screen_id) values (1,506);
+
+insert into auto_number values(8,'PI','PI',1,1,1,1);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('authorization','I','Purchase Invoice',2);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('payment_mode','E','Credit',1),('payment_mode','C','Cash',2);
+
+Added By Ranjith 2016-11-05
+===========================
+update app_application_keys set key_desc = 'VAT 5%' where key_id=13 ;
+insert into app_application_keys (key_list,key_code,key_desc,key_order) values('tax_list','A','VAT 14.5 %',4);
+ALTER TABLE item_rate_dtl ADD COLUMN vat2 DECIMAL(12,2)  DEFAULT '0.00' AFTER vat;
+ALTER TABLE item_rate_dtl_history ADD COLUMN vat2 DECIMAL(12,2)  DEFAULT '0.00' AFTER vat;
+ALTER TABLE purchase_order_dtl ADD COLUMN vat2 DECIMAL(12,2)   AFTER vat;
+ALTER TABLE purch_invoice_dtl ADD COLUMN vat2_amount DECIMAL(15,2)  DEFAULT NULL AFTER vat_amount;
+ALTER TABLE purchase_order_hdr ADD COLUMN tot_vat2 DECIMAL(15,2)  DEFAULT NULL AFTER tot_vat;
+ALTER TABLE purchase_invoice_hdr ADD COLUMN vat2_amount DECIMAL(15,2)  DEFAULT NULL AFTER vat_amount;
+
+Added By Pushparaj 22/10/2016
+===============================
+
+insert into form (form_id,form_name,form_url) values (507,'Purchase Payment','purchasePayment.htm');
+insert into role_screen (role_id,screen_id) values (1,507);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('payment_mode','Q','Cheque',3);
+
+CREATE TABLE  `purch_payment_hdr` (
+  `purch_payment_id` int(11) NOT NULL auto_increment,
+  `purch_payment_ref_code` varchar(20) character set latin1 NOT NULL,
+  `supplier_id` int(11) NOT NULL,
+  `purch_payment_date` date NOT NULL,
+  `remarks` varchar(200) character set latin1 default NULL,
+  `total_pay_amount` int(10) unsigned NOT NULL,
+  `payment_mode` char(1) character set latin1 NOT NULL,
+  `cheque_no` varchar(30) character set latin1 default NULL,
+  `bank_name` varchar(300) character set latin1 default NULL,
+  `branch_name` varchar(300) character set latin1 default NULL,
+  `cheque_date` date default NULL,
+  `created_by` int(11) NOT NULL,
+  `created_time` datetime NOT NULL,
+  `modified_by` int(11) default NULL,
+  `modified_time` datetime default NULL,
+  `company_id` int(11) NOT NULL,
+  `branch_id` int(11) NOT NULL,
+  `financial_year_id` int(11) NOT NULL,
+  `trans_status` char(1) character set latin1 NOT NULL default 'P',
+  `approved_by` int(11) default NULL,
+  `approved_time` datetime default NULL,
+  `tracking_status` char(1) character set latin1 default 'N',
+  `total_amount` decimal(15,2) NOT NULL,
+  `status` int(11) NOT NULL,
+  PRIMARY KEY  (`purch_payment_id`),
+  KEY `pur_payment_supplierid` USING BTREE (`supplier_id`),
+  KEY `pur_payment_date` USING BTREE (`purch_payment_date`),
+  KEY `pur_payment_branchid` USING BTREE (`branch_id`),
+  KEY `pur_payment_fin_id` USING BTREE (`financial_year_id`),
+  KEY `pur_payment_companyid` USING BTREE (`company_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
+
+CREATE TABLE  `purch_payment_dtl` (
+  `purch_payment_dtl_id` int(11) NOT NULL auto_increment,
+  `purch_payment_hdr_id` int(11) default NULL,
+  `invoice_id` int(11) NOT NULL,
+  `invoice_date` date NOT NULL,
+  `invoice_amount` decimal(15,5) NOT NULL,
+  `due_date` date NOT NULL,
+  `paid_amount` decimal(15,5) NOT NULL,
+  `balance_amount` decimal(15,5) NOT NULL,
+  `invoice_discount_amount` decimal(15,5) default NULL,
+  `pay_amount` decimal(15,5) NOT NULL,
+  PRIMARY KEY  (`purch_payment_dtl_id`),
+  KEY `pur_payment_hdrid` USING BTREE (`purch_payment_hdr_id`),
+  KEY `pur_payment_invo_id` USING BTREE (`invoice_id`),
+  CONSTRAINT `FK_purch_payment_hdr_id` FOREIGN KEY (`purch_payment_hdr_id`) REFERENCES `purch_payment_hdr` (`purch_payment_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
+
+insert into auto_number values(9,'PP','PP',1,1,1,1);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('authorization','M','Purchase Payment',3);
+
+ALTER TABLE purchase_invoice_hdr ADD COLUMN pi_ref_no VARCHAR(20)  NOT NULL AFTER `purchase_invoice_no`;
+
+10-11-2016 BY SARAVANAN
+++++++++++++++++++++++
+CREATE TABLE `tax_group` (
+  `tax_group_id` INTEGER UNSIGNED NOT NULL AUTO_INCREMENT,
+  `tax_group_name` VARCHAR(50) NOT NULL,
+  PRIMARY KEY (`tax_group_id`)
+)
+ENGINE = InnoDB;
+
+CREATE TABLE `tax_master` (
+  `tax_id` INTEGER UNSIGNED NOT NULL AUTO_INCREMENT,
+  `tax_group_id` INTEGER UNSIGNED NOT NULL,
+  `tax_name` VARCHAR(50) NOT NULL,
+  `tax_per` DECIMAL(10,2) NOT NULL,
+  PRIMARY KEY (`tax_id`)
+)
+ENGINE = InnoDB;
+
+
+CREATE TABLE `item_tax_dtl` (
+  `item_tax_id` INTEGER UNSIGNED NOT NULL AUTO_INCREMENT,
+  `item_rate_hdr_id` INTEGER UNSIGNED NOT NULL,
+  `item_id` INTEGER UNSIGNED NOT NULL,
+  `tax_group_id` INTEGER UNSIGNED NOT NULL,
+  `tax_id` INTEGER UNSIGNED NOT NULL,
+  PRIMARY KEY (`item_tax_id`)
+)
+ENGINE = InnoDB;
+
+
+CREATE TABLE `purchase_order_taxes` (
+  `po_tax_id` INTEGER UNSIGNED NOT NULL AUTO_INCREMENT,
+  `po_hdr_id` INTEGER UNSIGNED ,
+  `tax_id` INTEGER UNSIGNED NOT NULL,
+  `tax_amount` DECIMAL(15,2) NOT NULL,
+  PRIMARY KEY (`po_tax_id`)
+)
+ENGINE = InnoDB;
+
+ALTER TABLE purchase_order_dtl ADD COLUMN `excies_duty_per` DECIMAL(15,2)  NOT NULL AFTER `vat`,
+ADD COLUMN `cst_per` DECIMAL(15,2)  DEFAULT NULL AFTER `excies_duty_per`,
+ADD COLUMN `vat_per` DECIMAL(15,2)  DEFAULT NULL AFTER `cst_per`,
+ADD COLUMN `ed_tax_id` INTEGER UNSIGNED DEFAULT NULL AFTER `vat_per`,
+ADD COLUMN `vat_tax_id` INTEGER UNSIGNED DEFAULT NULL AFTER `ed_tax_id`,
+ADD COLUMN `cst_tax_id` INTEGER UNSIGNED DEFAULT NULL AFTER `vat_tax_id`;
+
+ALTER TABLE `lderp`.`item_rate_dtl` ADD COLUMN `freight_per` DECIMAL(12,2)  DEFAULT NULL AFTER `freight_amt`;
+
+ALTER TABLE `purchase_order_dtl` ADD COLUMN freight_per DECIMAL(15,2)  DEFAULT NULL AFTER `cst_tax_id`,
+ ADD COLUMN `freight_type` INTEGER UNSIGNED DEFAULT NULL AFTER `freight_per`,
+ ADD COLUMN `disc_type` INTEGER UNSIGNED DEFAULT NULL AFTER `freight_type`,
+ ADD COLUMN `disc_per` DECIMAL(15,2)  DEFAULT NULL AFTER `disc_type`,
+ ADD COLUMN `disc_amt` DECIMAL(15,2)  DEFAULT NULL AFTER `disc_per`;
+ 
+ ALTER TABLE `purchase_order_hdr` ADD COLUMN `tot_disc_amt` DECIMAL(15,2)  DEFAULT NULL AFTER `sub_total`;
+ ALTER TABLE `item_master` ADD COLUMN `fright_type` INTEGER UNSIGNED NOT NULL DEFAULT 1 AFTER `fright_amt`;
+ ALTER TABLE `item_master` ADD COLUMN `freight_per` INTEGER UNSIGNED NOT NULL DEFAULT 1 AFTER `fright_type`;
+ ALTER TABLE `item_rate_dtl` ADD COLUMN `freight_type` INTEGER UNSIGNED NOT NULL AFTER `freight_per`;
+  
+ ALTER TABLE `item_tax_dtl` MODIFY COLUMN `item_rate_hdr_id` INTEGER UNSIGNED DEFAULT NULL;
+ ALTER TABLE `item_rate_dtl_history` MODIFY COLUMN `freight_amt` DECIMAL(10,2)  DEFAULT '0.00';
+ ALTER TABLE `purchase_order_hdr` MODIFY COLUMN `tot_exceis_duty` DECIMAL(15,2)  DEFAULT NULL,
+ MODIFY COLUMN `tot_cst` DECIMAL(15,2)  DEFAULT NULL,
+ MODIFY COLUMN `tot_vat` DECIMAL(15,2)  DEFAULT NULL;
+ ALTER TABLE `purchase_order_dtl` MODIFY COLUMN `excies_duty_per` DECIMAL(15,2)  DEFAULT NULL;
+ 
+ insert into tax_group (tax_group_id,tax_group_name) values(1,'EXCISE DUTY'),(2,'CST'),(3,'VAT');
+
+insert into tax_master (tax_id,tax_group_id,tax_name,tax_per)
+ values(1,1,'EXCISE DUTY 12.5 %',12.50),(2,2,'CST 2 %',2.00),(3,3,'VAT 5 %',5.00),(4,3,'VAT 14.5 %',14.50);
+
+insert into item_tax_dtl (item_rate_hdr_id,item_id,tax_group_id,tax_id)
+ (SELECT irh.item_rate_id,irh.item_id,1,1 FROM item_rate_dtl ird,item_rate_hdr irh,item_master im
+where ird.rate_hdr_id = irh.item_rate_id
+and im.item_id = irh.item_id and irh.status = 1 and excise_duty > 0);
+
+insert into item_tax_dtl (item_rate_hdr_id,item_id,tax_group_id,tax_id)
+ (SELECT irh.item_rate_id,irh.item_id,2,2 FROM item_rate_dtl ird,item_rate_hdr irh,item_master im
+where ird.rate_hdr_id = irh.item_rate_id
+and im.item_id = irh.item_id and irh.status = 1 and cst > 0);
+
+insert into item_tax_dtl (item_rate_hdr_id,item_id,tax_group_id,tax_id)
+ (SELECT irh.item_rate_id,irh.item_id,3,3 FROM item_rate_dtl ird,item_rate_hdr irh,item_master im
+where ird.rate_hdr_id = irh.item_rate_id
+and im.item_id = irh.item_id and irh.status = 1 and vat > 0);
+
+UPDATE item_rate_dtl SET freight_per = freight_amt,freight_type = 1;
+ALTER TABLE `purchase_order_hdr` ADD COLUMN `vat_for` INTEGER UNSIGNED NOT NULL DEFAULT 1 AFTER `tot_disc_amt`;
+
+insert into  purchase_order_taxes (po_hdr_id,tax_id,tax_amount) (select po_id,1,tot_exceis_duty from purchase_order_hdr);
+insert into  purchase_order_taxes (po_hdr_id,tax_id,tax_amount) (select po_id,2,tot_cst from purchase_order_hdr);
+insert into  purchase_order_taxes (po_hdr_id,tax_id,tax_amount) (select po_id,3,tot_vat from purchase_order_hdr);
+
+INSERT INTO app_application_keys(key_list,key_code,key_desc,key_order)
+VALUES ('vat_type',1,'Basic',1),('vat_type',2,'Basic & Excise Duty',2);
+
+update app_application_keys set key_desc = 'Fixed' where key_id = 17  and key_list = 'deduct_type' ;
+update app_application_keys set key_desc = '%' where key_id = 18  and key_list = 'deduct_type' ;
+
+update purchase_order_hdr set tot_disc_amt = 0 ;
+update purchase_order_dtl set freight_type=1,freight_per=freight_amt ;
+update purchase_order_dtl set disc_type=1,disc_per=0,disc_amt=0 ;
+
+Added By Ranjith 25-11-16 
+=========================
+ALTER TABLE `lderp`.`purch_invoice_dtl` ADD COLUMN `ex_duty_per` DECIMAL(15,2)  DEFAULT NULL AFTER `basic_amount`,
+ ADD COLUMN `cst_per` DECIMAL(15,2)  DEFAULT NULL AFTER `ex_duty_per`,
+ ADD COLUMN `vat_per` DECIMAL(15,2)  DEFAULT NULL AFTER `cst_per`;
+ALTER TABLE `lderp`.`tax_master` ADD COLUMN `status` INTEGER UNSIGNED NOT NULL DEFAULT 1 AFTER `tax_per`;
+ALTER TABLE `lderp`.`purchase_order_hdr` ADD COLUMN `cst_for` INTEGER UNSIGNED NOT NULL DEFAULT 1 AFTER `vat_for`;
+
+ALTER TABLE `lderp`.`purchase_invoice_hdr` ADD COLUMN `pi_courier_status` INTEGER UNSIGNED DEFAULT 1 AFTER `approved_time`;
+ALTER TABLE `lderp`.`purchase_invoice_hdr` ADD COLUMN `courier_date` DATE  DEFAULT NULL AFTER `pi_courier_status`,
+ADD COLUMN `invoice_copy` VARCHAR(100)  DEFAULT NULL AFTER `courier_date`,
+ADD COLUMN `remarks` VARCHAR(100)  DEFAULT NULL AFTER `invoice_copy`;
+ 
+insert into form (form_id,form_name,form_url) values (508,'Purchase Invoice Courier Dtl','piCourierStatus.htm');
+insert into role_screen (role_id,screen_id) values (1,508);
+insert into role_screen (role_id,screen_id) values (4,508);
+ 
+ALTER TABLE `lderp`.`item_master` ADD COLUMN `item_sub_type` INTEGER UNSIGNED DEFAULT NULL AFTER `freight_per`;
+ 
+insert into form (form_id,form_name,form_url) values (601,'Item Type','itemType.htm');
+insert into role_screen (role_id,screen_id) values (1,601);
+insert into role_screen (role_id,screen_id) values (4,601);
+
+insert into form (form_id,form_name,form_url) values (602,'Item Group','itemGroupNew.htm');
+insert into role_screen (role_id,screen_id) values (1,602);
+insert into role_screen (role_id,screen_id) values (4,602);
+
+insert into form (form_id,form_name,form_url) values (603,'Item Master','itemSearch.htm');
+insert into role_screen (role_id,screen_id) values (1,603);
+insert into role_screen (role_id,screen_id) values (4,603);

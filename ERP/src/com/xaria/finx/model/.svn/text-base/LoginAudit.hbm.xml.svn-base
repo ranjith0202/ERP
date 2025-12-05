@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.LoginAudit"
+		table="app_login_audit">
+
+		<id name="auditId" column="audit_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+ 
+		<property name="userId" type="long"
+		update="true" insert="true" column="user_id" not-null="false"
+		unique="true" />
+		
+		
+		<property name="loginTime" type="java.sql.Timestamp" update="true"
+			insert="true" column="login_time" not-null="false" unique="false" /> 
+			
+			<property name="logoutTime" type="java.sql.Timestamp" update="true"
+			insert="true" column="logout_time" not-null="false" unique="false" />
+			
+			<property name="ipAddress" type="string" update="true" 
+			insert="true" column="ip_address" not-null="false"	unique="false" />  
+			
+			<property name="loginType" type="integer" update="true" 
+			insert="true" column="login_type" not-null="false"	unique="false" />  
+	</class>
+
+</hibernate-mapping>

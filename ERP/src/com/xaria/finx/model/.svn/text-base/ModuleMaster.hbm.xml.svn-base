@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.ModuleMaster"
+		table="app_form_module">
+
+		<id name="moduleId" column="module_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		<property name="companyId" type="long"
+			update="true" insert="true" column="company_id" not-null="false"
+			unique="false" /> 
+		
+
+		<property name="moduleName" type="string"
+			update="true" insert="true" column="module_name" not-null="false"
+			unique="false" /> 
+	</class>
+
+</hibernate-mapping>

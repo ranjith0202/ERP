@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="
+            http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/aop
+            http://www.springframework.org/schema/aop/spring-aop.xsd">
+            
+	<bean id="jdbcPropertyConfigurer"
+		class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+		<property name="locations">
+			<list>
+				<value>classpath:jdbc.properties</value>
+				<value>classpath:hiber.properties</value>
+			</list>
+		</property>
+	</bean>
+
+	<bean id="dataSource"
+		class="com.xaria.finx.common.XTDataSource"
+		destroy-method="close">
+		<property name="driverClassName">
+			<value>${jdbc.driverClassName}</value>
+		</property>
+		<property name="url">
+			<value>${jdbc.url}</value>
+		</property>
+		<property name="username">
+			<value>${jdbc.username}</value>
+		</property>
+		<property name="password">
+			<value>${jdbc.password}</value>
+		</property>				 
+		<property name="initialSize">
+			<value>50</value>
+		</property>
+		<property name="maxActive">
+			<value>200</value>
+		</property>
+		<property name="maxIdle">
+			<value>30</value>
+		</property>
+		<property name="maxWait">
+			<value>10000</value>
+		</property>
+	</bean>
+	
+	
+	
+	<bean id="sessionFactory"
+		class="org.springframework.orm.hibernate3.LocalSessionFactoryBean">
+		<property name="dataSource">
+			<ref local="dataSource" />
+		</property>
+		<property name="mappingDirectoryLocations">
+			<list>
+				<value>classpath:com/xaria/finx/model</value>
+				<value>classpath:com/xaria/lionerp/model</value>
+			</list>
+		</property>
+		<property name="hibernateProperties">
+			<props>
+				<prop key="hibernate.dialect">${hibernate.dialect}</prop>
+				<prop key="hibernate.show_sql">false</prop>
+				<prop key="format_sql">false</prop>
+				<prop key="hibernate.cache.use_second_level_cache">true</prop>
+				<prop key="hibernate.generate_statistics">false</prop>							
+				<prop key="hibernate.cache.provider_class">net.sf.ehcache.hibernate.SingletonEhCacheProvider</prop>	 
+				<prop key="hibernate.connection.zeroDateTimeBehavior">convertToNull</prop>				
+			</props>
+		</property>
+	</bean> 
+
+		<bean id="transactionManager"
+		class="org.springframework.orm.hibernate3.HibernateTransactionManager">
+		<property name="sessionFactory">
+		<ref local="sessionFactory" />
+		</property>
+		</bean>
+
+		<bean id="abstractTxDefinition"
+		class="org.springframework.transaction.interceptor.TransactionProxyFactoryBean"
+		lazy-init="true">
+		<property name="transactionManager">
+		<ref bean="transactionManager" />
+		</property>
+
+		<property name="transactionAttributeSource">
+		<ref bean="transactionAttributeSource" />
+		</property>
+		</bean>
+
+		<bean id="transactionAttributeSource"
+		class="org.springframework.transaction.interceptor.NameMatchTransactionAttributeSource">
+		<property name="properties">
+		<props>
+		<prop key="insert*">PROPAGATION_REQUIRED</prop>
+		<prop key="update*">PROPAGATION_REQUIRED</prop>
+		<prop key="delete*">PROPAGATION_REQUIRED</prop>
+		<prop key="save*">PROPAGATION_REQUIRED</prop>
+		<prop key="remove*">PROPAGATION_REQUIRED</prop>
+		<prop key="create*">PROPAGATION_REQUIRED</prop>
+		<prop key="execute*">PROPAGATION_REQUIRED</prop>
+		<prop key="bulk*">PROPAGATION_REQUIRED</prop>
+		<prop key="*">PROPAGATION_REQUIRED,readOnly</prop>
+		</props>
+		</property>
+		</bean>
+
+
+	<bean id="loggingInterceptor"
+		class="com.xaria.finx.common.LoggingInterceptor" />
+
+	<bean id="loggingAutoProxyCreator"
+		class="org.springframework.aop.framework.autoproxy.BeanNameAutoProxyCreator">
+		<property name="beanNames">
+			<list>
+				<value>*Manager</value>
+				<value>*DAO</value>
+				<value>*roller</value>
+				<value>*</value>
+			</list>
+		</property>
+		<property name="interceptorNames">
+			<value>loggingInterceptor</value>
+		</property>
+	</bean>
+
+
+	<bean id="multipartResolver"
+		class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+		<!-- one of the properties available; the maximum file size in bytes -->
+		<!-- <property name="maxUploadSize">
+			<value>100000</value>
+			</property> -->
+	</bean>
+
+	<bean id="exceptionResolver"
+		class="org.springframework.web.servlet.handler.SimpleMappingExceptionResolver">
+		<property name="exceptionMappings">
+			<props>
+				<prop key="java.lang.Exception">ExceptionPage</prop>
+			</props>
+		</property>
+	</bean>
+
+ 
+ <bean id="masterManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean class="com.xaria.finx.bo.impl.MasterBOImpl">
+			<constructor-arg>
+				<bean class="com.xaria.finx.dao.impl.MasterDAOImpl"
+					autowire="byType"> 
+				</bean>
+			</constructor-arg>
+			</bean>
+		</property>
+	</bean>	 
+	
+	
+	
+	
+	<bean id="genericManager" parent="abstractTxDefinition">
+		<property name="target">
+			<bean class="com.xaria.finx.bo.impl.GenericManagerImpl">
+			<constructor-arg>
+				<bean class="com.xaria.finx.dao.impl.GenericDaoHibernate"
+					autowire="byType">
+					<constructor-arg value="com.xaria.finx.model.ApplicationKeys"></constructor-arg>
+				</bean>
+			</constructor-arg>
+			</bean>
+		</property>
+	</bean>	 
+	
+</beans>

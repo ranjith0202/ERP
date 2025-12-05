@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.lionerp.model.ItemTaxDtl" table="item_tax_dtl">
+
+		<id name="itemTaxId" column="item_tax_id" type="java.lang.Long"
+			unsaved-value="null">
+			<generator class="increment" />
+		</id>
+
+		<property name="itemRateHdrId" type="long" update="true" insert="true"
+			column="item_rate_hdr_id" not-null="false" unique="false" />
+			
+		<property name="itemId" type="long" update="true" insert="true"
+			column="item_id" not-null="false" unique="false" />
+			
+		<property name="taxGroupId" type="long" update="true" insert="true"
+			column="tax_group_id" not-null="false" unique="false" />
+			
+		<property name="taxId" type="long" update="true" insert="true"
+			column="tax_id" not-null="false" unique="false" />
+			
+		 <many-to-one name="taxObj"  class="com.xaria.lionerp.model.TaxMaster"
+       	lazy="false" update="false" insert="false">
+          <column name="tax_id" not-null="true"/>
+       	</many-to-one>
+		
+	</class>
+
+</hibernate-mapping>

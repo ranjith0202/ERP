@@ -1,0 +1,143 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/lookup/bean
+END
+StateLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/StateLookupBean.java
+END
+PurchaseReqLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/LIONERP/!svn/ver/12/src/com/xaria/lionerp/lookup/bean/PurchaseReqLookupBean.java
+END
+TransporterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/TransporterLookupBean.java
+END
+PurchasePayLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/LIONERP/!svn/ver/114/src/com/xaria/lionerp/lookup/bean/PurchasePayLookupBean.java
+END
+GrnLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/15/src/com/xaria/lionerp/lookup/bean/GrnLookupBean.java
+END
+PurchaseInvLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/LIONERP/!svn/ver/126/src/com/xaria/lionerp/lookup/bean/PurchaseInvLookupBean.java
+END
+UserMasterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/UserMasterLookupBean.java
+END
+CurrencyLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/CurrencyLookupBean.java
+END
+DeductionMasterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/LIONERP/!svn/ver/99/src/com/xaria/lionerp/lookup/bean/DeductionMasterLookupBean.java
+END
+GridBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/GridBean.java
+END
+ItemLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/125/src/com/xaria/lionerp/lookup/bean/ItemLookupBean.java
+END
+UomLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/UomLookupBean.java
+END
+CountryLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/CountryLookupBean.java
+END
+DepartmentLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/DepartmentLookupBean.java
+END
+SupplierLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/SupplierLookupBean.java
+END
+PurchaseOrderLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/LIONERP/!svn/ver/124/src/com/xaria/lionerp/lookup/bean/PurchaseOrderLookupBean.java
+END
+CompanyLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/CompanyLookupBean.java
+END
+GridEvent.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/GridEvent.java
+END
+CityLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/64/src/com/xaria/lionerp/lookup/bean/CityLookupBean.java
+END
+BranchMasterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/BranchMasterLookupBean.java
+END
+ItemGroupLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/ItemGroupLookupBean.java
+END
+StockAreaLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/StockAreaLookupBean.java
+END
+RoleMasterLookupBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/1/src/com/xaria/lionerp/lookup/bean/RoleMasterLookupBean.java
+END

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.finx.model.ScreenMaster"
+		table="form">
+
+		<id name="formId" column="form_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="formName" type="string" update="true" insert="true" 
+		column="form_name" not-null="false" unique="true" />
+	
+		<property name="formUrl" type="string" update="true"
+			insert="true" column="form_url" not-null="false" unique="false" />
+		
+		
+		
+	</class>
+
+</hibernate-mapping>

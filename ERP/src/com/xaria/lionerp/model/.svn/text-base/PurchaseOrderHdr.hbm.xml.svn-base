@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	
+	<class name="com.xaria.lionerp.model.PurchaseOrderHdr"
+		table="purchase_order_hdr">
+
+		<id name="poId" column="po_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="poNo" type="string" update="true" insert="true" 
+		column="po_no" not-null="false" unique="true" />
+	
+		<property name="poDate" type="date"
+		update="true" insert="true" column="po_date" not-null="false"
+		unique="true" />
+						
+	    <property name="supplierId" type="long"
+		update="true" insert="true" column="supplier_id" not-null="false"
+		unique="false" />
+		        
+		<property name="noItems" type="int"
+		update="true" insert="true" column="no_items" not-null="false"
+		unique="false" />
+		
+		<property name="totalQty" type="double"
+		update="true" insert="true" column="total_qty" not-null="false"
+		unique="false" />
+		
+		<property name="totalAmount" type="double"
+		update="true" insert="true" column="total_amount" not-null="false"
+		unique="false" />
+		
+		<property name="billingId" type="long"
+		update="true" insert="true" column="billing_id" not-null="false"
+		unique="false" />
+		
+		<property name="shippingId" type="long"
+		update="true" insert="true" column="shipping_id" not-null="false"
+		unique="false" />
+		
+		<property name="supplierRef" type="string"
+		update="true" insert="true" column="supplier_ref" not-null="false"
+		unique="false" />
+		
+		<property name="dispatchMode" type="string"
+		update="true" insert="true" column="dispatch_mode" not-null="false"
+		unique="false" />
+		
+		<property name="otherRef" type="string"
+		update="true" insert="true" column="other_ref" not-null="false"
+		unique="false" />
+		
+		<property name="paymentTerms" type="string"
+		update="true" insert="true" column="payment_terms" not-null="false"
+		unique="false" />
+		
+		<property name="poDistination" type="string"
+		update="true" insert="true" column="po_distination" not-null="false"
+		unique="false" />
+		
+		<property name="deliveryTerms" type="string"
+		update="true" insert="true" column="delivery_terms" not-null="false"
+		unique="false" />
+		
+		<property name="branchId" type="long"
+		update="true" insert="true" column="branch_id" not-null="false"
+		unique="false" />
+		
+		<property name="finYearId" type="long"
+		update="true" insert="true" column="fin_year_id" not-null="false"
+		unique="false" />
+		
+		<property name="poType" type="char"
+		update="true" insert="true" column="po_type" not-null="false"
+		unique="false" />
+		
+		<property name="poStatus" type="int"
+		update="true" insert="true" column="po_status" not-null="false"
+		unique="false" />
+		
+		<property name="totBasic" type="double"
+		update="true" insert="true" column="tot_basic" not-null="false"
+		unique="false" />
+		
+		<property name="totExceisDuty" type="double"
+		update="true" insert="true" column="tot_exceis_duty" not-null="false"
+		unique="false" />
+		
+		<property name="totCst" type="double"
+		update="true" insert="true" column="tot_cst" not-null="false"
+		unique="false" />
+		
+		<property name="totVat" type="double"
+		update="true" insert="true" column="tot_vat" not-null="false"
+		unique="false" />
+		
+		<!--<property name="totVat2" type="double"
+		update="true" insert="true" column="tot_vat2" not-null="false"
+		unique="false" />
+		
+		--><property name="totFreightAmt" type="double"
+		update="true" insert="true" column="tot_freight" not-null="false"
+		unique="false" />
+		
+		<property name="totDiscAmt" type="double"
+		update="true" insert="true" column="tot_disc_amt" not-null="false"
+		unique="false" />
+		
+		<property name="totFreightCalc" type="double"
+		update="true" insert="true" column="tot_freight_calc" not-null="false"
+		unique="false" />
+		
+		<property name="roundOf" type="double"
+		update="true" insert="true" column="round_off" not-null="false"
+		unique="false" />
+		
+		<property name="subTotal" type="double"
+		update="true" insert="true" column="sub_total" not-null="false"
+		unique="false" />
+		
+		<property name="vatType" type="int"
+		update="true" insert="true" column="vat_for" not-null="false"
+		unique="false" />
+		
+		<property name="cstType" type="int"
+		update="true" insert="true" column="cst_for" not-null="false"
+		unique="false" />
+		
+		<!--<property name="approvedBy" type="double"
+		update="true" insert="true" column="approved_by" not-null="false"
+		unique="false" />
+		
+		<property name="approvedTime" type="date"
+		update="true" insert="true" column="approved_time" not-null="false"
+		unique="false" />
+		
+		--><property name="companyId" type="long"
+		update="true" insert="true" column="company_id" not-null="false"
+		unique="false" />
+		
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="approvedTime" type="java.sql.Timestamp"
+			update="false" insert="false" column="approved_time" not-null="false"
+			unique="false" />
+			
+			<property name="approvedBy" type="long"
+			update="false" insert="false" column="approved_by" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+			
+			
+		</component>
+		
+		<set name="purchaseOrderDtlList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="purchase_order_dtl" sort="natural">
+          <key>
+              <column name="po_hdr_id" not-null="true" />
+          </key>
+          	<one-to-many class="com.xaria.lionerp.model.PurchaseOrderDtl" />
+        </set> 
+        
+        <set name="poTaxDtlList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="purchase_order_taxes" sort="natural">
+          <key>
+              <column name="po_hdr_id" not-null="true" />
+          </key>
+          	<one-to-many class="com.xaria.lionerp.model.PurchaseOrderTax" />
+        </set> 
+        
+        <many-to-one name="finYrObj" class="com.xaria.lionerp.model.FinYear" lazy="false"
+       		 insert="false" update="false">
+        	<column name="fin_year_id" not-null="true" />
+        </many-to-one>
+        	
+        <many-to-one name="branchObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false"
+       		 insert="false" update="false">
+        	<column name="branch_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="billingObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false"
+       		 insert="false" update="false">
+        	<column name="billing_id" not-null="true" />
+        </many-to-one>
+        	
+        <many-to-one name="compObj" class="com.xaria.lionerp.model.Company" lazy="false"
+       		 insert="false" update="false">
+        	<column name="company_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="shipObj" class="com.xaria.lionerp.model.StockArea" lazy="false"
+       		 insert="false" update="false">
+        	<column name="shipping_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="suppObj" class="com.xaria.lionerp.model.Supplier" lazy="false"
+       		 insert="false" update="false">
+        	<column name="supplier_id" not-null="true" />
+        </many-to-one>
+		
+	</class>
+
+</hibernate-mapping>

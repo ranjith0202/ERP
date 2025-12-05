@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.ItemRateDtlHistory"
+		table="item_rate_dtl_history">
+
+		<id name="rateDtlHistoryId" column="rate_dtl_history_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="itemId" type="long" update="true" insert="true" 
+		column="item_id" not-null="false" unique="true" />
+	
+		<property name="minQty" type="int" update="true" insert="true" 
+		column="min_qty" not-null="false" unique="true" />
+						
+	    <property name="maxQty" type="int" update="true" insert="true"
+	    column="max_qty" not-null="false" unique="false" />
+		        
+		<property name="itemRate" type="float" update="true" insert="true" 
+		column="item_rate" not-null="false" unique="false" />
+		
+		<property name="uomId" type="long" update="true" insert="true" 
+		column="uom_id" not-null="false" unique="false" />
+		
+		<property name="basicAmount" type="float" update="true" insert="true" 
+		column="basic" not-null="false" unique="false" />
+		
+		<property name="exciseDty" type="float" update="true" insert="true" 
+		column="excise_duty" not-null="false" unique="false" />
+		
+		<property name="cst" type="float" update="true" insert="true" 
+		column="cst" not-null="false" unique="false" />
+		
+		<property name="vat" type="float" update="true" insert="true" 
+		column="vat" not-null="false" unique="false" />
+		
+		<property name="vat2" type="float" update="true" insert="true" 
+		column="vat2" not-null="false" unique="false" />
+		
+		<property name="freightAmt" type="float" update="true" insert="true" 
+		column="freight_amt" not-null="false" unique="false" />
+		
+		<property name="effectiveDate" type="date" update="true" insert="true" 
+		column="effective_Date" not-null="false" unique="false" />
+		
+		<property name="modifiedBy" type="long" update="true" insert="true" 
+		column="modified_by" not-null="false" unique="true" />
+		
+		<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+			
+	</class>
+
+</hibernate-mapping>

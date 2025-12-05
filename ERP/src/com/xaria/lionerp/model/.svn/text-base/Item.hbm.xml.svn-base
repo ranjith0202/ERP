@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.Item"
+		table="item_master">
+
+		<id name="itemId" column="item_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="itemCode" type="string" update="true" insert="true" 
+		column="item_code" not-null="false" unique="true" />
+		
+		<property name="itemName" type="string" update="true" insert="true" 
+		column="item_name" not-null="false" unique="true" />
+		
+		<property name="itemGroupId" type="long" update="true" insert="true" 
+		column="item_group_id" not-null="false" unique="true" />
+		
+		<property name="itemSpec" type="string" update="true" insert="true" 
+		column="item_spec" not-null="false" unique="true" />
+		
+		<property name="UOM" type="long" update="true" insert="true" 
+		column="uom_id" not-null="false" unique="true" />
+		
+		<property name="reOrderQty" type="int" update="true" insert="true" 
+		column="reorder_qty" not-null="false" unique="true" />
+		
+		<property name="minQty" type="int" update="true" insert="true" 
+		column="min_qty" not-null="false" unique="true" />
+		
+		<property name="maxQty" type="int" update="true" insert="true" 
+		column="max_qty" not-null="false" unique="true" />
+		
+		<property name="itemType" type="int" update="true" insert="true" 
+		column="item_type" not-null="false" unique="true" />
+		
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+		
+		<property name="companyId" type="long" update="true" insert="true" 
+		column="company_id" not-null="false" unique="true" />
+		
+		<property name="tax" type="string" update="true" insert="true" 
+		column="tax" not-null="false" unique="true" />
+		
+		<property name="itemDisplayName" type="string" update="true" insert="true" 
+		column="item_display_name" not-null="false" unique="true" />
+		
+		<property name="basicPrise" type="float" update="true" insert="true" 
+		column="basic_price" not-null="false" unique="false" />
+		
+		<property name="frightAmt" type="float" update="true" insert="true" 
+		column="fright_amt" not-null="false" unique="false" />
+		
+		<property name="freightPer" type="float" update="true" insert="true" 
+		column="freight_per" not-null="false" unique="false" />
+		
+		<property name="freightType" type="int" update="true" insert="true" 
+		column="fright_type" not-null="false" unique="false" />
+		
+		<property name="itemSubType" type="long" update="true" insert="true" 
+		column="item_sub_type" not-null="false" unique="true" />
+		
+		<many-to-one name="compObj"  class="com.xaria.lionerp.model.Company"
+       	lazy="false" update="false" insert="false">
+          <column name="company_id" />
+       	</many-to-one>
+       	
+       	<many-to-one name="uomObj"  class="com.xaria.lionerp.model.Uom"
+       	lazy="false" update="false" insert="false">
+          <column name="uom_id" />
+       	</many-to-one>
+       	
+       	<many-to-one name="itemGrpobj"  class="com.xaria.lionerp.model.ItemGroup"
+       	lazy="false" update="false" insert="false">
+          <column name="item_group_id" />
+       	</many-to-one>
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+	</class>
+
+</hibernate-mapping>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.PurchaseInvoiceDetuctDtl"
+		table="purchase_inv_deduction">
+
+		<id name="piDutuctId" column="pi_deduction_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="purchaseInvHdrId" type="long" update="true" insert="true" 
+		column="pi_hdr_id" not-null="false" unique="false" />
+		
+		<property name="deductId" type="long" update="true" insert="true" 
+		column="duduction_id" not-null="false" unique="false" />
+		
+		<property name="duductAmount" type="double" update="true" insert="true" 
+		column="deduction_amt" not-null="false" unique="false" />
+		
+		<property name="deductionPer" type="float" update="true" insert="true" 
+		column="deduction_per" not-null="false" unique="false" />
+		
+		<many-to-one name="deductObj" class="com.xaria.lionerp.model.DeductionMaster" lazy="false"
+       		 insert="false" update="false">
+        	<column name="duduction_id" not-null="true" />
+        </many-to-one>
+		
+		</class>
+
+</hibernate-mapping>

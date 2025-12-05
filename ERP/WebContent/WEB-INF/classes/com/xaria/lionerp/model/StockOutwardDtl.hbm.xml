@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.StockOutwardDtl"
+		table="stock_outward_dtl">
+
+		<id name="stOutDtlId" column="st_out_dtl_id " type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="stOutHdrId" type="int" update="true" insert="true" 
+		column="st_out_hdr_id" not-null="false" unique="true" />
+		
+		<property name="stOutItemId" type="int" update="true" insert="true" 
+		column="st_out_item_id" not-null="false" unique="true" />
+		
+		<property name="stOutItemQty" type="double" update="true" insert="true" 
+		column="st_out_item_qty" not-null="false" unique="true" />
+		
+		<property name="stOutItemUom" type="int" update="true" insert="true" 
+		column="st_out_item_uom" not-null="false" unique="true" />
+		
+		
+	</class>
+
+</hibernate-mapping>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.UserMaster"
+		table="app_user_master">
+<cache usage="read-write"/>
+		<id name="userId" column="user_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		<property name="userName" type="string"
+		update="true" insert="true" column="user_name" not-null="false"
+		unique="true" />
+		
+		 <property name="shortName" type="string"
+		update="true" insert="true" column="short_name" not-null="false"
+		unique="false" />
+		
+	    <property name="password" type="string"
+		update="true" insert="true" column="password" not-null="false"
+		unique="false" />
+		
+		<property name="homeBranch" type="long"
+		update="true" insert="true" column="home_branch" not-null="false"
+		unique="false" />
+		
+		<property name="lastLoginTime" type="java.sql.Timestamp"
+		update="true" insert="true" column="last_visited_date" not-null="false"
+		unique="false" />
+		
+		<property name="checkAllFlag" type="int"
+		update="true" insert="true" column="all_branch_status" not-null="false"
+		unique="false" />
+		
+		<property name="status" type="int"
+		update="true" insert="true" column="user_status" not-null="false"
+		unique="false" />
+		
+		<property name="roleId" type="long"
+		update="true" insert="true" column="role_id" not-null="false"
+		unique="false" />
+		
+		<property name="reasonForLock" type="long"
+		update="true" insert="true" column="reason_for_lockout" not-null="false"
+		unique="false" />
+		
+		<property name="pwdStatus" type="char"
+		update="true" insert="true" column="force_pwd_status" not-null="false"
+		unique="false" />
+		
+		<property name="wrongAttmpt" type="integer"
+		update="true" insert="true" column="unsuccess_attempt" not-null="false"
+		unique="false" />
+		
+		<property name="lastPwdReset" type="date"
+		update="true" insert="true" column="last_pwd_reset" not-null="false"
+		unique="false" />
+		
+		<property name="visitOnce" type="char"
+		update="true" insert="true" column="visited_once" not-null="false"
+		unique="false" />
+		
+		<property name="userType" type="char"
+		update="true" insert="true" column="user_type" not-null="false"
+		unique="false" />
+		
+		<property name="remarks" type="string"
+		update="true" insert="true" column="remarks" not-null="false"
+		unique="true" />
+		
+		<property name="companyId" type="long" update="true"
+		insert="true" column="company_id" not-null="false" unique="false" />
+		
+		<component name="recordModifier" class="com.xaria.finx.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component> 
+		
+       
+        <many-to-one name="roleObj" class="com.xaria.finx.model.RoleMaster" lazy="false"
+        insert="false" update="false">
+          <column name="role_id"  />
+        </many-to-one>
+        
+        <many-to-one name="branchObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false"
+        insert="false" update="false">
+          <column name="home_branch"  />
+        </many-to-one>
+        
+      	
+        
+	</class>
+
+</hibernate-mapping>

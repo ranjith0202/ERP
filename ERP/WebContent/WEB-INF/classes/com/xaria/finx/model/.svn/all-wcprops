@@ -1,0 +1,299 @@
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/141/src/com/xaria/finx/model
+END
+UserRights.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserRights.java
+END
+UserAudittrail.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserAudittrail.java
+END
+ApplicationParameter.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ApplicationParameter.java
+END
+UserPasswordHistory.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserPasswordHistory.hbm.xml
+END
+AuthorizationApprovalUserRights.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/AuthorizationApprovalUserRights.hbm.xml
+END
+Queries_Lookup_And_Masters.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/Queries_Lookup_And_Masters.hbm.xml
+END
+MasterAudittrail.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MasterAudittrail.java
+END
+Branch.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/Branch.hbm.xml
+END
+UserRightsDetail.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserRightsDetail.java
+END
+ApplicationKeys.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ApplicationKeys.hbm.xml
+END
+LoginAudit.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/LoginAudit.hbm.xml
+END
+UserPasswordHistory.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserPasswordHistory.java
+END
+MeetingReport.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MeetingReport.java
+END
+ModuleMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ModuleMaster.hbm.xml
+END
+ResetPassword.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ResetPassword.hbm.xml
+END
+UserMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserMaster.java
+END
+BroadCastMessage.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/BroadCastMessage.hbm.xml
+END
+Branch.java
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/Branch.java
+END
+MyFavouriteConfigHdr.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MyFavouriteConfigHdr.java
+END
+LoginAudit.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/LoginAudit.java
+END
+ApplicationKeys.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ApplicationKeys.java
+END
+ModuleMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ModuleMaster.java
+END
+Queries.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/141/src/com/xaria/finx/model/Queries.hbm.xml
+END
+RoleMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/RoleMaster.hbm.xml
+END
+MasterAudittrail.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MasterAudittrail.hbm.xml
+END
+FormMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/FormMaster.hbm.xml
+END
+MyFavouriteConfigDtl.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MyFavouriteConfigDtl.java
+END
+ResetPassword.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ResetPassword.java
+END
+UserRightsDetail.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserRightsDetail.hbm.xml
+END
+RoleScreenAccess.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/RoleScreenAccess.hbm.xml
+END
+BroadCastMessage.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/BroadCastMessage.java
+END
+ChangePassword.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ChangePassword.java
+END
+UserSecuritySettings.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserSecuritySettings.hbm.xml
+END
+UserAuditRep.java
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserAuditRep.java
+END
+RelationshipMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/RelationshipMaster.java
+END
+RoleMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/RoleMaster.java
+END
+UserMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserMaster.hbm.xml
+END
+FormMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/FormMaster.java
+END
+ScreenMaster.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ScreenMaster.hbm.xml
+END
+MyFavouriteConfigHdr.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MyFavouriteConfigHdr.hbm.xml
+END
+RoleScreenAccess.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/RoleScreenAccess.java
+END
+AuthAprUserRights.java
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/AuthAprUserRights.java
+END
+UserAudittrail.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserAudittrail.hbm.xml
+END
+UserSecuritySettings.java
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/UserSecuritySettings.java
+END
+MyFavouriteConfigDtl.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MyFavouriteConfigDtl.hbm.xml
+END
+MasterAuditRep.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/MasterAuditRep.java
+END
+ScreenMaster.java
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/ScreenMaster.java
+END
+Queries_Report.hbm.xml
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/Queries_Report.hbm.xml
+END
+RecordModifier.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/model/RecordModifier.java
+END

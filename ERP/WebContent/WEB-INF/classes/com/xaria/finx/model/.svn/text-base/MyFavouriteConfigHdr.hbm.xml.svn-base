@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.MyFavouriteConfigHdr"
+		table="app_user_favourite_hdr">
+
+		<id name="favouriteId" column="favourite_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="userId" type="long"
+		update="true" insert="true" column="user_id" not-null="false"
+		unique="true" />
+	     
+		<component name="recordModifier" class="com.xaria.finx.model.RecordModifier">
+	    	
+	    	<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+		</component>
+		
+		<set name="myFavouriteConfigDtlsList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="app_user_favourite_dtl" sort="natural">
+          <key>
+              <column name="favourite_hdr_id" not-null="true" />
+          </key>
+          <one-to-many class="com.xaria.finx.model.MyFavouriteConfigDtl" />
+        </set> 
+			
+		
+         <!--<list name="myFavouriteConfigDtlsList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="app_user_favourite_dtl">
+          <key>
+              <column name="favourite_hdr_id" not-null="true" />
+          </key>
+          <index column="sl_no"  ></index>
+          <one-to-many class="com.xaria.finx.model.MyFavouriteConfigDtl" />
+        </list>-->
+        
+     </class>
+
+</hibernate-mapping>

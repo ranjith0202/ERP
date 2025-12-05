@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.lionerp.model.PurchasePaymentHdr"
+		table="purch_payment_hdr">
+
+		<id name="purchasePaymentId" column="purch_payment_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		
+		<property name="purchasePaymentRefNo" type="string" update="true"
+		insert="true" column="purch_payment_ref_code" not-null="false" unique="false" />
+		
+		<property name="purchasePaymentDate" type="date" update="true"
+		insert="true" column="purch_payment_date" not-null="false" unique="false" />
+		
+		<property name="purSupplierId" type="long" update="true"
+		insert="true" column="supplier_id" not-null="false" unique="false" />
+		
+		<property name="remarks" type="string" update="true"
+		insert="true" column="remarks" not-null="false" unique="false" />
+		
+		<property name="totalPayAmount" type="double" update="true"
+		insert="true" column="total_pay_amount" not-null="false" unique="false" />
+		
+		<property name="totalAmount" type="double" update="true"
+		insert="true" column="total_amount" not-null="false" unique="false" />
+		
+		<!--<property name="totalDiscountPer" type="float" update="true"
+		insert="true" column="total_discount_per" not-null="false" unique="false" />
+		
+		<property name="discountAmount" type="double" update="true"
+		insert="true" column="discount_amount" not-null="false" unique="false" />
+		
+		<property name="netAmount" type="double" update="true"
+		insert="true" column="net_amount" not-null="false" unique="false" />-->
+		
+		<property name="paymentMode" type="char" update="true"
+		insert="true" column="payment_mode" not-null="false" unique="false" />
+		
+		<property name="trackingStatus" type="character" update="true"
+	     insert="true" column="tracking_status" not-null="false" unique="true" />	
+		
+		<property name="chequeNo" type="string" update="true"
+		insert="true" column="cheque_no" not-null="false" unique="false" />
+		
+		<property name="bankName" type="string" update="true"
+		insert="true" column="bank_name" not-null="false" unique="false" />
+		
+		<property name="branchName" type="string" update="true"
+		insert="true" column="branch_name" not-null="false" unique="false" />
+		
+		<property name="chequeDate" type="date" update="true"
+		insert="true" column="cheque_date" not-null="false" unique="false" />
+		
+		<property name="financialYearId" type="long" update="true"
+		insert="true" column="financial_year_id" not-null="false" unique="false" />
+		
+		<property name="branchId" type="long" update="true"
+		insert="true" column="branch_id" not-null="false" unique="false" />
+		
+		<property name="companyId" type="long" update="true"
+		insert="true" column="company_id" not-null="false" unique="false" />
+		
+		<property name="status" type="int"
+		update="true" insert="true" column="status" not-null="false"
+		unique="false" />
+		
+	 	<!--<property name="transStatus" type="character"
+		update="true" insert="true" column="trans_status" not-null="false"
+		unique="false" />
+		
+		--><component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+			
+			<property name="approvedTime" type="java.sql.Timestamp"
+			update="false" insert="false" column="approved_time" not-null="false"
+			unique="false" />
+			
+			<property name="approvedBy" type="long"
+			update="false" insert="false" column="approved_by" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+       	</component>
+       	
+       	<set name="purchasePaymentDetailList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="purch_payment_dtl" sort="natural">
+          <key>
+              <column name="purch_payment_hdr_id" not-null="true" />
+          </key>
+          
+          <one-to-many class="com.xaria.lionerp.model.PurchasePaymentDetail" />
+        </set>
+        
+        <many-to-one name="supplierObj" class="com.xaria.lionerp.model.Supplier" lazy="false"
+       		 insert="false" update="false">
+          <column name="supplier_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="branchObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false" 
+            insert="false" update="false">
+          <column name="branch_id" not-null="true"/>
+        </many-to-one>
+        
+	</class>
+
+</hibernate-mapping>

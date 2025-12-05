@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.FinYear"
+		table="fin_year">
+
+		<id name="finYearId" column="fin_year_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="finYearCode" type="string" update="true" insert="true" 
+		column="fin_year_code" not-null="false" unique="true" />
+	
+		<property name="startDate" type="date"
+		update="true" insert="true" column="start_date" not-null="false"
+		unique="true" />
+						
+	    <property name="endDate" type="date"
+		update="true" insert="true" column="end_date" not-null="false"
+		unique="false" />
+		        
+		<property name="finYearStatus" type="long"
+		update="true" insert="true" column="fin_year_status" not-null="false"
+		unique="false" />
+		
+		<property name="companyId" type="long"
+			update="false" insert="true" column="company_id" not-null="false"
+			unique="false"/>
+			
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+	</class>
+
+</hibernate-mapping>

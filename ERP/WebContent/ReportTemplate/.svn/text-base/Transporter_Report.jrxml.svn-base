@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report name" pageWidth="1080" pageHeight="864" orientation="Landscape" columnWidth="1060" leftMargin="0" rightMargin="20" topMargin="36" bottomMargin="20" uuid="9c8bf51a-565d-477e-a7d9-cd92b6606625">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="56"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="REPORT_TIME" class="java.lang.String"/>
+	<parameter name="APP_NAME" class="java.lang.String"/>
+	<parameter name="FROM_DATE" class="java.lang.String"/>
+	<parameter name="TO_DATE" class="java.lang.String"/>
+	<parameter name="BRANCH" class="java.lang.String"/>
+	<parameter name="TITLE" class="java.lang.String"/>
+	<field name="title" class="java.lang.String"/>
+	<field name="transporterCode" class="java.lang.String"/>
+	<field name="transporterName" class="java.lang.String"/>
+	<field name="address1" class="java.lang.String"/>
+	<field name="phoneNumber1" class="java.lang.String"/>
+	<field name="creditLimit" class="java.lang.Float"/>
+	<field name="defaultCurrency" class="java.lang.String"/>
+	<field name="tINNo" class="java.lang.String"/>
+	<field name="lSTNo" class="java.lang.String"/>
+	<field name="cSTNo" class="java.lang.String"/>
+	<field name="panNo" class="java.lang.String"/>
+	<field name="defaultCurrencyName" class="java.lang.String"/>
+	<variable name="Name_1" class="java.lang.Integer" resetType="Page" calculation="Count">
+		<variableExpression><![CDATA[]]></variableExpression>
+	</variable>
+	<background>
+		<band/>
+	</background>
+	<title>
+		<band height="41">
+			<textField>
+				<reportElement uuid="801b20a0-bebd-4873-9a64-1b36e69da330" x="358" y="0" width="264" height="20"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$P{TITLE}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="25">
+			<staticText>
+				<reportElement uuid="8a9cf63e-ae94-4d03-9ec6-b51dcd31568c" x="82" y="3" width="143" height="20"/>
+				<textElement/>
+				<text><![CDATA[Transporter Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="fef9176d-a208-41d4-bcfb-115caad74213" x="582" y="3" width="62" height="20"/>
+				<textElement/>
+				<text><![CDATA[Credit Limit]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="fa7c56db-ac3e-46ed-883b-44715cc21ea9" x="225" y="4" width="176" height="20"/>
+				<textElement/>
+				<text><![CDATA[Address]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="aa1e36ef-7507-409c-84f4-5237ee190756" x="644" y="4" width="71" height="20"/>
+				<textElement/>
+				<text><![CDATA[Currency]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="0818ab0f-166d-4a9f-8c2a-5ceb91dd957c" x="0" y="3" width="82" height="20"/>
+				<textElement/>
+				<text><![CDATA[Transporter Code]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="fb936182-c7ba-403c-a29e-2b0e3268ad88" x="475" y="3" width="107" height="20"/>
+				<textElement/>
+				<text><![CDATA[Contact Details]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="1a849d47-b9c9-49eb-8211-409749241d69" x="771" y="4" width="68" height="20"/>
+				<textElement/>
+				<text><![CDATA[Lst No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="99c1cd89-2b01-4c8d-9b6a-9d22164f3886" x="839" y="3" width="73" height="20"/>
+				<textElement/>
+				<text><![CDATA[Cst No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="c31efb25-81a9-4228-9108-d03b86eecb4f" x="715" y="4" width="56" height="20"/>
+				<textElement/>
+				<text><![CDATA[TIN No]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="90d6b673-3929-4e2c-977d-3b0391dc24b4" x="0" y="23" width="1000" height="1"/>
+			</line>
+			<staticText>
+				<reportElement uuid="d1b297d7-4f52-48b3-9aa2-1eb7de17bb8f" x="912" y="4" width="88" height="20"/>
+				<textElement/>
+				<text><![CDATA[Pan No]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band/>
+	</columnHeader>
+	<detail>
+		<band height="24">
+			<textField>
+				<reportElement uuid="6d18b1ca-ebc3-408f-b860-dc204915050c" x="0" y="0" width="82" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{transporterCode}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="a0c68d8d-8d89-464b-863d-826df7cc66f1" x="82" y="0" width="100" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{transporterName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="a2c1a71f-9792-4b4e-92f0-c88b99fbb1b7" x="225" y="4" width="250" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{address1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="c7ac3507-78e7-4661-9b63-e06334f106a0" x="582" y="4" width="62" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{creditLimit}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="521b9f96-80d7-48e2-8ad0-94ee22203dfe" x="715" y="4" width="56" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{tINNo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="865fd1b4-8f7b-4cc9-91dc-a7f89ece5918" x="771" y="4" width="68" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{lSTNo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="d63c060d-37c9-4fdb-a5c8-55f0540b7517" x="839" y="4" width="73" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{cSTNo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="c9c7bcff-b80b-415c-997e-2be32bfab670" x="912" y="4" width="88" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{panNo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="8b73e439-bb78-4ae4-89aa-e1de61cad0c6" x="644" y="4" width="71" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{defaultCurrencyName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="3b3013b1-8f56-4899-9cea-936f93212620" x="475" y="4" width="96" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{phoneNumber1}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band/>
+	</columnFooter>
+	<pageFooter>
+		<band height="22"/>
+	</pageFooter>
+	<summary>
+		<band/>
+	</summary>
+</jasperReport>

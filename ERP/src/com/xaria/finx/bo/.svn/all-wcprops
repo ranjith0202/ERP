@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/LIONERP/!svn/ver/141/src/com/xaria/finx/bo
+END
+UserAudittrailService.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/bo/UserAudittrailService.java
+END
+UserServicesBO.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/bo/UserServicesBO.java
+END
+ServicesBO.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/140/src/com/xaria/finx/bo/ServicesBO.java
+END
+GenericManager.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/bo/GenericManager.java
+END
+GrnBO.java
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/bo/GrnBO.java
+END
+PurchaseInvBO.java
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/LIONERP/!svn/ver/107/src/com/xaria/finx/bo/PurchaseInvBO.java
+END
+PurchaseBO.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/114/src/com/xaria/finx/bo/PurchaseBO.java
+END
+MasterBO.java
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/141/src/com/xaria/finx/bo/MasterBO.java
+END

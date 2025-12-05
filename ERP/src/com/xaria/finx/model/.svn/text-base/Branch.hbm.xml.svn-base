@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.Branch"
+		table="branch">
+<cache usage="read-write"/>
+		<id name="branchId" column="branch_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="branchCode" type="string" update="true"
+		insert="true" column="branch_code" not-null="false" unique="false" />
+		
+		<property name="branchName" type="string" update="true"
+		insert="true" column="branch_name" not-null="false" unique="false" />
+		
+		<property name="address1" type="string" update="true"
+		insert="true" column="address1" not-null="false" unique="false" />
+		
+		<property name="address2" type="string" update="true"
+		insert="true" column="address2" not-null="false" unique="false" />
+		
+		<property name="address3" type="string" update="true"
+		insert="true" column="address3" not-null="false" unique="false" />
+		
+		<property name="pinCode" type="string" update="true"
+		insert="true" column="pincode" not-null="false" unique="false" />
+		
+		<property name="phoneNumber" type="string" update="true"
+		insert="true" column="phone_no" not-null="false" unique="false" />
+		
+		<property name="faxNumber" type="string" update="true"
+		insert="true" column="fax_no" not-null="false" unique="false" />
+		
+		<property name="emailId" type="string" update="true"
+		insert="true" column="email_id" not-null="false" unique="false" />
+		
+		<property name="dayClosedDate" type="date" update="true"
+		insert="true" column="day_closed_date" not-null="false" unique="false" />
+		
+		<property name="smsoBranchCode" type="string" update="true"
+		insert="true" column="smso_branch_code" not-null="false" unique="false" />
+		
+		
+		<property name="accBranchCode" type="long" update="true"
+		insert="true" column="acc_branch_code" not-null="false" unique="false" />
+		
+		<property name="status" type="int" update="true"
+		insert="true" column="branch_status" not-null="false" unique="false" />		
+		
+		<component name="recordModifier" class="com.xaria.finx.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+       	</component>
+		
+	</class>
+</hibernate-mapping>

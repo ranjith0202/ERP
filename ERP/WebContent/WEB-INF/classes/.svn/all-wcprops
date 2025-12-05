@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 29
+/svn/LIONERP/!svn/ver/145/src
+END
+hiber.properties
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/LIONERP/!svn/ver/1/src/hiber.properties
+END
+build-info.txt
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/LIONERP/!svn/ver/1/src/build-info.txt
+END
+MessageResources.properties
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/145/src/MessageResources.properties
+END
+log4j.properties
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/LIONERP/!svn/ver/121/src/log4j.properties
+END
+DisplayResources.properties
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/LIONERP/!svn/ver/141/src/DisplayResources.properties
+END
+jdbc.properties
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/LIONERP/!svn/ver/121/src/jdbc.properties
+END
+Application.properties
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/LIONERP/!svn/ver/1/src/Application.properties
+END
+hibernate.cfg.xml
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/LIONERP/!svn/ver/1/src/hibernate.cfg.xml
+END

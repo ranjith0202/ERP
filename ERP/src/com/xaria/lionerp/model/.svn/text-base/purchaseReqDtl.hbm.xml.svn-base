@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.PurchaseReqDtl"
+		table="purchase_req_dtl">
+
+		<id name="prDtlId" column="pr_dtl_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="prHdrId" type="long" update="true" insert="true" 
+		column="pr_hdr_id" not-null="false" unique="true" />
+	
+		<property name="prItemId" type="long"
+		update="true" insert="true" column="pr_item_id" not-null="false"
+		unique="true" />
+	    
+		<property name="prItemReason" type="string"
+		update="true" insert="true" column="pr_item_reason" not-null="false"
+		unique="false" />
+		
+		
+		<property name="prItemRequestBy" type="string"
+		update="true" insert="true" column="pr_item_request_by" not-null="false"
+		unique="false" />
+		
+		<property name="prRequestQty" type="double"
+		update="true" insert="true" column="pr_request_qty" not-null="false"
+		unique="false" />
+		
+		<property name="prItemUom" type="long"
+		update="true" insert="true" column="pr_item_uom" not-null="false"
+		unique="false" />
+		
+		<property name="prRequiredDate" type="date"
+		update="true" insert="true" column="pr_required_date" not-null="false"
+		unique="false" />
+		
+		<property name="prItemStatus" type="char"
+		update="true" insert="true" column="pr_item_status" not-null="false"
+		unique="false" />
+		
+		<property name="prOrderQty" type="double"
+		update="true" insert="true" column="pr_order_qty" not-null="false"
+		unique="false" />
+		
+		<many-to-one name="prRequestHdrObj" class="com.xaria.lionerp.model.PurchaseReqHdr" lazy="false"
+       		 insert="false" update="false">
+        	<column name="pr_hdr_id" not-null="true" />
+        </many-to-one>
+		
+		
+		
+	</class>
+
+</hibernate-mapping>

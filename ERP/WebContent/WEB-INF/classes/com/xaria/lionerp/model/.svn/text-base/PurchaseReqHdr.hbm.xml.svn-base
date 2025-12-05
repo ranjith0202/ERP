@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+	
+	<class name="com.xaria.lionerp.model.PurchaseReqHdr"
+		table="purchase_req_hdr">
+
+		<id name="prId" column="pr_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="prNo" type="string" update="true" insert="true" 
+		column="pr_no" not-null="false" unique="true" />
+	
+		<property name="prDate" type="date"
+		update="true" insert="true" column="pr_date" not-null="false"
+		unique="true" />
+						
+	    <property name="prDeptId" type="long"
+		update="true" insert="true" column="pr_dept_id" not-null="false"
+		unique="false" />
+		        
+		<property name="prRemarks" type="string"
+		update="true" insert="true" column="pr_remarks" not-null="false"
+		unique="false" />
+		
+		<property name="noItems" type="int"
+		update="true" insert="true" column="no_items" not-null="false"
+		unique="false" />
+		
+		<property name="totalQty" type="double"
+		update="true" insert="true" column="total_qty" not-null="false"
+		unique="false" />
+		
+		
+		<property name="branchId" type="long"
+		update="true" insert="true" column="branch_id" not-null="false"
+		unique="false" />
+		
+		<property name="finYearId" type="long"
+		update="true" insert="true" column="fin_year_id" not-null="false"
+		unique="false" />
+		
+		<property name="poStatus" type="char"
+		update="true" insert="true" column="po_status" not-null="false"
+		unique="false" />
+		
+		<property name="prStatus" type="char"
+		update="true" insert="true" column="pr_status" not-null="false"
+		unique="false" />
+		
+		<property name="approvedBy" type="long"
+		update="true" insert="true" column="approved_by" not-null="false"
+		unique="false" />
+		
+		<property name="approvedTime" type="date"
+		update="true" insert="true" column="approved_time" not-null="false"
+		unique="false" />
+		
+		<property name="companyId" type="long"
+		update="true" insert="true" column="company_id" not-null="false"
+		unique="false" />
+		
+			<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+		<set name="purchaseReqDtlList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="purchase_req_dtl" sort="natural">
+          <key>
+              <column name="pr_hdr_id" not-null="true" />
+          </key>
+            <one-to-many class="com.xaria.lionerp.model.PurchaseReqDtl" />
+        </set>
+		
+		
+		<many-to-one name="companyObj"  class="com.xaria.lionerp.model.Company"
+       	lazy="false" update="false" insert="false">
+          <column name="company_id" not-null="true"/>
+       	</many-to-one>
+       	
+       	<many-to-one name="branchObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false"
+         insert="false" update="false">
+          <column name="branch_id" not-null="true"/>
+        </many-to-one>
+        
+         <many-to-one name="finYrObj"  class="com.xaria.lionerp.model.FinYear"
+       	lazy="false" update="false" insert="false">
+          <column name="fin_year_id" not-null="true"/>
+       	</many-to-one>
+       	
+       	<many-to-one name="deptObj"  class="com.xaria.lionerp.model.Department"
+       	lazy="false" update="false" insert="false">
+          <column name="pr_dept_id" not-null="true"/>
+       	</many-to-one>
+        
+	</class>
+
+</hibernate-mapping>

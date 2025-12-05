@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+
+	<class name="com.xaria.lionerp.model.GrnHdr"
+		table="grn_hdr">
+
+		<id name="grnId" column="grn_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="grnNo" type="string" update="true" insert="true" 
+		column="grn_no" not-null="false" unique="true" />
+	
+		<property name="grnDate" type="date"
+		update="true" insert="true" column="grn_date" not-null="false"
+		unique="true" />
+						
+	    <property name="supplierId" type="long"
+		update="true" insert="true" column="supplier_id" not-null="false"
+		unique="false" />
+		        
+		<property name="invNo" type="string"
+		update="true" insert="true" column="inv_no" not-null="false"
+		unique="false" />
+		
+		<property name="invDate" type="date"
+		update="true" insert="true" column="inv_date" not-null="false"
+		unique="false" />
+		
+		<property name="dcNo" type="string"
+		update="true" insert="true" column="dc_no" not-null="false"
+		unique="false" />
+		
+		<property name="dcDate" type="date"
+		update="true" insert="true" column="dc_date" not-null="false"
+		unique="false" />
+		
+		<property name="transportId" type="long"
+		update="true" insert="true" column="transport_id" not-null="false"
+		unique="false" />
+		
+		<property name="vechicleNo" type="string"
+		update="true" insert="true" column="vechicle_no" not-null="false"
+		unique="false" />
+		
+		<property name="receivedBy" type="string"
+		update="true" insert="true" column="received_by" not-null="false"
+		unique="false" />
+		
+		<property name="receivedTime" type="string"
+		update="true" insert="true" column="received_time" not-null="false"
+		unique="false" />
+		
+		<property name="remarks" type="string"
+		update="true" insert="true" column="remarks" not-null="false"
+		unique="false" />
+		
+		<property name="noItems" type="long"
+		update="true" insert="true" column="no_items" not-null="false"
+		unique="false" />
+		
+		<property name="totalQty" type="double"
+		update="true" insert="true" column="total_qty" not-null="false"
+		unique="false" />
+		
+		<property name="branchId" type="long"
+		update="true" insert="true" column="branch_id" not-null="false"
+		unique="false" />
+		
+		<property name="finYearId" type="long"
+			update="false" insert="true" column="fin_year_id" not-null="false"
+			unique="false"/>
+		
+		<property name="grnStatus" type="int"
+			update="false" insert="true" column="grn_status" not-null="false"
+			unique="false"/>
+			
+		<property name="inspectedby" type="string"
+			update="false" insert="true" column="inspected_by" not-null="false"
+			unique="false"/>
+			
+		<property name="inspectedtime" type="string"
+			update="false" insert="true" column="inspected_time" not-null="false"
+			unique="false"/>	
+		
+		<property name="grnType" type="string"
+			update="false" insert="true" column="grn_type" not-null="false"
+			unique="false"/>	
+		
+		<property name="companyId" type="long"
+			update="false" insert="true" column="company_id" not-null="false"
+			unique="false"/>	
+			
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+				unique="false" />
+		</component>
+		
+		<set name="grnDtlList" inverse="false" lazy="false"
+				cascade="all-delete-orphan" table="grn_dtl" sort="natural">
+          <key>
+              <column name="grn_hdr_id" not-null="true" />
+          </key>
+          	<one-to-many class="com.xaria.lionerp.model.GrnDtl" />
+        </set> 
+        
+        <many-to-one name="finYrObj" class="com.xaria.lionerp.model.FinYear" lazy="false"
+       		 insert="false" update="false">
+        	<column name="fin_year_id" not-null="true" />
+        </many-to-one>
+        
+        <many-to-one name="branchObj" class="com.xaria.lionerp.model.BranchMaster" lazy="false"
+       		 insert="false" update="false">
+        	<column name="branch_id" not-null="true" />
+        </many-to-one>
+        
+         <many-to-one name="transObj" class="com.xaria.lionerp.model.Transporter" lazy="false"
+       		 insert="false" update="false">
+        	<column name="transport_id" not-null="true" />
+        </many-to-one>
+              	
+        <many-to-one name="compObj" class="com.xaria.lionerp.model.Company" lazy="false"
+       		 insert="false" update="false">
+        	<column name="company_id" not-null="true" />
+        </many-to-one>
+               
+        <many-to-one name="suppObj" class="com.xaria.lionerp.model.Supplier" lazy="false"
+       		 insert="false" update="false">
+        	<column name="supplier_id" not-null="true" />
+        </many-to-one>
+		
+	</class>
+
+
+</hibernate-mapping>

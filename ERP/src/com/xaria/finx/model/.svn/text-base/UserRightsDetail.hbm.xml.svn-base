@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.UserRightsDetail"
+		table="app_user_rights_dtl"> 
+
+		<id name="userRightsDtlId" column="user_rights_dtl_id" type="java.lang.Long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+         <property name="moduleId" type="long"
+		update="true" insert="true" column="module_id" not-null="false"
+		unique="true" />
+		
+		<property name="userId" type="long"
+		update="true" insert="true" column="user_id" not-null="false"
+		unique="true" /> 
+		
+		<property name="formId" type="long"
+		update="true" insert="true" column="form_id" not-null="false"
+		unique="true" />
+		
+		<property name="addFlag" type="integer"
+		update="true" insert="true" column="add_flag" not-null="false"
+		unique="true" />
+		
+		<property name="deleteFlag" type="integer"
+		update="true" insert="true" column="delete_flag" not-null="false"
+		unique="true" />
+		
+		<property name="viewFlag" type="integer"
+		update="true" insert="true" column="view_flag" not-null="false"
+		unique="true" />
+		
+		<property name="printFlag" type="integer"
+		update="true" insert="true" column="print_flag" not-null="false"
+		unique="true" /> 
+	
+		
+	</class>
+
+</hibernate-mapping>

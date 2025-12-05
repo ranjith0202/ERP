@@ -1,0 +1,137 @@
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/LIONERP/!svn/ver/112/src/com/xaria/finx/common
+END
+Application.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/112/src/com/xaria/finx/common/Application.java
+END
+XTSessionListener.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/XTSessionListener.java
+END
+Backup.java
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/Backup.java
+END
+FileUtiles.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/FileUtiles.java
+END
+LoggingInterceptor.java
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/LoggingInterceptor.java
+END
+XTDataSource.java
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/XTDataSource.java
+END
+XtObjectFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/XtObjectFactory.java
+END
+DateUtil.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/DateUtil.java
+END
+ModuleBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/ModuleBean.java
+END
+LabelValue.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/LabelValue.java
+END
+XTDataSourceAcc.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/XTDataSourceAcc.java
+END
+DynamicObjectCreationService.java
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/DynamicObjectCreationService.java
+END
+Restore.java
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/Restore.java
+END
+LoadApplicationSettings.java
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/LoadApplicationSettings.java
+END
+DateFormat.java
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/DateFormat.java
+END
+NewLabelValue.java
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/NewLabelValue.java
+END
+TransactionType.java
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/TransactionType.java
+END
+FromBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/FromBean.java
+END
+ApplicationGlobalContext.java
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/ApplicationGlobalContext.java
+END
+MenuBean.java
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/MenuBean.java
+END
+DatabaseBackup.java
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/DatabaseBackup.java
+END
+PasswordEncrypter.java
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/LIONERP/!svn/ver/1/src/com/xaria/finx/common/PasswordEncrypter.java
+END

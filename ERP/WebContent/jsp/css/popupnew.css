@@ -1,0 +1,37 @@
+@charset "utf-8";
+/* CSS Document */
+
+#contentInfo { padding: 5px 20px 20px 20px; font-size: 11px;}
+
+.labelBg { background-color: #eaf4fe; border: 1px solid #b7caf5; }
+.gridHeaderTitle { font-size: 14px; font-weight: bold; height: 25px; text-align: center; }
+
+.labelBgBold { background-color: #eaf4fe; border: 1px solid #b7caf5; font-weight: bold; text-align:center; }
+
+.labelInfo { background-color: #FFF; border: 1px solid #b7caf5;border-right-width: 0px }
+
+
+.tabTableBorder { font-family: Verdana, Geneva, sans-serif; font-size: 11px; border-collapse:collapse; border: 1px solid #b7caf5; border-bottom: 3px solid #b7caf5; }
+.tabTableGridBorder { font-family: Verdana, Geneva, sans-serif; font-size: 11px; border-collapse:collapse; border: 1px solid #b7caf5; border-bottom: 1px solid #b7caf5; }
+
+.button {
+    background-image: url(../images/button-bg.png);
+	background-color: #d9d8d8;	
+	color:#404040;
+	font-weight:bold;
+	padding:5px 15px 5px 15px;
+	border:1px solid #c1c1c1;
+	font-size:11px;
+	font-family:Verdana, Geneva, sans-serif;
+}
+
+.errorMsgHeader{color: #FF0000; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.errorMsg{ padding: 13px 20px 10px 100px; color: #FF0000; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.successMsg{ padding: 13px 20px 10px 100px; color: green; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.errorMsgTxt{padding: 3px; color: #FF0000; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.authorizedMsgTxt{padding: 3px; color: green; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.lionerp.model.Supplier"
+		table="supplier_master">
+
+		<id name="supplierId" column="supplier_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		<property name="supplierCode" type="string"
+		update="true" insert="true" column="supplier_code" not-null="false"
+		unique="false" />
+
+        <property name="supplierName" type="string"
+		update="true" insert="true" column="supplier_name" not-null="false"
+		unique="true" />
+		    
+	    <property name="address1" type="string" update="true"
+	     insert="true" column="address1" not-null="false" unique="true" />	
+	     
+	    <property name="address2" type="string" update="true"
+	     insert="true" column="address2" not-null="false" unique="true" />
+	     
+	      <property name="address3" type="string" update="true"
+	     insert="true" column="address3" not-null="false" unique="true" />
+	     
+	      <property name="city" type="string" update="true"
+	     insert="true" column="city_id" not-null="false" unique="true" />
+	     
+	         <property name="state" type="string" update="true"
+	     insert="true" column="state_id" not-null="false" unique="true" />
+	     
+	     
+	           <property name="country" type="string" update="true"
+	     insert="true" column="country_id" not-null="false" unique="true" />
+	     
+	            <property name="pinCode" type="string" update="true"
+	     insert="true" column="pinCode" not-null="false" unique="true" />
+	     
+	    <property name="phoneNumber1" type="string" update="true"
+	     insert="true" column="telephone_no" not-null="false" unique="true" />	
+	     
+	    <property name="mobileNo" type="string" update="true"
+	     insert="true" column="mobile_no" not-null="false" unique="true" />	
+	     
+	    <property name="emailId" type="string" update="true"
+	     insert="true" column="email_id" not-null="false" unique="true" />
+	     
+	      <property name="faxNumber" type="string" update="true"
+	     insert="true" column="fax_no" not-null="false" unique="true" />	
+	    
+	    <property name="contactPerson" type="string" update="true"
+	     insert="true" column="contact_person" not-null="false" unique="true" />	
+	     
+	      <property name="creditLimit" type="float" update="true"
+	     insert="true" column="credit_limit" not-null="false" unique="true" />
+	     
+	     <property name="defaultCurrency" type="string" update="true"
+	     insert="true" column="default_currency_id" not-null="false" unique="true" />
+	     
+	      <property name="lSTNo" type="string" update="true"
+	     insert="true" column="lst_no" not-null="false" unique="true" />
+	     
+	      <property name="cSTNo" type="string" update="true"
+	     insert="true" column="cst_no" not-null="false" unique="true" />
+	     
+	      <property name="tINNo" type="string" update="true"
+	     insert="true" column="tin_no" not-null="false" unique="true" />
+	     
+	      <property name="panNo" type="string" update="true"
+	     insert="true" column="pan_no" not-null="false" unique="true" />
+	     
+	    <property name="contactPersonDesig" type="string" update="true"
+	     insert="true" column="contact_person_designation" not-null="false" unique="true" />
+	     	
+	    <property name="status" type="int" update="true"
+	     insert="true" column="status" not-null="false" unique="true" />	
+	     
+	     <property name="companyId" type="long"
+		update="true" insert="true" column="company_id" not-null="false"
+		unique="true" />
+	     
+	     <component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component><!--
+		
+        <many-to-one name="companyObj" class="com.xaria.erp.model.CompanyMaster" lazy="false"
+        insert="false" update="false">
+          <column name="company_id" not-null="true" />
+        </many-to-one>-->
+		  
+		 <many-to-one name="staObj" class="com.xaria.lionerp.model.State" lazy="false"
+       		 insert="false" update="false">
+        	<column name="state_id" not-null="true" />
+        </many-to-one>
+         <many-to-one name="countryObj" class="com.xaria.lionerp.model.Country" lazy="false"
+       		 insert="false" update="false">
+        	<column name="country_id" not-null="true" />
+        </many-to-one>
+        <many-to-one name="curObj" class="com.xaria.lionerp.model.Currency" lazy="false"
+       		 insert="false" update="false">
+        	<column name="default_currency_id" not-null="true" />
+        </many-to-one>
+        
+         <many-to-one name="cityObj" class="com.xaria.lionerp.model.City" lazy="false"
+       		 insert="false" update="false">
+        	<column name="city_id" not-null="true" />
+        </many-to-one>
+        
+        </class>
+
+</hibernate-mapping>

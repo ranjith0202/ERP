@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.finx.model.UserSecuritySettings"
+		table="app_user_pwd_security">
+
+		<id name="userSecSettingsId" column="user_security_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>	
+		
+		<property name="securityType" type="int" update="true" insert="true" 
+		column="sec_type" not-null="false" unique="false" />
+		
+		<property name="minLengthPwd" type="long" update="true" insert="true" 
+		column="min_pw_length" not-null="false" unique="false" />
+
+        <property name="specialChar" type="long" update="true" insert="true"
+         column="special_character" not-null="false" unique="true" />
+		
+	     <property name="numericalChar" type="long" update="true" insert="true" 
+	     column="numarical_character" not-null="false" unique="true" />
+	    
+	     <property name="alphaChar" type="long" update="true"
+	     insert="true" column="albha_num_character" not-null="false" unique="true" />	
+	     
+	     <property name="upperCase" type="long" update="true"
+	     insert="true" column="upper_case" not-null="false" unique="true" />	     
+	     
+	     <property name="lowerCase" type="long" update="true"
+	     insert="true" column="lower_case" not-null="false" unique="true" />	     
+	     
+	     <property name="pwdContain" type="long" update="true"
+	     insert="true" column="pw_contain_usr_name" not-null="false" unique="true" />
+	     
+	     <property name="forcePwdChange" type="string" update="true"
+	     insert="true" column="force_pw_change_days" not-null="false" unique="true" />
+	     
+	     <property name="userMax" type="int" update="true"
+	     insert="true" column="usr_max_inactive_days" not-null="false" unique="true" />	
+	     
+	     <property name="pwdNonRep" type="int" update="true"
+	     insert="true" column="pw_non_reptetive_number" not-null="false" unique="true" />	
+	     
+	     <property name="loginAttemph" type="integer" update="true"
+	     insert="true" column="max_unsuccessful_login_attmpts" not-null="false" unique="true" />
+	      
+		<component name="recordModifier" class="com.xaria.finx.model.RecordModifier">
+			<property name="createdBy" type="long" update="false"
+				insert="true" column="created_by" not-null="false" unique="false" />
+
+			<property name="modifiedBy" type="long" update="true"
+				insert="true" column="modified_by" not-null="false" unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp" update="false" 
+			  insert="true" column="created_time" not-null="false" unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp" update="true" 
+			insert="true" column="modified_time" not-null="false" unique="false" />
+		</component>       
+		
+	</class>
+
+</hibernate-mapping>

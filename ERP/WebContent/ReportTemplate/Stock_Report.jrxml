@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report name" pageWidth="576" pageHeight="864" orientation="Landscape" columnWidth="549" leftMargin="7" rightMargin="20" topMargin="36" bottomMargin="20" uuid="9c8bf51a-565d-477e-a7d9-cd92b6606625">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="REPORT_TIME" class="java.lang.String"/>
+	<parameter name="APP_NAME" class="java.lang.String"/>
+	<parameter name="FROM_DATE" class="java.lang.String"/>
+	<parameter name="TO_DATE" class="java.lang.String"/>
+	<parameter name="BRANCH" class="java.lang.String"/>
+	<parameter name="TITLE" class="java.lang.String"/>
+	<field name="title" class="java.lang.String"/>
+	<field name="itemName" class="java.lang.String"/>
+	<field name="openStock" class="java.lang.Integer"/>
+	<field name="inword" class="java.lang.Integer"/>
+	<field name="outword" class="java.lang.Integer"/>
+	<field name="closeStock" class="java.lang.Integer"/>
+	<variable name="Name_1" class="java.lang.Integer" resetType="Page" calculation="Count">
+		<variableExpression><![CDATA[]]></variableExpression>
+	</variable>
+	<background>
+		<band/>
+	</background>
+	<title>
+		<band height="41">
+			<textField>
+				<reportElement uuid="801b20a0-bebd-4873-9a64-1b36e69da330" x="126" y="0" width="264" height="20"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$P{TITLE}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="25">
+			<line>
+				<reportElement uuid="90d6b673-3929-4e2c-977d-3b0391dc24b4" x="0" y="23" width="538" height="1"/>
+			</line>
+			<staticText>
+				<reportElement uuid="5af1db33-2e26-483a-8793-e2fb91d128b8" x="0" y="4" width="126" height="20"/>
+				<textElement/>
+				<text><![CDATA[Item Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="37e954d8-c80e-48b3-940f-e9784f08c247" x="126" y="4" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Opening Stock]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="720c1361-df19-4c81-b98b-444752d32bd0" x="226" y="5" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Inword]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="b85971a2-4a2a-4d41-bb1e-277d35690951" x="326" y="5" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Outword]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="3a85df8a-bd9d-4b64-b538-82edd2b7a714" x="438" y="5" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Closing Stock]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band/>
+	</columnHeader>
+	<detail>
+		<band height="25">
+			<textField>
+				<reportElement uuid="99138792-795a-49c5-9413-1d912f8a54cd" x="0" y="5" width="126" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{itemName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="853d8268-8539-480d-8bfc-dd3877bc6006" x="126" y="5" width="100" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{openStock}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="b545594d-d15d-4690-aca3-ab3ccda8fc9e" x="226" y="5" width="100" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{inword}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="28c07359-e990-408d-aa10-fa83e067c4b6" x="326" y="5" width="100" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{outword}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="6c459c31-d9b4-40e7-92f3-4639342f043d" x="438" y="5" width="100" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{closeStock}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band/>
+	</columnFooter>
+	<pageFooter>
+		<band height="22"/>
+	</pageFooter>
+	<summary>
+		<band/>
+	</summary>
+</jasperReport>

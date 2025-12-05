@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.lionerp.model.ItemGroup"
+		table="item_group">
+
+		<id name="itemGroupId" column="item_group_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+		
+		<property name="itemGroupCode" type="string" update="true"
+		insert="true" column="item_group_code" not-null="false" unique="false" />
+		
+		<property name="itemGroupNameDesc" type="string" update="true"
+		insert="true" column="item_group_name" not-null="false" unique="false" />
+		
+		<property name="parentItemGroupId" type="long" update="true"
+		insert="true" column="parent_item_group_id" not-null="false" unique="false" />
+		
+		<property name="itemGroupLevel" type="long" update="true"
+		insert="true" column="item_group_level" not-null="false" unique="false" />
+		
+		<property name="itemGroupStatus" type="long" update="true"
+		insert="true" column="item_group_status" not-null="false" unique="false" />
+		
+		<property name="companyId" type="long" update="true"
+		insert="true" column="company_id" not-null="false" unique="false" />
+		
+		<property name="hasChildItemGroup" type="char" update="true"
+		insert="true" column="has_child_item_group" not-null="false" unique="false" />
+		
+		<component name="recordModifier" class="com.xaria.lionerp.model.RecordModifier">
+	    	<property name="createdBy" type="long"
+			update="false" insert="true" column="created_by" not-null="false"
+			unique="false"/>
+
+			<property name="modifiedBy" type="long"
+			update="true" insert="true" column="modified_by" not-null="false"
+			unique="false" />
+
+			<property name="createdTime" type="java.sql.Timestamp"
+			update="false" insert="true" column="created_time" not-null="false"
+			unique="false" />
+
+			<property name="modifiedTime" type="java.sql.Timestamp"
+			update="true" insert="true" column="modified_time" not-null="false"
+			unique="false" />
+		</component>
+		
+		<many-to-one name="companyObj" class="com.xaria.lionerp.model.Company" lazy="false"
+        insert="false" update="false">
+          <column name="company_id" not-null="true" />
+        </many-to-one>
+		
+      </class>
+
+</hibernate-mapping>

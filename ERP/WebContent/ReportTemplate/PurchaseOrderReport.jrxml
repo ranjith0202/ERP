@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="PurchaseOrderReport" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="72" bottomMargin="20" uuid="6fd3d1b0-3000-4c8a-85a7-9d2ad602d77a">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="93"/>
+	<subDataset name="dataset1" uuid="7e3ecaa0-3116-4cda-8450-c84d26085451"/>
+	<parameter name="SUBREPORT_DIR" class="java.lang.String" isForPrompting="false">
+		<defaultValueExpression><![CDATA["D:\\ERP_New\\lionerp1\\WebContent\\ReportTemplate\\"]]></defaultValueExpression>
+	</parameter>
+	<field name="branchName" class="java.lang.String"/>
+	<field name="branchAddress" class="java.lang.String"/>
+	<field name="supplierName" class="java.lang.String"/>
+	<field name="supplierAddress" class="java.lang.String"/>
+	<field name="poDateStr" class="java.lang.String"/>
+	<field name="poNo" class="java.lang.String"/>
+	<field name="termOfPayment" class="java.lang.String"/>
+	<field name="otherRef" class="java.lang.String"/>
+	<field name="termsOfDelivery" class="java.lang.String"/>
+	<field name="destination" class="java.lang.String"/>
+	<field name="despetchTrough" class="java.lang.String"/>
+	<field name="despatchTo" class="java.lang.String"/>
+	<field name="po" class="java.lang.String"/>
+	<field name="despatchAddress" class="java.lang.String"/>
+	<field name="supRefNo" class="java.lang.String"/>
+	<field name="poDtlList" class="java.util.ArrayList"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<textField>
+				<reportElement uuid="30e803dd-126e-4ce7-b7e0-d2ace04c0a04" x="197" y="12" width="214" height="20"/>
+				<textElement>
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{po}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="bdaa142c-f5fe-4ddd-a61c-aa7f1472d409" x="448" y="15" width="100" height="20"/>
+				<textElement textAlignment="Right">
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["page "+$V{PAGE_NUMBER}.toString()]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement uuid="9cbcee19-67df-4c15-9098-00fda4c5ad3c" x="0" y="34" width="555" height="1"/>
+			</line>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="232">
+			<line>
+				<reportElement uuid="0a580eec-5654-42b1-9af6-896bbb76ad15" x="1" y="67" width="277" height="1"/>
+				<graphicElement>
+					<pen lineWidth="1.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement uuid="fae75bc2-c0cb-48f0-832e-64c13e6e974e" x="-1" y="-240" width="276" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="d5f7afdc-ff8e-4ee3-909e-9ca792d4b92d" x="420" y="36" width="134" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="b492818f-461b-4727-a66b-47d2826a263c" x="277" y="109" width="277" height="1"/>
+				<graphicElement>
+					<pen lineWidth="1.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement uuid="023a2d77-365c-4c2b-8267-2e74e5a0703b" x="277" y="0" width="1" height="232"/>
+			</line>
+			<line>
+				<reportElement uuid="edb98df5-bdb9-4c63-8ca9-1586a006cbd9" x="278" y="144" width="277" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="b2503141-ba48-4405-9600-5a202af058ce" x="419" y="-1" width="1" height="145"/>
+				<graphicElement>
+					<pen lineWidth="1.0"/>
+				</graphicElement>
+			</line>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+				<reportElement uuid="96d89a75-38e3-4ff1-9f97-0aa36b5e83a4" x="8" y="15" width="269" height="16"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{branchName}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="3b5816e0-bbd6-47c6-b206-28646ebcab2c" x="8" y="29" width="269" height="39"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{branchAddress}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="5a2f1146-be3d-4796-b336-00aad0504e1e" x="6" y="67" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Despatch To]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="f2c777b0-a959-4970-aed2-d3dc93cda278" x="7" y="82" width="270" height="18"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{despatchTo}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="0126226f-729e-4c5b-b6c3-ff846b42d574" x="7" y="96" width="271" height="53"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{despatchAddress}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="83039a38-6141-459d-847e-5ba3d12bd502" x="4" y="147" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Supplier]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+				<reportElement uuid="a7688ffe-a424-44f1-9e09-a1f35f8ac986" x="7" y="162" width="270" height="16"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{supplierName}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="597d4591-3088-455f-8e07-a3e351d902e6" x="6" y="184" width="269" height="44"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{supplierAddress}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="5138e314-ab32-47ed-9eed-2cca4b7b2faf" x="279" y="1" width="100" height="19"/>
+				<textElement/>
+				<text><![CDATA[Voucher No]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="afcac28c-6690-4e71-9c3e-363bd14bc8aa" x="283" y="16" width="137" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{poNo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="5911cb23-af5b-45ca-91ad-b07b0eb5fe36" x="424" y="1" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Dated]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="1c82f507-7872-4010-b54f-827cbd0210d8" x="426" y="15" width="128" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{poDateStr}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="d99a34d5-1deb-4869-98fe-3aa881ac6620" x="426" y="51" width="128" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{termOfPayment}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="712eefa2-1c36-45de-95fd-7e1ac65f8d7f" x="424" y="38" width="120" height="20"/>
+				<textElement/>
+				<text><![CDATA[Mode/Terms of Payment]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="7017b52a-c863-41cb-b93a-362bff096453" x="278" y="70" width="118" height="20"/>
+				<textElement/>
+				<text><![CDATA[Supplier's Ref/ Order No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="e3177721-57d0-47cb-a4c0-fd300dab885e" x="425" y="69" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Other Reference(s)]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="9607ec28-0aa9-4c5b-a5e7-a48d9d0f745a" x="427" y="86" width="128" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{otherRef}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="bcd5cd43-fe8b-46a9-9ae2-e88a10160312" x="279" y="111" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Despatch through]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="be79ec14-540f-4b14-ba3e-fa45f8324a25" x="282" y="125" width="137" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{despetchTrough}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="7520b56d-05a7-4b5d-91ad-045ecda0c0c4" x="423" y="111" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Destination]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="03f47ee8-310c-4ad2-9bb0-bd0a4ef1ac55" x="426" y="126" width="128" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{destination}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="572af57c-83ca-4b0c-ac59-0e136d1d0108" x="279" y="152" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Terms of Delivery]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="65cfad66-0328-4a95-9f37-bb7a8581cb9e" x="282" y="169" width="273" height="25"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{termsOfDelivery}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement uuid="6e3a5d7d-967d-4f0c-9365-f57854b5ebbc" x="4" y="1" width="100" height="20"/>
+				<textElement/>
+				<text><![CDATA[Invoice To]]></text>
+			</staticText>
+			<line>
+				<reportElement uuid="41b7dbb6-fa7e-4bcd-9eb0-0ff242066dc9" x="0" y="144" width="278" height="1"/>
+				<graphicElement>
+					<pen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement uuid="8e934945-dac6-4e6b-af8d-5788852823dc" x="0" y="231" width="555" height="1"/>
+			</line>
+			<line>
+				<reportElement uuid="3fb6d22f-ee3d-4246-b956-14f0d0a91799" x="554" y="0" width="1" height="232"/>
+			</line>
+			<line>
+				<reportElement uuid="1f8c7f10-b63a-46bc-9849-de7809e71893" x="0" y="0" width="1" height="232"/>
+			</line>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="365ce8d9-653a-43a4-9057-db584535949b" x="283" y="86" width="136" height="20"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{supRefNo}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement uuid="6ce80003-ffa0-487c-a3be-2377551edc70" x="278" y="67" width="277" height="1"/>
+				<graphicElement>
+					<pen lineWidth="1.0"/>
+				</graphicElement>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="262" splitType="Stretch">
+			<subreport runToBottom="false">
+				<reportElement uuid="8fab57b0-fca9-4c22-8179-12a8991c3508" stretchType="RelativeToBandHeight" mode="Transparent" x="1" y="0" width="554" height="262"/>
+				<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.data.JRBeanCollectionDataSource($F{poDtlList})]]></dataSourceExpression>
+				<subreportExpression><![CDATA[$P{SUBREPORT_DIR} + "PO_Dtl_Report.jasper"]]></subreportExpression>
+			</subreport>
+		</band>
+	</detail>
+</jasperReport>

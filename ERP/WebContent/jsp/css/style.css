@@ -1,0 +1,289 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { padding: 0px; margin: 0px; font-family:Verdana, Geneva, sans-serif; font-size: 11px; background-color:#0282c1; }
+
+#menu { top:0px; }
+
+#logo { position: absolute; top: 0px; left: 10px; z-index: 99999; }
+
+#topBg { background-image:url(../images/topBg.gif); background-repeat:repeat-x; }
+
+.date { font-size: 11px; color: #014667; font-weight: bold; }
+
+.date a:link { text-decoration:none; color: #014667; }
+.date a:visited { text-decoration:none; color: #014667; }
+.date a:hover { text-decoration:underline; color: #014667; }
+.date a:active { text-decoration:none; color: #014667; }
+
+.dateRow { padding-left: 10px; padding-right: 10px; }
+
+.cyanBg { color: #FFF; padding-left: 15px; padding-right: 15px; font-weight: bold; padding-top:0px; padding-bottom: 5px; }
+
+.txtTop { border:1px solid #000; padding: 3px; }
+
+.selectTop { border:1px solid #000; padding: 3px; }
+
+#breadCrum { background-color: #76c5f0; padding: 10px 15px 10px 15px; color: #005471; font-weight: bold; border-top: 1px solid #343339; }
+#breadCrum a:link { text-decoration:none; color: #005471; }
+#breadCrum a:visited { text-decoration:none; color: #005471; }
+#breadCrum a:hover { text-decoration:underline; color: #013040; }
+#breadCrum a:active { text-decoration:none; color: #005471; }
+
+.mandatory { color:#F00; }
+.green { color:#069206; }
+
+#content { background-color: #FFFFFF; padding: 0px; border-left: 7px solid #0282c1; border-right: 7px solid #0282c1; }
+
+.pageTitleBg { background-image:url(../images/pageTitleBg.gif); }
+.pageTitle { padding: 13px 18px 10px 20px; color: #333; font-weight: bold; font-family:Arial, Helvetica, sans-serif; font-size: 15px; }
+.errorMsgHeader{color: #FF0000; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+.errorMsg{ padding: 13px 20px 10px 100px; color: #FF0000; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+.successMsg{ padding: 13px 20px 10px 100px; color: green; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.errorMsgTxt{padding: 3px; color: #FF0000; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.authorizedMsgTxt{padding: 3px; color: green; font-weight: normal; font-family:Verdana, Geneva, sans-serif; font-size: 12px; }
+
+.errTD{ border: 1px solid #b7caf5;border-left-width: 0px;}
+#contentInfo { padding: 5px 20px 20px 20px; min-height: 386px; font-size: 11px;}
+
+.userDisplay { color: #FFFFFF; text-align:right; padding-right: 18px; padding-top: 8px; font-size: 11px;}
+
+#colorMenu{ float: right; padding-top: 10px; }
+
+.logBtn { text-align:right; padding-top: 10px; padding-right: 18px; }
+
+.secHead { font-family: Verdana, Geneva, sans-serif; font-size: 12px; font-weight:bold; color:#000731; background-color: #c3e1ff; }
+.totalTxt {font-family: Verdana, Geneva, sans-serif; font-size: 12px; font-weight:bold; color:#000731;}
+
+.labelBg { background-color: #eaf4fe; border: 1px solid #b7caf5; font-size: 14px;}
+
+.labelBgNumber { background-color: #eaf4fe; border: 1px solid #b7caf5; text-align:right; }
+
+.labelBgBold { background-color: #eaf4fe; border: 1px solid #b7caf5; font-weight: bold; text-align:center; }
+
+.labelBgBoldLeft { background-color: #eaf4fe; border: 1px solid #b7caf5; font-weight: bold; text-align:left; }
+
+.labelInfo { background-color: #FFF; border: 1px solid #b7caf5;border-right-width: 0px }
+
+.labelInfoCenter { background-color: #FFF; border: 1px solid #b7caf5; border-right-width: 0px; text-align:center; }
+
+.labelInfoNumber{ background-color: #FFF; border: 1px solid #b7caf5; text-align:right; }
+
+.textareaField { background-color: #FFF; border: 1px solid #b7caf5; width: 100%; resize: none; }
+.textareaFieldLarge { background-color: #FFF; border: 1px solid #b7caf5; width: 300%; resize: none; }
+.textareaSmall { border:1px solid #b7caf5; padding: 3px; width: 225px; resize: none; }
+
+.selectField { border:1px solid #b7caf5; padding: 3px; color: #404040; font-family: Verdana, Geneva, sans-serif; font-size: 12px; min-width: 100px; }
+.selectFieldUom { border:1px solid #b7caf5; padding: 3px; color: #404040; font-family: Verdana, Geneva, sans-serif; font-size: 12px; min-width: 50px; }
+.selectFieldPrice { border:1px solid #b7caf5; padding: 3px; color: #404040; font-family: Verdana, Geneva, sans-serif; font-size: 12px; min-width: 50px; }
+
+.textField { border:1px solid #b7caf5; padding: 3px; width: 225px; font-size: 14px;}
+
+.textFieldTiny { border:1px solid #b7caf5; padding: 3px; width: 100px; font-size: 14px;}
+.textFieldTinyDouble { border:1px solid #b7caf5; padding: 3px; width: 100px; margin-top: 5px; font-size: 14px;}
+
+.textFieldQty { border:1px solid #b7caf5; padding: 3px; width:50px; font-size: 14px;}
+.textFieldQtyDouble { border:1px solid #b7caf5; padding: 3px; width:50px; margin-top: 5px; font-size: 14px;}
+
+.gridHeaderTitle { font-size: 14px; font-weight: bold; height: 25px; text-align: center; }
+
+.textFieldMedium { border:1px solid #b7caf5; padding: 3px; width: 150px; font-size: 14px;}
+
+.textFieldDate { border:1px solid #b7caf5; padding: 3px; width: 90px; font-size: 14px;}
+
+.textAmtField {border:1px solid #b7caf5; padding: 3px; width: 100px; text-align: right; font-size: 14px;}
+
+.textAmtFieldTiny {border:1px solid #b7caf5; padding: 3px; width: 70px; text-align: right; font-size: 14px;}
+
+
+.gridLabelInfo { background-color: #FFF; border: 1px solid #b7caf5;border-right-width: 0px;text-align:center; }
+
+
+#contentBoxBg { background-image:url(../images/contentBox-bg.jpg); background-repeat:no-repeat; width: 588px; height: 279px; }
+
+#producText { position:relative; float: right; width: 202px; margin-top: 88px; margin-right: 34px; font-size: 12px; line-height: 16px; }
+#newProduct { position:relative; float: left; width: 170px; position:relative; margin-left:	60px; margin-top: 150px; }
+
+.tabTableBorder { font-family: Verdana, Geneva, sans-serif; font-size: 12px; border-collapse:collapse; border: 1px solid #b7caf5; border-bottom: 3px solid #b7caf5; border-top: 7px solid #b7caf5; }
+.tabTableGridBorder { font-family: Verdana, Geneva, sans-serif; font-size: 12px; border-collapse:collapse; border: 1px solid #b7caf5; border-bottom: 1px solid #b7caf5; }
+
+.rowOne { background-color: #f2fdcb; color: #404040; font-size: 13px; font-family: Arial, Helvetica, sans-serif; }
+.rowTwo { background-color: #e7f6b2; color: #404040; font-size: 13px; font-family: Arial, Helvetica, sans-serif; }
+
+
+.button {
+    background-image: url(../images/button-bg.png);
+	background-color: #d9d8d8;	
+	color:#404040;
+	font-weight:bold;
+	padding:5px 15px 5px 15px;
+	border:1px solid #c1c1c1;
+	font-size:11px;
+	font-family:Verdana, Geneva, sans-serif;
+}
+.button:hover {
+    background-image: url(../images/button-bg-o.png);
+	background-color: #d9d8d8;
+	font-weight:bold;
+	color:#404040;
+	padding:5px 15px 5px 15px;
+	border:1px solid #c1c1c1;
+	font-size:11px;
+	font-family:Verdana, Geneva, sans-serif;
+}
+
+#footer { background-color: #0282c1; color: #FFF; font-family:Verdana, Geneva, sans-serif; font-size: 11px; }
+
+.btnPlace {align:left}
+
+
+
+
+
+
+/*  TAB CSS START */
+
+.usual {
+  background:#dcf0f9;
+  color:#111;
+  padding: 0px 5px 5px 5px;
+  width:99%;
+  border:2px solid #7cb2e0;
+  margin:4px auto;
+  margin-bottom: 10px;
+}
+.usual li { list-style:none; float:left; }
+.usual ul a {
+  display:block;
+  padding:6px 10px;
+  text-decoration:none!important;
+  margin:1px;
+  margin-left:0;
+  font:12px Verdana;
+  color:black;
+  background:#C3E1FF;
+  font-weight:bold;
+}
+.usual ul a:hover {
+  color:black;
+  background:#eaf4fe;
+  }
+.usual ul a.selected {
+  margin-bottom:0;
+  color:#000;
+  background:snow;
+  border-bottom:1px solid snow;
+  cursor:default;
+  }
+.usual div {
+  padding:10px 10px 8px 10px;
+  *padding-top:3px;
+  *margin-top:-15px;
+  clear:left;
+  background:snow;
+  font:12pt Georgia;
+}
+.usual div a { color:#000; font-weight:bold; }
+
+
+.progressStatus
+{
+	position: absolute;
+	left: 50%;
+	top:5%;
+	z-index: 15;
+	visibility: hidden;
+}
+/*  TAB CSS END */
+
+
+/******************* Table Code *************/
+
+table.leftColTab {
+	border-width: 1px 1px 1px 1px;
+	border-spacing: 0px;
+	border-style: solid solid solid solid;
+	border-color: gray gray gray gray;
+	border-collapse: collapse;
+	background-color: rgb(255, 255, 255);
+	font-size:11px;
+}
+
+table.leftColTab th {
+	border-width: 1px 1px 1px 1px;
+	padding: 3px 3px 3px 3px;
+	border-style: solid solid solid solid;
+	border-color: gray gray gray gray;
+	background-color: #f3b876;
+	-moz-border-radius: 0px 0px 0px 0px;
+}
+
+table.leftColTab td {
+	border-width: 1px 1px 1px 1px;
+	padding: 3px 3px 3px 3px;
+	border-style: solid solid solid solid;
+	border-color: gray gray gray gray;
+	background-color: white;
+	-moz-border-radius: 0px 0px 0px 0px;
+}
+
+table.contentTable {
+	border-width: 1px 1px 1px 1px;
+	border-spacing: 0px;
+	border-style: solid solid solid solid;
+	border-color: #00177f;
+	border-collapse: collapse;
+	/*background-color: rgb(255, 255, 255);*/
+	font-size:11px;
+}
+
+table.contentTable th {
+	border-width: 1px 1px 1px 1px;
+	padding: 8px;
+	border-style: solid solid solid solid;
+	border-color:#00177f;
+	background-color: #00177f;
+	-moz-border-radius: 0px 0px 0px 0px;
+	color:#FFFFFF;
+}
+
+table.contentTable td {
+	border-width: 1px 1px 1px 1px;
+	padding: 5px;
+	border-style: solid solid solid solid;
+	border-color:#00177f;
+	background-color:#e1e6fa;
+	-moz-border-radius: 0px 0px 0px 0px;
+}
+
+table.contentTable td.highLight {
+	border-width: 1px 1px 1px 1px;
+	padding: 5px;
+	border-style: solid solid solid solid;
+	border-color:#00177f;
+	background-color:#f7fee9;
+	-moz-border-radius: 0px 0px 0px 0px;
+}
+table.contentTable td.textcenter {
+	text-align:center;
+}
+
+table.contentTable td.textright {
+	text-align:right;
+	padding-right: 10px;
+}
+
+table.contentTable td.reflink a:link{ text-decoration:none; color:#333333; }
+table.contentTable td.reflink a:visited{ text-decoration:none; color:#333333;}
+table.contentTable td.reflink a:hover{ text-decoration:underline; color:#00177f; }
+table.contentTable td.reflink a:active{ text-decoration:none; color:#333333; }
+
+/****************Form Style******************/
+
+/* Added by Saravanan 21-05-2013 */
+.divCenterButton {
+	padding-top: 7px; 
+	text-align: center;
+}

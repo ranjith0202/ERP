@@ -1,0 +1,70 @@
+<html>
+<head>
+
+<script type='text/javascript' charset='utf-8'>
+$(document).ready(function() { 
+
+	$("#flex1").flexigrid ({
+		#if ($gridExtraParams.get("searchNeeded") == "false")
+		url: '$gridExtraParams.get("dataUrl")&qtype=$gridExtraParams.get("searchColumn")&isEdit=true',
+		#end
+		#if ($gridExtraParams.get("searchNeeded") == "true")
+		url: '$gridExtraParams.get("dataUrl")',
+		#end
+		dataType: 'json',
+		id:'xtGrid',
+		name:'xtGrid',
+		
+		colModel : [
+		#if ($gridExtraParams.get("checkBoxNeeded") == "true")
+				{display: '<input type="checkbox" id="checkItemMain" name="checkItemMain">', name : 'checkItem', width : 60, sortable : true, align: 'center'},
+		#end
+		
+		#foreach( $counter in $gridColumnDetails)
+				#if ($counter.gridEvent.eventType != "$counter.gridEvent.eventType")
+					{display: '$counter.displayName', name : '$counter.mappingName', width : $counter.width, sortable : $counter.sortable, align: '$counter.align',hide:$counter.hidden},
+				#else
+					{display: '$counter.displayName', name : '$counter.mappingName', width : $counter.width, sortable : $counter.sortable, align: '$counter.align',hide:$counter.hidden,$counter.gridEvent.eventType : $counter.gridEvent.eventName},
+				#end
+		#end
+		
+				
+				],
+		#if ($gridExtraParams.get("gridButtonNeeded") == "true")
+		buttons : [
+				{name: 'Add', bclass: 'add', onpress : test},
+				{name: 'Delete', bclass: 'delete', onpress : test},
+				{separator: true}
+				],
+		#end
+		#if ($gridExtraParams.get("searchNeeded") == "true")
+		searchitems : [
+				{display: '$gridExtraParams.get("defaultSearch")', name : '$gridExtraParams.get("searchColumn")', isdefault: true},
+				
+				#foreach( $labelValue in $searchColumnsNames)
+					{display: '$labelValue.label', name : '$labelValue.value'},
+				#end
+				
+				
+				],
+		#end	
+		sortname: "$gridExtraParams.get("sortname")",
+		sortorder: "$gridExtraParams.get("sortorder")",
+		usepager: true,
+		title: '$gridExtraParams.get("title")',
+		useRp: true,
+		rp: 10,
+		showTableToggleBtn: true,
+		#if ($vmParams.get("userLang") == "en")
+		width: 605,
+		height: 290
+		#else
+		width: 595,
+		height: 292
+		#end
+	});
+		
+});
+</script>
+</head>
+</html>

@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="
+            http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/aop
+            http://www.springframework.org/schema/aop/spring-aop.xsd">
+
+	<!-- Application Common Beans Begin -->
+	<bean id="paramResolver"
+		class="org.springframework.web.servlet.mvc.multiaction.ParameterMethodNameResolver">
+		<property name="paramName">
+			<value>methodName</value>
+		</property>
+		<property name="defaultMethodName">
+			<value>loadMethod</value>
+		</property>
+	</bean>
+	<bean id="applicationGateway"
+		class="com.xaria.finx.security.ApplicationGateway" />
+	
+	<bean id="lookupController"
+		class="com.xaria.finx.controller.LookupController">
+		<property name="methodNameResolver"> <ref bean="paramResolver" /></property>
+		<property name="genericManager" ref="genericManager" />
+	</bean>
+	
+	<bean id="localeResolver"
+		class="org.springframework.web.servlet.i18n.SessionLocaleResolver">
+		<property name="defaultLocale" value="en" />
+		
+	</bean>
+ 
+	<bean id="localeChangeInterceptor"
+		class="org.springframework.web.servlet.i18n.LocaleChangeInterceptor">
+		<property name="paramName" value="language" />
+	</bean>
+	
+	<bean id="messageSource"
+		class="org.springframework.context.support.ResourceBundleMessageSource">
+		<property name="basenames">
+				<list>
+						<value>DisplayResources</value>
+						<value>MessageResources</value>
+				</list>
+		</property>
+	</bean>
+	
+ 
+	<bean id="applicationGlobalContext"
+		class="com.xaria.finx.common.ApplicationGlobalContext"
+		init-method="loadApplicationKeys">
+		<property name="methodNameResolver">
+			<ref bean="paramResolver" />
+		</property>
+		<property name="genericManager" ref="genericManager" />
+		<property name="masterManager" ref="masterManager" />
+		<property name="dataSource" ref="dataSource" /> 
+		
+		
+	</bean>
+	<bean id="viewResolver"
+		class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+		<property name="viewClass">
+			<value>org.springframework.web.servlet.view.JstlView</value>
+		</property>
+		<property name="contentType">
+			<value>text/html; charset=UTF-8</value>
+		</property>
+		<property name="prefix">
+			<value>jsp/</value>
+		</property>
+		<property name="suffix">
+			<value>.jsp</value>
+		</property>
+	</bean>
+
+	<bean id="multipartResolver"
+		class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+
+		<!-- one of the properties available; the maximum file size in bytes -->
+		<property name="maxUploadSize" value="100000000" />
+	</bean> 
+	
+	<!-- Application Common Beans End -->
+
+
+	<bean id="urlMapping"
+		class="org.springframework.web.servlet.handler.SimpleUrlHandlerMapping">
+		<property name="interceptors">
+			<list>
+				<ref bean="localeChangeInterceptor"/>
+				<ref bean="applicationGateway" />
+			</list>
+			
+		</property>
+		<property name="mappings">
+			<props>					
+						<prop key="/reloadCache.htm">reloadCacheController</prop>
+						  <prop key="/login.htm">loginController</prop>
+						  <prop key="/lookupMaster.htm">lookupController</prop>  
+						  <prop key="/logout.htm">logoutController</prop>
+						  <prop key="/home.htm">homeController</prop>   
+						  <prop key="/changePassword.htm">changePasswordController</prop> 
+						  <prop key="/userMaster.htm">userMasterController</prop>   
+						  <prop key="/role.htm">roleMasterController</prop>   
+       					  <prop key="/branch.htm">branchController</prop>
+
+						  <prop key="/userInactive.htm">userUpdateController</prop>   
+						  <prop key="/userSecSettings.htm">userSecuritySettingsController</prop> 	
+						  <prop key="/resetPassword.htm">resetPasswordController</prop>	
+						  <prop key="/broadCastMessage.htm">broadCastMsgController</prop><!--
+						  <prop key="/myFavouriteConfig.htm">myFavouriteConfigController</prop>
+						  <prop key="/userAuditRep.htm">userAuditRepController</prop>-->
+						  
+						  
+						  <prop key="/purchaseRequest.htm">purchaseRequestController</prop>
+						  <prop key="/branchMaster.htm">branchMasterController</prop>
+						  <prop key="/departmentMaster.htm">departmentController</prop>
+						  <prop key="/currency.htm">currencyController</prop>
+						  <prop key="/state.htm">stateController</prop>
+						  <prop key="/country.htm">countryController</prop>
+						  <prop key="/company.htm ">companyController</prop>
+						  <prop key="/uom.htm">uomController</prop>
+						  <prop key="/transporter.htm">transporterController</prop>
+						  <prop key="/stockarea.htm">stockAreaController</prop>
+						  <prop key="/item.htm">itemController</prop>
+						  <prop key="/purchaseOrder.htm">purchaseOrderController</prop>
+						  <prop key="/supplier.htm">supplierController</prop>
+						  <prop key="/itemgroup.htm">itemGroupController</prop>
+						  <prop key="/itemopenstock.htm">itemOpenStockController</prop>
+						  <prop key="/itemrate.htm">itemRateController</prop>
+						  <prop key="/itemlookupMaster.htm">itemLookupController</prop>
+						  <prop key="/itemratesetting.htm">itemRateSettingController</prop>
+						  <prop key="/transportReport.htm">transporterRepController </prop>	
+						  <prop key="/supplierReport.htm">supplierRepController </prop>	
+						  <prop key="/itemReport.htm">itemRepController</prop>
+						  <prop key="/grn.htm">grnController</prop>
+						  <prop key="/stockReport.htm">stockReportController</prop>  
+<<<<<<< .mine
+						  <prop key="/purchaseOrderReport.htm">purchaseOrderReportController</prop>    
+=======
+						  <prop key="/approval.htm">approvalController</prop>  
+>>>>>>> .r16
+       		 </props>	
+		</property>
+	</bean> 
+	
+	
+	<!-- Application Controller Beans Begin -->
+	<bean id="reloadCacheController"
+		class="com.xaria.finx.controller.ReloadCacheController">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="genericManager"><ref bean="genericManager"/></property>
+
+	</bean>	  
+	
+	<bean id="homeController"
+		class="com.xaria.finx.controller.HomeController">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>	
+		<property name="branchManager"><ref bean="genericManager"/></property>	
+
+	</bean>	  
+	
+	
+	<bean id="purchaseRequestController" class="com.xaria.lionerp.controller.PurchaseRequestController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		 <property name="itemManager"><ref bean="genericManager"/> </property>	
+		  <property name="uomManager"><ref bean="genericManager"/> </property>
+		 <property name="purDtlManager"><ref bean="genericManager"/> </property>
+		<property name="serviceManager"><ref bean="serviceManager"/> </property>	
+		</bean>
+    
+	<bean id="loginController" class="com.xaria.finx.controller.LoginController">
+		<property name="methodNameResolver"><ref bean="paramResolver"/></property>   
+		<property name="loginAuditManager"><ref bean="genericManager"/></property> 
+		<property name="userManager"><ref bean="genericManager"/></property> 
+		<property name="securityManager"><ref bean="genericManager"/></property> 
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="branchManager"><ref bean="genericManager" /></property>
+		<property name="userServiceManager"><ref bean="userServiceManager"/></property>	
+		<property name="favouriteManager"><ref bean="genericManager"/></property>
+		<property name="appManager"><ref bean="genericManager"/></property>	
+		<property name="roleAccessManager"><ref bean="genericManager"/></property>			
+    </bean>
+    
+    <bean id="userMasterController" class="com.xaria.finx.controller.UserMasterController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver"/></property>   
+		<property name="userPasswordManager"><ref bean="genericManager"/></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>	
+		<property name="securityManager"><ref bean="genericManager"/></property> 
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="userServiceManager"><ref bean="userServiceManager"/></property>		
+    </bean>
+    
+   <bean id="changePasswordController"
+		class="com.xaria.finx.controller.ChangePasswordController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>	
+		<property name="securityManager"><ref bean="genericManager"/></property>		
+		<property name="passwordManager"><ref bean="genericManager"/></property>	
+		<property name="userServiceManager"><ref bean="userServiceManager"/></property>				
+	</bean>	
+	
+	<bean id="roleMasterController"
+		class="com.xaria.finx.controller.RoleMasterController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>	
+		<property name="serviceManager"><ref bean="serviceManager"/></property>	
+		<property name="masterManager"><ref bean="masterManager" /></property>	
+		<property name="roleScrManager"><ref bean="genericManager"/></property>	
+		<property name="roleAccessManager"><ref bean="genericManager"/></property>	
+	</bean>	
+	
+	<bean id="purchaseOrderController" class="com.xaria.lionerp.controller.PurchaseOrderController" scope="request">
+	  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+	  <property name="genericManager"><ref bean="genericManager"/> </property>
+	  <property name="itemManager"><ref bean="genericManager"/> </property>
+	  <property name="itemRateHdrManager"><ref bean="genericManager"/> </property>
+	  <property name="purchaseRequestManager"><ref bean="genericManager"/> </property>
+	  <property name="purchaseManager"><ref bean="purchaseManager"/> </property>
+	  <property name="masterManager"><ref bean="masterManager" /></property>
+	</bean>
+	
+	<bean id="branchController" class="com.xaria.finx.controller.BranchController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <!--<property name="serviceManager"><ref bean="serviceManager"/> </property>
+		  --><property name="masterManager"><ref bean="masterManager" /></property>
+	</bean> 
+	
+	 <bean id="userUpdateController" class="com.xaria.finx.controller.UserUpdateController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="userServiceManager"><ref bean="userServiceManager"/></property>
+	</bean>
+	
+	 <!--<bean id="loginRemoverController" class="com.xaria.finx.controller.LoginRemoverController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>		
+		<property name="userServiceManager"><ref bean="userServiceManager"/></property>
+	</bean>-->
+	
+    <bean id="userSecuritySettingsController" class="com.xaria.finx.controller.UserSecuritySettingsController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<!--<property name="serviceManager"><ref bean="serviceManager"/> </property>
+	--></bean>
+	
+	<bean id="resetPasswordController" class="com.xaria.finx.controller.ResetPasswordController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		   <property name="genericManager"><ref bean="genericManager"/> </property>
+		   <property name="userManager"><ref bean="genericManager"/> </property>
+		   <property name="securityManager"><ref bean="genericManager"/> </property>
+		   <property name="passwordManager"><ref bean="genericManager"/> </property>
+		   <property name="userServiceManager"><ref bean="userServiceManager"/></property>
+	</bean>
+	
+	<bean id="broadCastMsgController" class="com.xaria.finx.controller.BroadCastMsgController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+	</bean>
+	
+	<bean id="logoutController" class="com.xaria.finx.controller.LogoutController">      
+		<property name="genericManager"><ref bean="genericManager"/></property>	
+    </bean> 
+    
+
+	
+	<!--<bean id="myFavouriteConfigController" class="com.xaria.finx.controller.MyFavouriteConfigController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property> 
+		  <property name="formManager"><ref bean="genericManager"/> </property>
+		  <property name="myFavouriteManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+		  <property name="roleManager"><ref bean="genericManager"/> </property>
+	</bean>
+	
+	<bean id="userAuditRepController" class="com.xaria.finx.controller.UserAuditRepController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>	
+	</bean>-->
+ 
+ 
+     <bean id="branchMasterController" class="com.xaria.lionerp.controller.BranchMasterController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+	</bean>
+	
+	 <bean id="departmentController" class="com.xaria.lionerp.controller.DepartmentController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+	</bean>
+	
+	<bean id="currencyController" class="com.xaria.lionerp.controller.CurrencyController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+	</bean>
+	
+	<bean id="stateController" class="com.xaria.lionerp.controller.StateController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="serviceManager"><ref bean="serviceManager"/> </property>
+	</bean>	
+	
+    <bean id="countryController" class="com.xaria.lionerp.controller.CountryController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="serviceManager"><ref bean="serviceManager"/> </property>
+	</bean>	
+	
+	<bean id="companyController" class="com.xaria.lionerp.controller.CompanyController">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property> 
+		  <property name="masterManager"><ref bean="masterManager" /></property>	
+		</bean> 
+	
+	<bean id="uomController" class="com.xaria.lionerp.controller.UomController">
+		<property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		<property name="genericManager"><ref bean="genericManager"/></property>
+    </bean>
+    
+	<bean id="transporterController" class="com.xaria.lionerp.controller.TransporterController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+	</bean>
+		
+	<bean id="stockAreaController" class="com.xaria.lionerp.controller.StockAreaController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="serviceManager"><ref bean="serviceManager"/> </property>
+	</bean>	
+	
+	<bean id="itemController" class="com.xaria.lionerp.controller.ItemController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+	</bean>
+	
+	<bean id="supplierController" class="com.xaria.lionerp.controller.SupplierController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="serviceManager"><ref bean="serviceManager"/> </property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+	</bean>
+	
+	<bean id="itemGroupController" class="com.xaria.lionerp.controller.ItemGroupController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+	</bean>
+	
+	<bean id="itemOpenStockController" class="com.xaria.lionerp.controller.ItemOpeningStockController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		 <property name="serviceManager"><ref bean="serviceManager"/> </property>
+		<property name="masterManager"><ref bean="masterManager" /></property>		
+	</bean>	
+	
+	<bean id="itemRateController" class="com.xaria.lionerp.controller.ItemRateController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="masterManager"><ref bean="masterManager" /></property>	
+		<property name="serviceManager"><ref bean="serviceManager"/> </property>
+		<property name="itemManager"><ref bean="genericManager"/></property>
+	</bean>
+	
+	<bean id="itemLookupController"	class="com.xaria.lionerp.controller.ItemLookupController">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property>
+		<property name="genericManager" ref="genericManager" />
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="branchManager"><ref bean="genericManager" /></property>
+	</bean>
+	
+	<bean id="itemRateSettingController" class="com.xaria.lionerp.controller.ItemRateController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="genericManager"><ref bean="genericManager"/></property>
+		<property name="masterManager"><ref bean="masterManager" /></property>	
+	</bean>
+	
+	<bean id="transporterRepController" class="com.xaria.lionerp.controller.TransporterRepController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+	    <property name="masterManager"><ref bean="masterManager" /></property>
+	    <property name="tranManager"><ref bean="genericManager"/></property>
+	</bean>
+	
+	<bean id="supplierRepController" class="com.xaria.lionerp.controller.SupplierRepController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="supManager"><ref bean="genericManager"/></property>
+	</bean>
+	<bean id="itemRepController" class="com.xaria.lionerp.controller.ItemReportController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		
+	</bean>
+	<bean id="grnController" class="com.xaria.lionerp.controller.GrnController" scope="request">
+		  <property name="methodNameResolver"><ref bean="paramResolver"/></property>
+		  <property name="masterManager"><ref bean="masterManager" /></property>
+		  <property name="grnManager"><ref bean="grnManager" /></property>
+		  <property name="genericManager"><ref bean="genericManager"/> </property>
+		  <property name="poManager"><ref bean="genericManager"/> </property>
+		 <property name="uomManager"><ref bean="genericManager"/> </property>	
+	</bean>
+	<bean id="stockReportController" class="com.xaria.lionerp.controller.StockReportController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+	</bean>
+<<<<<<< .mine
+		<bean id="purchaseOrderReportController" class="com.xaria.lionerp.controller.PurchaseOrderReportController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="masterManager"><ref bean="masterManager" /></property>
+		<property name="poHdrManager"><ref bean="genericManager"/></property>
+	</bean>
+	
+=======
+	
+	<bean id="approvalController" class="com.xaria.lionerp.controller.ApprovalController" scope="request">
+		<property name="methodNameResolver"><ref bean="paramResolver" /></property> 
+		<property name="poHdrManager"><ref bean="genericManager" /></property>
+		<property name="purchaseManager"><ref bean="purchaseManager"/> </property>
+		<property name="purchaseRequestManager"><ref bean="genericManager"/> </property>
+	</bean>
+	
+>>>>>>> .r16
+</beans>

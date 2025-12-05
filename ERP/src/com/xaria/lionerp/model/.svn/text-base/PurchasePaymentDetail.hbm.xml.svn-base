@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.xaria.lionerp.model.PurchasePaymentDetail"
+		table="purch_payment_dtl">
+
+		<id name="purchasePaymentDetailId" column="purch_payment_dtl_id" type="long"
+			unsaved-value="null">
+			     <generator class="increment"/>
+		</id>
+
+		
+		<property name="purchasePaymentHdrId" type="long" update="false"
+		insert="false" column="purch_payment_hdr_id" not-null="false" unique="false" />
+     
+    	<property name="invoiceId" type="long"
+		update="true" insert="true" column="invoice_id" not-null="false"
+		unique="false"/>
+
+		<property name="invoiceDate" type="date"
+		update="true" insert="true" column="invoice_date" not-null="false"
+		unique="false" />
+		
+		<property name="invoiceAmount" type="double"
+		update="true" insert="true" column="invoice_amount" not-null="false"
+		unique="false" />
+
+		<!--<property name="days" type="long"
+		update="true" insert="true" column="days" not-null="false"
+		unique="false" />-->
+
+		<property name="dueDate" type="date"
+		update="true" insert="true" column="due_date" not-null="false"
+		unique="false" />
+		
+		<property name="paidAmount" type="double"
+		update="true" insert="true" column="paid_amount" not-null="false"
+		unique="false" />
+
+		<property name="balanceAmount" type="double"
+		update="true" insert="true" column="balance_amount" not-null="false"
+		unique="false" />
+
+		<property name="invoiceDiscountAmount" type="double"
+		update="true" insert="true" column="invoice_discount_amount" not-null="false"
+		unique="false" />
+		
+		<property name="payAmount" type="double"
+		update="true" insert="true" column="pay_amount" not-null="false"
+		unique="false" /><!--
+       	
+        <many-to-one name="pPmtHdrObj" class="com.xaria.lionerp.model.PurchasePaymentHdr" lazy="false"
+        	insert="true" update="true">
+          <column name="purch_payment_hdr_id" not-null="true" />
+        </many-to-one>
+        
+        --><many-to-one name="pInvHdrObj" class="com.xaria.lionerp.model.PurchaseInvoiceHdr" lazy="false"
+        	insert="false" update="false">
+          <column name="invoice_id" not-null="true" />
+        </many-to-one>
+         
+	</class>
+
+</hibernate-mapping>

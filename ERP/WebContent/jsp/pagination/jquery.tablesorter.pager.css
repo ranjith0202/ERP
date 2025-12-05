@@ -1,0 +1,18 @@
+DIV.tablesorterPager {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 10px; PADDING-TOP: 10px; BACKGROUND-COLOR: #d6d2c2; TEXT-ALIGN: center
+}
+DIV.tablesorterPager SPAN {
+	PADDING-RIGHT: 5px; PADDING-LEFT: 5px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px
+}
+DIV.tablesorterPager INPUT.prev {
+	WIDTH: auto; MARGIN-RIGHT: 10px
+}
+DIV.tablesorterPager INPUT.next {
+	MARGIN-LEFT: 10px; WIDTH: auto
+}
+DIV.tablesorterPager INPUT {
+	BORDER-RIGHT: #330000 1px solid; BORDER-TOP: #330000 1px solid; FONT-SIZE: 8px; BORDER-LEFT: #330000 1px solid; WIDTH: 50px; BORDER-BOTTOM: #330000 1px solid; TEXT-ALIGN: center
+}
+.pagedisplay {
+WIDTH: 80px;
+}
